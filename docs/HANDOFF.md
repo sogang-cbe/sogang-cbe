@@ -172,3 +172,8 @@
 - 동문회 임원 명단이 2000년대 중반 기준이다. 갱신 전까지 "확인 필요" 안내를 붙여 두었고, 기수대표단 명단은 내려 두었다.
 - 동문회 회비 계좌(개인 명의)는 담당자가 바뀌었을 수 있어 올리지 않았다. 확인 후 `content/pages-misc.ts`의 `alumni/dues`에 넣는다.
 - 랩 홈페이지(`hjunkim-lab/hjunkim-lab-site`)는 Claude의 GitHub 연결이 `chemengsogang`으로 바뀌면서 접근이 끊겼다. 조직에 `hjunkim-lab`을 초대하거나 GitHub 연결을 다시 맞춰야 한다.
+
+## 2026-11-27 옛 홈페이지 새 글 가져오기 · 도메인 이전 준비
+- `/adm/legacy`(대시보드 카드 「옛 홈페이지 · 새 글 가져오기」): 옛 사이트 공개 게시판 5곳(05_01 연구, 05_02 세미나, 05_04 학사, 05_05 취업/장학, 06_03 갤러리)에서 새 사이트에 없는 글(legacy_id·같은 제목 기준)을 찾아 본문 그림(base64 포함)·첨부를 storage `media/posts/legacy/`로 옮겨 넣는다. 코드: `lib/legacy-sync.ts`.
+- 11/27 조사 때 빠져 있던 글 21건(9월 백업 이후 20건 + 4월 YEHS 공고 1건, 50주년 공지는 옛 사이트에 두 번 올라가 1건으로 처리).
+- 도메인 chemeng.sogang.ac.kr 이전 신청 메일 준비(학교 DNS: 현재 A 115.68.52.229 → CNAME 7fe39712b6fff8ab.vercel-dns-017.com., TXT `_vercel.sogang.ac.kr`). 이전되면 `/adm/legacy`는 더 동작하지 않는다. 이전 후 할 일: Vercel `NEXT_PUBLIC_SITE_URL`, Supabase Auth URL 설정.
