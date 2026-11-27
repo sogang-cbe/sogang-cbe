@@ -177,3 +177,5 @@
 - `/adm/legacy`(대시보드 카드 「옛 홈페이지 · 새 글 가져오기」): 옛 사이트 공개 게시판 5곳(05_01 연구, 05_02 세미나, 05_04 학사, 05_05 취업/장학, 06_03 갤러리)에서 새 사이트에 없는 글(legacy_id·같은 제목 기준)을 찾아 본문 그림(base64 포함)·첨부를 storage `media/posts/legacy/`로 옮겨 넣는다. 코드: `lib/legacy-sync.ts`.
 - 11/27 조사 때 빠져 있던 글 21건(9월 백업 이후 20건 + 4월 YEHS 공고 1건, 50주년 공지는 옛 사이트에 두 번 올라가 1건으로 처리).
 - 도메인 chemeng.sogang.ac.kr 이전 신청 메일 준비(학교 DNS: 현재 A 115.68.52.229 → CNAME 7fe39712b6fff8ab.vercel-dns-017.com., TXT `_vercel.sogang.ac.kr`). 이전되면 `/adm/legacy`는 더 동작하지 않는다. 이전 후 할 일: Vercel `NEXT_PUBLIC_SITE_URL`, Supabase Auth URL 설정.
+- 11/27 추가: Vercel(미국)에서 옛 서버 접속이 자주 막혀(연결 시간 초과), 빠진 21건의 원문·첨부를 맥에서 받아 `public/legacy-snapshot/`(약 29MB)에 두고 가져오기가 이 사본을 먼저 읽게 했다. 가져오기가 끝나면 이 폴더와 middleware matcher의 `legacy-snapshot/` 예외를 지워도 된다.
+- 고정 페이지 비교 결과 반영: 대학원 학사규정에 「학위과정별 이수 요건」(요람·종합시험), 학부 학생활동에 「학과 동아리」 추가. 미결정: 동문회비 계좌 재게시, 기수대표단 명단, 첨단소재 연구소 참여교수(옛: 이종석 / 새: 이종석·김형준·박제영).
