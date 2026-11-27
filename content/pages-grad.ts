@@ -71,7 +71,29 @@ export const graduate: Record<string, PageContent> = {
 </ol>`,
   },
   'graduate/rules': {
-    ko: `<p class="text-[13.5px] text-sg-gray9">화공생명공학과 대학원 졸업 학과 내규 — 2010년 3월 입학생부터 적용. 아래 내용과 대학원 학칙이 충돌할 경우 학칙이 우선합니다.</p>
+    ko: `<h2>학위과정별 이수 요건</h2>
+<p class="text-[13.5px] text-sg-gray9">대학원 요람 내용 — 모든 학번 공통 적용</p>
+<div class="tbl-scroll"><table><thead><tr><th>과정</th><th>전공필수</th><th>전공선택</th><th>총 취득학점</th><th>종합시험</th><th>제1외국어(영어)</th><th>제2외국어</th><th>학술지 게재</th><th>전공영어강의</th></tr></thead><tbody>
+<tr><th>석사</th><td>3*</td><td>21*</td><td>24(6)</td><td>2과목</td><td>없음</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><th>박사</th><td>—</td><td>24</td><td>24(6)</td><td>2과목</td><td>없음</td><td>없음</td><td>대상</td><td>—</td></tr>
+<tr><th>석·박사통합</th><td>—</td><td>42</td><td>42(12)</td><td>2과목</td><td>없음</td><td>없음</td><td>대상</td><td>—</td></tr>
+</tbody></table></div>
+<p class="text-[13.5px] text-sg-gray9">※ 총 취득학점의 ( ) 안 숫자는 연구학점으로 이수할 수 있는 최대 학점입니다. ※ 대학원 학칙 시행세칙 제4장 제3절 제42조에 따라 5000번대 학·석사 공용과목은 최대 9학점까지만 인정됩니다. ※ 대학원 요람의 「대학원 학칙 시행세칙」을 숙지하고, 매 학기 수강신청 때 대학원행정팀 홈페이지에 게시되는 수강신청 유의사항을 반드시 확인하세요.</p>
+<ol>
+<li>입학자격과 입학시험은 대학원 학칙에 준합니다.</li>
+<li>대학원 개설 교과목 중에서 석사·박사는 24학점 이상, 석·박사통합과정은 42학점 이상을 취득해야 합니다. 석·박사통합과정은 석사학위 소지자의 경우 석사과정에서 취득한 학점을 인정할 수 있습니다.</li>
+<li>과정별 종합시험에 합격해야 합니다.
+<ul>
+<li>응시자격: 18학점 이상을 취득하고 3학기 이상 등록한 학생</li>
+<li>응시과목 및 평가: 화공수학·전달현상·열역학·반응공학 네 과목 중 본인이 선택한 두 과목 이상에 합격해야 하며, 구술 또는 필기시험으로 시행합니다.</li>
+<li>재시험: 불합격한 과목은 한 학기에 1회 재시험을 허용합니다.</li>
+</ul></li>
+<li>학위논문은 심사위원회의 심사를 통과해야 하며, 심사위원회 구성은 대학원 내규에 준합니다.</li>
+<li>석·박사통합과정 이수 중 석사학위 취득 요건을 갖추면 석사학위를 받을 수 있습니다.</li>
+</ol>
+<p class="text-[13.5px] text-sg-gray9">※ 2013학년도 1학기에 「응용통계열역학」을 수강한 학생은 「고급화공열역학」을 수강한 것으로 인정합니다. (2013.02.20 개정)</p>
+<h2>졸업 학과 내규</h2>
+<p class="text-[13.5px] text-sg-gray9">2010년 3월 입학생부터 적용. 아래 내용과 대학원 학칙이 충돌할 경우 학칙이 우선합니다.</p>
 <h2>논문심사 신청 및 승인</h2>
 <ol>
 <li>석·박사 논문심사 대상자는 논문제출승인서를 제출할 때 졸업 자격요건과 관련된 증빙서류를 학과(학과장)에 제출해야 하며, 대학원 책임교수가 이를 검토하고 학과장이 최종적으로 논문심사 여부를 승인합니다. (석사: 논문 제출에 대한 메일 내용 또는 기타 증빙자료 / 박사: 게재 수락된 학술지의 표지와 논문 첫 페이지)</li>
@@ -112,7 +134,29 @@ export const graduate: Record<string, PageContent> = {
 <li>제1저자로서 SCI(E) 논문을 1편 이상 게재(예정) — 주저자·공동저자 모두 가능</li>
 <li>조기수료 요건 대상자는 석박사통합과정 재학생에 한해 소급 적용</li>
 </ol>`,
-    en: `<p class="text-[13.5px] text-sg-gray9">Departmental graduation rules, applied from the March 2010 entering class. Where these conflict with the Graduate School statutes, the statutes prevail.</p>
+    en: `<h2>Degree requirements</h2>
+<p class="text-[13.5px] text-sg-gray9">From the Graduate School bulletin — applies to all entering years</p>
+<div class="tbl-scroll"><table><thead><tr><th>Program</th><th>Required (major)</th><th>Elective (major)</th><th>Total credits</th><th>Comprehensive exam</th><th>First foreign language (English)</th><th>Second foreign language</th><th>Journal publication</th><th>English-taught major courses</th></tr></thead><tbody>
+<tr><th>M.S.</th><td>3*</td><td>21*</td><td>24 (6)</td><td>2 subjects</td><td>Not required</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><th>Ph.D.</th><td>—</td><td>24</td><td>24 (6)</td><td>2 subjects</td><td>Not required</td><td>Not required</td><td>Required</td><td>—</td></tr>
+<tr><th>Integrated M.S.–Ph.D.</th><td>—</td><td>42</td><td>42 (12)</td><td>2 subjects</td><td>Not required</td><td>Not required</td><td>Required</td><td>—</td></tr>
+</tbody></table></div>
+<p class="text-[13.5px] text-sg-gray9">The number in parentheses is the maximum that may be earned as research credits. Under Article 42 (Chapter 4, Section 3) of the Graduate School enforcement rules, at most 9 credits of 5000-level combined undergraduate–graduate courses count toward the degree. Read the enforcement rules in the Graduate School bulletin, and check the registration notes posted by the Graduate School Office every semester.</p>
+<ol>
+<li>Admission eligibility and entrance examinations follow the Graduate School statutes.</li>
+<li>M.S. and Ph.D. students must earn at least 24 credits, and integrated M.S.–Ph.D. students at least 42, from graduate courses. For integrated students who already hold a master's degree, credits from the master's program may be recognized.</li>
+<li>Students must pass the comprehensive examination for their program.
+<ul>
+<li>Eligibility: at least 18 credits earned and at least three semesters of registration.</li>
+<li>Subjects: pass at least two of the four — chemical engineering mathematics, transport phenomena, thermodynamics and reaction engineering — by oral or written examination.</li>
+<li>Re-examination: one retake per semester for a failed subject.</li>
+</ul></li>
+<li>The thesis must pass the examination committee, constituted under the Graduate School rules.</li>
+<li>Integrated M.S.–Ph.D. students who meet the master's requirements may be awarded the master's degree.</li>
+</ol>
+<p class="text-[13.5px] text-sg-gray9">Students who took Applied Statistical Thermodynamics in spring 2013 are credited with Advanced Chemical Engineering Thermodynamics (revised 2013.02.20).</p>
+<h2>Departmental graduation rules</h2>
+<p class="text-[13.5px] text-sg-gray9">Applied from the March 2010 entering class. Where these conflict with the Graduate School statutes, the statutes prevail.</p>
 <h2>Thesis examination</h2>
 <ol>
 <li>Candidates submit evidence of the graduation requirements together with the thesis submission approval form; the graduate program director reviews it and the department chair gives final approval.</li>

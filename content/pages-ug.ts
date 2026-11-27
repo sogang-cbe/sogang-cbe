@@ -128,6 +128,15 @@ export const undergraduate: Record<string, PageContent> = {
 <tr><th>공장견학</th><td>3·4학년 중심으로 동문 선배가 많이 진출한 기업의 공장을 방문해 업계 현황과 진로를 듣습니다.</td></tr>
 <tr><th>취업 세미나</th><td>주로 4학년을 대상으로 동문 선배가 방문해 취업 관련 세미나와 강좌를 진행합니다.</td></tr>
 <tr><th>학부 연구 참여</th><td>관심 있는 연구실에 미리 들어가 연구를 경험할 수 있습니다. <a href="/ko/about/labs">연구실</a> 목록을 보고 지도교수에게 직접 문의하세요.</td></tr>
+</tbody></table>
+<h2>학과 동아리</h2>
+<table><tbody>
+<tr><th>보드람</th><td>보드게임 동아리입니다. 학기 중 공강 시간에 과방에서 동기들과 친목을 다집니다.</td></tr>
+<tr><th>Sweet Sensation</th><td>악기 연주와 노래를 함께하는 밴드 동아리입니다.</td></tr>
+<tr><th>바람소리</th><td>화공생명공학과와 기계공학과의 연합 풍물패입니다. 다른 학부, 다른 학교 친구들과도 어울립니다.</td></tr>
+<tr><th>러너즈</th><td>야구 동아리입니다. 직접 야구를 배우고, 동기·선후배와 야구장에서 직관도 합니다.</td></tr>
+<tr><th>농생농사</th><td>농구 동아리입니다. 공강 시간에 선후배·동기와 함께 농구를 즐깁니다.</td></tr>
+<tr><th>KFC</th><td>축구 동아리입니다. 주말마다 교내 운동장이나 외부 구장에서 경기하고, 교내외 대회에도 나갑니다.</td></tr>
 </tbody></table>`,
     en: `<p>Coursework comes first — engineering fundamentals in year 1, the core of chemical and biomolecular engineering in years 2 and 3, laboratory work alongside lectures, and electives in year 4 that shape the path to employment or graduate school. In between, there is the rest of student life.</p>
 <h2>Department events</h2>
@@ -150,6 +159,15 @@ export const undergraduate: Record<string, PageContent> = {
 <tr><th>Plant visits</th><td>Years 3–4 visit plants of companies where many alumni work.</td></tr>
 <tr><th>Career seminars</th><td>Alumni return to run seminars, mainly for final-year students.</td></tr>
 <tr><th>Undergraduate research</th><td>Join a laboratory early. See the <a href="/en/about/labs">Laboratories</a> list and contact the advisor directly.</td></tr>
+</tbody></table>
+<h2>Student clubs</h2>
+<table><tbody>
+<tr><th>Bodeuram</th><td>Board game club — a way to spend free periods with classmates in the department lounge.</td></tr>
+<tr><th>Sweet Sensation</th><td>Band club for students who play an instrument or sing.</td></tr>
+<tr><th>Baramsori</th><td>Traditional Korean percussion (pungmul) troupe, shared with the Department of Mechanical Engineering.</td></tr>
+<tr><th>Runners</th><td>Baseball club — play, learn and go to games together.</td></tr>
+<tr><th>Nongsaengnongsa</th><td>Basketball club for pick-up games between classes.</td></tr>
+<tr><th>KFC</th><td>Football club with weekend matches on and off campus, and entries in intercollegiate tournaments.</td></tr>
 </tbody></table>`,
   },
 };
