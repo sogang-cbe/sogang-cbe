@@ -23,8 +23,27 @@ const decode = (s: string) =>
 const text = (html: string) => decode(html.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
 const norm = (s: string) => s.replace(/\s+/g, '').toLowerCase();
 
+/** 옛 서버는 가끔 연결을 끊는다 — 브라우저처럼 요청하고, 실패하면 잠깐 쉬었다 두 번 더 시도한다 */
+async function grab(url: string): Promise<Response> {
+  let last: any;
+  for (let i = 0; i < 3; i++) {
+    try {
+      return await fetch(url, {
+        cache: 'no-store',
+        signal: AbortSignal.timeout(20000),
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36',
+          Referer: `${OLD_SITE}/kor/index.php`, Accept: '*/*', Connection: 'close',
+        },
+      });
+    } catch (e: any) { last = e; await new Promise((r) => setTimeout(r, 800 * (i + 1))); }
+  }
+  const c = last?.cause;
+  throw new Error(`옛 홈페이지 연결 실패(${c?.code || c?.message || last?.message || 'fetch failed'}): ${url.replace(OLD_SITE, '')}`);
+}
+
 async function get(url: string): Promise<string> {
-  const r = await fetch(url, { cache: 'no-store', headers: { 'User-Agent': 'sogang-cbe-sync' } });
+  const r = await grab(url);
   if (!r.ok) throw new Error(`옛 홈페이지 응답 ${r.status}: ${url}`);
   return r.text();
 }
@@ -121,7 +140,7 @@ export async function importLegacy(sb: SupabaseClient, page: string, idx: number
       url = await upload(`${prefix}/img${n}.${EXT[type] || 'png'}`, Buffer.from(b64[2].replace(/\s/g, ''), 'base64'), type);
     } else if (/^(https?:)?\/\/(www\.)?chemeng\.sogang\.ac\.kr\//i.test(s) || s.startsWith('/')) {
       const abs = s.startsWith('/') && !s.startsWith('//') ? `${OLD_SITE}${s}` : s.replace(/^(https?:)?\/\//, 'http://');
-      const r = await fetch(abs, { cache: 'no-store' });
+      const r = await grab(abs);
       if (!r.ok) continue;
       const type = (r.headers.get('content-type') || 'image/jpeg').split(';')[0];
       url = await upload(`${prefix}/img${n}.${EXT[type] || (abs.split('.').pop() || 'jpg').toLowerCase().slice(0, 4)}`, await r.arrayBuffer(), type);
@@ -138,7 +157,7 @@ export async function importLegacy(sb: SupabaseClient, page: string, idx: number
   const links = [...area.matchAll(/href="[^"]*down\.php\?download=(\d+)&(?:amp;)?idx=\d+"[^>]*>([\s\S]*?)<\/a>/g)];
   for (const [, no, label] of links) {
     const name = text(label) || `첨부${no}`;
-    const r = await fetch(`${OLD_SITE}/bbs/down.php?download=${no}&idx=${idx}`, { cache: 'no-store' });
+    const r = await grab(`${OLD_SITE}/bbs/down.php?download=${no}&idx=${idx}`);
     if (!r.ok) continue;
     const buf = await r.arrayBuffer();
     if (!buf.byteLength) continue;

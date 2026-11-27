@@ -1,6 +1,8 @@
 import LegacySync from '@/components/admin/LegacySync';
 
 export const maxDuration = 60;
+// 옛 서버(국내)와 가까운 서울 리전에서 돌린다 — 해외에서 파일 내려받기가 끊기는 문제 대응
+export const preferredRegion = 'icn1';
 
 export default function LegacyPage() {
   return (
