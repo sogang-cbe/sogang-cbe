@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <title>서강대학교</title>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<!-- <meta http-equiv="refresh" content="0; url=http://easeldesign.kr/parking/wait.html"> -->
+    <meta name="format-detection" content="telephone=no"/>
+    <link href="/kor/css/import.css?v=250920" rel="stylesheet" type="text/css"/>
+    <!--[if lt IE 9]>
+    <script src="/kor/js/html5shiv.js"></script>
+    <![endif]-->
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.9.1/themes/base/jquery-ui.css" rel="stylesheet" type="text/css">
+    <script type="text/javascript" src="/kor/js/jquery-1.12.4.min.js"></script>
+    <script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.9.1/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="/kor/js/jquery.bxslider.min.js"></script>
+    <script type="text/javascript" src="/kor/js/nav.js"></script>
+    <script type="text/javascript" src="/kor/js/jquery.dbQuickBanner.js"></script>
+    <script type="text/javascript" src="/kor/js/common.js"></script>
+    <script type="text/javascript" src="/js/angular.min.js"></script>
+    <script type="text/javascript">
+        var dep1_id = "05";
+        var dep1_tit = "알림";
+        var dep2_tit = "연구 및 학술활동";
+    </script>
+    <script type="text/javascript">
+        $(function () {
+            $('#gnb').nav();
+        })
+    </script>
+</head>
+
+<body id="sub">
+<!-- 팝업영역 start -->
+<!-- <div class="pop_w" id="pop_01">
+	<div class="popup">
+		<p><a href="#"><img src="/kor/images/popup/pop_01.jpg" alt="2016 2학기 수강 신청 관련 공지 - 화공수학Ⅱ수강 안내" /></a></p>
+		<span><input type="checkbox" name="close_01" id="chk" /><label for="chk">오늘 하루 그만보기</label></span>
+		<a href="#n" onclick="hidePopup('01');return false;" class="btn_p_close"><img src="/kor/images/popup/btn_p_close.png" alt="닫기" /></a>
+	</div>
+</div>
+<script>
+	if (GetCookie( "popup_01" ) == "done"){
+		$("#pop_01").hide();
+	}
+</script> -->
+<!-- 팝업영역 end -->
+<div id="wrap">
+    <header id="header">
+        <div id="h_top">
+            <div>
+                <ul class="lnb01 f_l">
+                    <li><a href="/kor/sub/sitemap.php">SITEMAP</a></li>
+                    <!-- <li><a href="/eng">ENGLISH</a></li> -->
+                    <li><a href="/eng/index.php">ENGLISH</a></li>
+                </ul>
+                <ul class="lnb02 f_r">
+                    <li><a href="http://www.sogang.ac.kr" target="_blank" title="새창열림">서강대학교</a></li>
+                    <li><a href="http://admission.sogang.ac.kr/admission/html/main/main.asp" target="_blank"
+                           title="새창열림">서강대학교 입학처</a></li>
+                    <li><a href="http://eng.sogang.ac.kr " target="_blank" title="새창열림">공과대학</a></li>
+                    <li><a href="http://library.sogang.ac.kr" target="_blank" title="새창열림">도서관</a></li>
+                    <li><a href="http://bk21cheme.sogang.ac.kr/kor" target="_blank" title="새창열림">BK21(FOUR)</a></li>
+                    <li><a href="/kor/sub/08_01.php">학과회의실 예약</a></li>
+                    <!-- <li><a href="http://cxenergy.sogang.ac.kr" target="_blank" title="새창열림">에너지인력양성사업단</a></li> -->
+                </ul>
+            </div>
+        </div><!-- h_top e -->
+
+        <div class="header cf">
+            <h1><a href="/"><img src="/kor/images/common/logo.jpg" alt="서강대학교 SOGANG UNIVERSITY"/></a></h1>
+            <nav>
+                <ul id="gnb">
+                    <li class="main"><a href="/kor/sub/01_01.php"><span>화공생명공학</span></a>
+                        <ul id="subSet1">
+                            <li class="sub"><a href="/kor/sub/01_01.php">학과 소개</a></li>
+                            <li class="sub"><a href="/kor/sub/01_02.php">연혁</a></li>
+                            <li class="sub"><a href="/kor/sub/01_03.php">오시는 길</a></li>
+                        </ul>
+                    </li>
+                    <li class="main"><a href="/kor/sub/02_01.php"><span>사람들</span></a>
+                        <ul id="subSet2">
+                            <li class="sub"><a href="/kor/sub/02_01.php">교수</a></li>
+                            <li class="sub"><a href="/kor/sub/02_02.php">퇴임교수</a></li>
+                            <li class="sub"><a href="/kor/sub/02_03.php">직원</a></li>
+                        </ul>
+                    </li>
+                    <!--<li class="main"><a href="/kor/sub/03_01.php"><span>연구</span></a>
+                        <ul id="subSet3">
+                            <li class="sub"><a href="/kor/sub/03_01.php">연구실</a></li>
+                            <li class="sub"><a href="/kor/sub/03_02.php">연구단</a></li>
+                        </ul>
+                    </li>-->
+                    <li class="main"><a href="/kor/sub/03_01.php"><span>연구실</span></a></li>
+                    <li class="main"><a href="/kor/sub/03_02.php"><span>연구센터</span></a></li>
+                    <li class="main"><a href="/kor/sub/04_0106.php"><span>교육</span></a>
+                        <ul id="subSet4">
+                            <li class="sub"><a href="/kor/sub/04_0106.php">학부 교과과정</a></li>
+                            <li class="sub"><a href="/kor/sub/04_02.php">대학원 교과과정</a></li>
+                            <li class="sub"><a href="/kor/sub/04_03.php">학부 규정</a></li>
+                            <li class="sub"><a href="/kor/sub/04_04.php">대학원 규정</a></li>
+                            <!-- <li class="sub"><a href="/kor/sub/04_05.php">학부실험</a></li> -->
+                            <li class="sub"><a href="/kor/sub/04_0503.php">학부실험</a></li>
+                        </ul>
+                    </li>
+                    <li class="main"><a href="/kor/sub/05_01.php"><span>알림</span></a>
+                        <ul id="subSet5">
+                            <li class="sub"><a href="/kor/sub/05_01.php">연구 및 학술 활동</a></li>
+                            <li class="sub"><a href="/kor/sub/05_02.php">세미나</a></li>
+                            <li class="sub"><a href="/kor/sub/05_04.php">학사</a></li>
+                            <li class="sub"><a href="/kor/sub/05_05.php">취업/장학</a></li>
+                            <li class="sub"><a href="/kor/sub/05_06.php">공문서</a></li>
+                            <li class="sub"><a href="/kor/sub/05_03.php">학과 교수 전용</a></li>
+                        </ul>
+                    </li>
+                    <li class="main"><a href="/kor/sub/06_01.php"><span>학교생활</span></a>
+                        <ul id="subSet6">
+                            <li class="sub"><a href="/kor/sub/06_01.php">학교 및 학과 행사</a></li>
+                            <li class="sub"><a href="/kor/sub/06_02.php">동아리 소개</a></li>
+                            <li class="sub"><a href="/kor/sub/06_03.php">포토갤러리</a></li>
+							<li class="sub"><a href="/kor/sub/04_05.php">학사일정</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header><!-- //header -->
+
+<div id="container">
+    <div class="sub_visual"></div>
+
+    <div id="s_top_w">
+        <div class="s_top cf">
+            <ul id="snb" class="cf">
+                <li class="main home"><a href="/"><img src="../images/icon/icon_home.gif" alt="홈으로"/></a></li>
+                <li class="main"><a href="#" class="depth01"><span>알림</span></a>
+                    <ul class="menu_01">
+	<li class="sub"><a href="/kor/sub/01_01.php">화공생명공학</a></li>
+	<li class="sub"><a href="/kor/sub/02_01.php">사람들</a></li>
+	<li class="sub"><a href="/kor/sub/03_01.php">연구실</a></li>
+	<li class="sub"><a href="/kor/sub/03_02.php">연구센터</a></li>
+	<li class="sub"><a href="/kor/sub/04_01.php">교육</a></li>
+	<li class="sub"><a href="/kor/sub/05_01.php">알림</a></li>
+	<li class="sub"><a href="/kor/sub/06_01.php">학교생활</a></li>
+	<li class="sub"><a href="/kor/sub/07_01.php">동문회</a></li>
+</ul>                </li>
+                <li class="main"><a href="#" class="depth02"><span>연구 및 학술활동</span></a>
+                    <ul class="menu_02">
+	<li class="sub"><a href="/kor/sub/05_01.php">연구 및 학술 활동</a></li>
+	<li class="sub"><a href="/kor/sub/05_02.php">세미나</a></li>
+	<li class="sub"><a href="/kor/sub/05_04.php">학사</a></li>
+	<li class="sub"><a href="/kor/sub/05_05.php">취업/장학</a></li>
+	<li class="sub"><a href="/kor/sub/05_06.php">공문서</a></li>
+	<li class="sub"><a href="/kor/sub/05_03.php">학과 교수 전용</a></li>
+</ul>                </li>
+            </ul><!-- //snb e -->
+            <script type="text/javascript">
+                $(function () {
+                    $('#snb').nav({
+                        motionType: 'slide'
+                    });
+                })
+            </script>
+            <a href="sitemap.php" class="allMenu"><img src="../images/sub/btn_allMenu.gif" alt="전체메뉴"/></a>
+        </div>
+    </div><!-- s_top_w e -->
+
+    <div id="contents">
+        <div class="s_tt" id="s_tt_05">
+            <div>
+                <p>알림</p>
+                <h2>연구 및 학술활동</h2>
+            </div>
+        </div><!-- //s_tt e -->
+
+        <div id="content">
+
+            
+<style>
+    #b_content img {
+        max-width: 840px;
+    }
+</style>
+
+<div id="board_view">
+    <div class="view_content">
+        <p class="bbs_view_tit">
+            <span class="tit">이웅 교수 연구팀 – KIST 공동 연구, Advanced Science 게재 (multiphysics 시뮬레이션 기반 고속 CO2 전기환원 촉매의 물질전달 원리 규명)</span>
+            <span class="date">2026-11-12</span>
+        </p>
+        <dl class="bbs_view_dl">
+            <dt>작성자 :</dt>
+            <dd>관리자</dd>
+            <dt>조회수 :</dt>
+            <dd>102</dd>
+                            <dt>첨부파일 :</dt>
+                <dd class="file">
+                                            <a href="../../bbs/down.php?download=1&amp;idx=3353">스크린샷 2026-11-12 174427.png</a>
+                                    </dd>
+                    </dl>
+        <!-- 글내용 -->
+        <div class="bbs_cont" id="b_content">
+                        <p>&nbsp;</p><p class="MsoNormal"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">서강대학교 화공생명공학과 이웅 교수 연구팀과 한국과학기술연구원</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">(KIST) </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">청정에너지연구센터
+원다혜 박사 연구팀의 공동연구 성과가 국제 학술지</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> Advanced Science(Impact
+Factor:14.1)</span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">에</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> 2026</span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">년</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> 11</span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">월</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> 10</span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">일 게재되었다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">이번 연구에서 서강대 연구팀은 전산유체역학</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">(CFD) </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">기반 다중물리 시뮬레이션을</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">, KIST </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">연구팀은 촉매 합성과
+전기화학 실험을 맡아 실험과 모델링을 결합한 연구를 수행했다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. <o:p></o:p></span></p>
+
+<p class="MsoNormal"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">이산화탄소</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">(CO<sub><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">2</span></sub>)</span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">를 전기화학적으로 환원해 에틸렌</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">(C<sub><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">2</span></sub>H<sub><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">4</span></sub>) </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">같은 고부가 화학원료로 바꾸는 기술에서는 구리</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">(Cu) </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">촉매를 다공성 탄소에 담아 쓰는 경우가 많다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">하지만 탄소의
+기공 구조가 촉매층 안에서</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> CO<sub><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">2</span></sub> </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">이동에 어떤 영향을 주는지는 충분히 밝혀지지 않았다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">공동연구팀은</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> Cu nano-particle</span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">을 탄소 골격 전체에 고르게
+형성시킨 </span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">‘hierarchically integrated Cu/C </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">촉매를 합성했다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">이 촉매는</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> 700 mA cm<sup><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">-2</span></sup></span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">의 고전류밀도에서</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> C<sub><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">2</span></sub>H<sub><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">4</span></sub> </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">부분 전류밀도</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> 355 mA
+cm<sup><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">-2</span></sup>(FE 50.7%)</span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">를 기록했다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. Cu </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">나노입자와 탄소를</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> physical mixing </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">방식으로 섞은 전극보다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> C<sub><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">2</span></sub>H<sub><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">4</span></sub>
+</span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">생산성은 약</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> 20% </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">높았고</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">, </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">필요한 전위는 약</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> 0.3 V </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">나 낮았다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. <o:p></o:p></span></p>
+
+<p class="MsoNormal"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">서강대 연구팀은 이 성능 차이의 원인을 밝히기 위해 촉매층 계면을 모사한</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> 2</span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">차원
+</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">Multiphysics </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">모델을 구축했다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">모델에는 가스 유로</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">, gas diffusion layer, </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">촉매층</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">, </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">전해질 유로가 포함된다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">두 구조에 동일한 반응 속도 파라미터를 적용해 계산한 결과</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">, </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">실험에서
+관찰된 생성물별 성능 경향이 재현되었다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">이를 통해 성능 차이가 반응속도가 아니라 구조에 따른 물질전달
+차이에서 비롯된다는 점을 보였다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">시뮬레이션 결과를 보면</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">,
+integrated </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">구조에서는</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> gas-liquid interface</span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">에서</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> Cu </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">활성점까지의</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> CO<sub><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">2</span></sub> </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">확산 경로가 짧아지고
+기상에서 액상으로의</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> CO<sub><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">2</span></sub> </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">상변이 속도가 빨라진다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">.
+</span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">그 결과 고전류 조건에서 국부적인</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> CO<sub><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">2</span></sub> </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">고갈이 완화되었다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">또한 기공 크기와 공극률에 대한 민감도 분석을 통해 촉매층 구조 설계의 방향을 제시했다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. <o:p></o:p></span></p>
+
+<p class="MsoNormal"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">이번 연구는 탄소 기공 네트워크를</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> CO<sub><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">2</span></sub> </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">수송
+통로로 활용하고 그 통로에</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> Cu </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">활성점을 통합한다는 설계 원리를 실험과 시뮬레이션 양쪽에서 뒷받침했다는
+데 의의가 있다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">앞으로 고속 고효율</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;"> CO<sub><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">2</span></sub> </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">전환
+전극을 설계하는 데 기여할 것으로 기대된다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. <o:p></o:p></span></p>
+
+<p class="MsoNormal"><span lang="EN-US"><o:p><br></o:p></span></p><p class="MsoNormal"><span lang="EN-US"><o:p><img src="http://chemeng.sogang.ac.kr/se2/photo_uploader/upload/1794473124.png" title="1794473124.png"><br style="clear:both;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">&nbsp;</span></o:p></span></p>
+
+<p class="MsoNormal">&nbsp;</p>
+
+<p class="MsoNormal"><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">* </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">연구지원 및 참여 연구진</span><span lang="EN-US"><o:p></o:p></span></p>
+
+<p class="MsoNormal"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">본 연구는 과학기술정보통신부 한국연구재단의 나노 및 소재기술개발사업</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">(RS-2024-00406517),
+Global C.L.E.A.N. </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">사업</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">(RS-2025-02373048), STEAM </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">사업</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">(2022M3C1A3092056), RS-2025-00514059 </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">과제와</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">
+KIST </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">기관고유사업의 지원을 받아 수행되었다</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">. <o:p></o:p></span></p>
+
+<p class="MsoNormal"><span lang="EN-US"><o:p><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">&nbsp;</span></o:p></span></p>
+
+<p class="MsoNormal"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">공동 제</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">1</span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">저자</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">: </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">김현욱
+박사</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">(KIST/Queen’s University), </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">강은솔 연구원</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">(KIST/</span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">고려대학교
+화공생명공학과</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">)<o:p></o:p></span></p>
+
+<p class="MsoNormal"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">교신저자</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">: </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">이웅 교수</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">(</span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">서강대학교
+화공생명공학과</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">), </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">원다혜 박사</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">(KIST </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">청정에너지연구센터</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">/UST KIST </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">스쿨</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">)<o:p></o:p></span></p>
+
+<p class="MsoNormal"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">공동연구</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">: </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">이기봉 교수</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">(</span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">고려대학교
+화공생명공학과</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">) </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">외</span><span lang="EN-US"><o:p></o:p></span></p>
+
+<p class="MsoNormal"><span lang="EN-US"><o:p><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">&nbsp;</span></o:p></span></p>
+
+<p class="MsoNormal"><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">* </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">연구실 홈페이지</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">: <a href="https://cepl.sogang.ac.kr/"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">https://cepl.sogang.ac.kr/</span></a><o:p></o:p></span></p>
+
+<p class="MsoNormal"><span lang="EN-US"><o:p><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">&nbsp;</span></o:p></span></p>
+
+<p class="MsoNormal"><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">* </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">논문 정보</span><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">: Reframing
+Porous Carbon as a Transport Framework for High-Rate CO2 Electroreduction<o:p></o:p></span></p>
+
+<p class="MsoNormal"><span lang="EN-US"><o:p><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">&nbsp;</span></o:p></span></p>
+
+<p class="MsoNormal"><span lang="EN-US" style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">* </span><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">논문 링크</span><span lang="EN-US"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 10pt;">: https://doi.org/10.1002/advs.78727</span><o:p></o:p></span></p><p>&nbsp;</p>        </div>
+    </div>
+    <div class="paging">
+        <dl>
+            <dt>이전글</dt>
+            <dd><a href="/kor/sub/05_01.php?mode=view&idx=3354&">박정식 (지도교수 박제영) 한국연구재단 2026 석사과정생 연구장려금지원사업 선정</a></dd>
+        </dl>
+        <dl>
+            <dt>다음글</dt>
+            <dd><a href="/kor/sub/05_01.php?mode=view&idx=3352&">진유빈, 홍웅기 석박통합과정 연구원 (지도교수 이종석), 2026년도 한국화학공학회 우수 구두 발표상 및 우수 포스터상 수상</a></dd>
+        </dl>
+    </div>
+</div><!-- board_view e -->
+
+<div class="btn_area">
+    <div class="f_r">
+                        <a href="/kor/sub/05_01.php?">LIST</a>
+    </div>
+</div>
+
+        </div><!-- //content e -->
+    </div>
+
+</div><!-- //container -->
+
+    <footer id="footer">
+        <div class="sitemap_w">
+            <div class="sitemap">
+                <div>
+                    <p><a href="/kor/sub/01_01.php">화공생명공학</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/01_01.php">학과 소개</a></li>
+                        <li><a href="/kor/sub/01_02.php">연혁</a></li>
+                        <li><a href="/kor/sub/01_03.php">오시는 길</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p><a href="/kor/sub/02_01.php">사람들</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/02_01.php">교수</a></li>
+                        <li><a href="/kor/sub/02_02.php">퇴임교수</a></li>
+                        <li><a href="/kor/sub/02_03.php">직원</a></li>
+                    </ul>
+                </div>
+                <div><p><a href="/kor/sub/03_01.php">연구실</a></p></div>
+                <div><p><a href="/kor/sub/03_02.php">연구센터</a></p></div>
+                <div>
+                    <p><a href="/kor/sub/04_01.php">교육</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/04_01.php">학부 교과과정</a></li>
+                        <li><a href="/kor/sub/04_02.php">대학원 교과과정</a></li>
+                        <li><a href="/kor/sub/04_03.php">학부 규정</a></li>
+                        <li><a href="/kor/sub/04_04.php">대학원 규정</a></li>
+                        <!-- <li><a href="/kor/sub/04_05.php">학부실험</a> -->
+                        <li><a href="/kor/sub/04_0503.php">학부실험</a>
+                            <ul>
+                                <!-- <li><a href="/kor/sub/04_05.php">일정</a></li> -->
+                                <li><a href="/kor/sub/04_0502.php">교수게시판</a></li>
+                                <li><a href="/kor/sub/04_0503.php">학생게시판</a></li>
+                                <li><a href="/kor/sub/04_0504.php">건의/질의</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <p><a href="/kor/sub/05_01.php">알림</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/05_01.php">연구 및 학술 활동</a></li>
+                        <li><a href="/kor/sub/05_02.php">세미나</a></li>
+                        <li><a href="/kor/sub/05_04.php">학사</a></li>
+                        <li><a href="/kor/sub/05_05.php">취업/장학</a></li>
+                        <li><a href="/kor/sub/05_06.php">공문서</a></li>
+                        <li><a href="/kor/sub/05_03.php">학과 교수 전용</a></li>
+                    </ul>
+                </div>
+                <div class="mr0">
+                    <p><a href="/kor/sub/06_01.php">학교생활</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/06_01.php">학교 및 학과 행사</a></li>
+                        <li><a href="/kor/sub/06_02.php">동아리 소개</a></li>
+                        <li><a href="/kor/sub/06_03.php">포토갤러리</a></li>
+						<li><a href="/kor/sub/04_05.php">학사일정</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div><!-- sitemap_w e -->
+
+        <div class="ftx">
+            <p class="f_logo"><img src="/kor/images/common/f_logo.gif" alt=""/></p>
+            <div class="f_txt">
+                <ul>
+                    <li><a href="/kor/index.php">KOREAN</a></li>
+                    <li><a href="/eng/index.php">ENGLISH</a></li>
+                </ul>
+                <p>
+                    서울특별시 마포구 백범로35 (신수동) R관 521호&nbsp;&nbsp;&nbsp;&nbsp;
+                    TEL. 02)705-8474&nbsp;&nbsp;&nbsp;&nbsp;
+                    FAX. 02)711-0439<br/>
+                    COPYRIGHT (C) 1976~2010 서강대학교 화공생명공학과 ALL RIGHTS RESERVED.
+                                    </p>
+            </div>
+            <div class="quick_link">
+                <form method="post">
+                    <fieldset>
+                        <legend>관련사이트 바로가기</legend>
+                        <select onchange="head_select(this);">
+                            <option value="">Quick Link</option>
+                            <!-- <option value="http://www.naver.com">네이버</option> -->
+							<option value="http://sogang.ac.kr/bachelor/index.html">학부 학사공지</option>
+							<option value="https://gradsch.sogang.ac.kr/front/cmsboardlist.do?siteId=gradsch&bbsConfigFK=401">일반대학원 학사공지</option>
+                        </select>
+                    </fieldset>
+                </form>
+            </div>
+            <script type="text/javascript">
+                //관련사이트로 바로이동
+                function head_select(sel) {
+                    var idx = sel.selectedIndex;
+                    var openNewWindow = window.open("about:blank");
+                    openNewWindow.location.href = sel.value;
+                }
+            </script>
+        </div>
+    </footer><!-- //footer -->
+
+        </div>
+
+</div>
+
+</body>
+</html>

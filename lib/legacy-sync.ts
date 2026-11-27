@@ -25,9 +25,22 @@ const norm = (s: string) => s.replace(/\s+/g, '').toLowerCase();
 
 /** 해외(Vercel)에서 옛 서버로 가는 요청은 가끔 응답 없이 멈춘다(2026-11-27 진단: 정상은 1초 안팎).
  *  그래서 짧게 끊고 여러 번 다시 시도한다 */
+/** 2026-11-27 옛 서버에서 맥으로 받아 둔 사본(public/legacy-snapshot). 해외에서 옛 서버 접속이 끊길 때 쓴다 */
+const SNAP_BASE = `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL || 'sogang-cbe.vercel.app'}/legacy-snapshot/`;
+const snapKey = (url: string) => url.replace(OLD_SITE, '').replace(/[^A-Za-z0-9]/g, '_');
+async function snapshot(url: string): Promise<Response | null> {
+  try {
+    const r = await fetch(SNAP_BASE + snapKey(url), { cache: 'no-store', signal: AbortSignal.timeout(8000) });
+    return r.ok ? r : null;
+  } catch { return null; }
+}
+
 async function grab(url: string): Promise<Response> {
+  const isList = /pageNo=/.test(url);
+  // 글·첨부는 바뀌지 않으니 사본부터, 목록은 새 글이 있을 수 있으니 옛 서버부터 본다
+  if (!isList) { const s = await snapshot(url); if (s) return s; }
   let last: any;
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < (isList ? 2 : 5); i++) {
     try {
       return await fetch(url, {
         cache: 'no-store',
@@ -39,6 +52,7 @@ async function grab(url: string): Promise<Response> {
       });
     } catch (e: any) { last = e; await new Promise((r) => setTimeout(r, 300)); }
   }
+  if (isList) { const s = await snapshot(url); if (s) return s; }
   const c = last?.cause;
   throw new Error(`옛 홈페이지 연결 실패(${c?.code || c?.message || last?.message || 'fetch failed'}): ${url.replace(OLD_SITE, '')}`);
 }
@@ -144,7 +158,8 @@ export async function importLegacy(sb: SupabaseClient, page: string, idx: number
       const abs = s.startsWith('/') && !s.startsWith('//') ? `${OLD_SITE}${s}` : s.replace(/^(https?:)?\/\//, 'http://');
       const r = await grab(abs);
       if (!r.ok) continue;
-      const type = (r.headers.get('content-type') || 'image/jpeg').split(';')[0];
+      let type = (r.headers.get('content-type') || '').split(';')[0];
+      if (!type.startsWith('image/')) { const e = (abs.split('?')[0].split('.').pop() || '').toLowerCase(); type = e === 'png' ? 'image/png' : e === 'gif' ? 'image/gif' : e === 'webp' ? 'image/webp' : 'image/jpeg'; }
       url = await upload(`${prefix}/img${n}.${EXT[type] || (abs.split('.').pop() || 'jpg').toLowerCase().slice(0, 4)}`, await r.arrayBuffer(), type);
     } else continue;
     body = body.split(s).join(url);

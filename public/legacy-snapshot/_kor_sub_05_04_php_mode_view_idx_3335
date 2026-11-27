@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <title>서강대학교</title>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<!-- <meta http-equiv="refresh" content="0; url=http://easeldesign.kr/parking/wait.html"> -->
+    <meta name="format-detection" content="telephone=no"/>
+    <link href="/kor/css/import.css?v=250920" rel="stylesheet" type="text/css"/>
+    <!--[if lt IE 9]>
+    <script src="/kor/js/html5shiv.js"></script>
+    <![endif]-->
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.9.1/themes/base/jquery-ui.css" rel="stylesheet" type="text/css">
+    <script type="text/javascript" src="/kor/js/jquery-1.12.4.min.js"></script>
+    <script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.9.1/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="/kor/js/jquery.bxslider.min.js"></script>
+    <script type="text/javascript" src="/kor/js/nav.js"></script>
+    <script type="text/javascript" src="/kor/js/jquery.dbQuickBanner.js"></script>
+    <script type="text/javascript" src="/kor/js/common.js"></script>
+    <script type="text/javascript" src="/js/angular.min.js"></script>
+    <script type="text/javascript">
+        var dep1_id = "05";
+        var dep1_tit = "알림";
+        var dep2_tit = "학사";
+    </script>
+    <script type="text/javascript">
+        $(function () {
+            $('#gnb').nav();
+        })
+    </script>
+</head>
+
+<body id="sub">
+<!-- 팝업영역 start -->
+<!-- <div class="pop_w" id="pop_01">
+	<div class="popup">
+		<p><a href="#"><img src="/kor/images/popup/pop_01.jpg" alt="2016 2학기 수강 신청 관련 공지 - 화공수학Ⅱ수강 안내" /></a></p>
+		<span><input type="checkbox" name="close_01" id="chk" /><label for="chk">오늘 하루 그만보기</label></span>
+		<a href="#n" onclick="hidePopup('01');return false;" class="btn_p_close"><img src="/kor/images/popup/btn_p_close.png" alt="닫기" /></a>
+	</div>
+</div>
+<script>
+	if (GetCookie( "popup_01" ) == "done"){
+		$("#pop_01").hide();
+	}
+</script> -->
+<!-- 팝업영역 end -->
+<div id="wrap">
+    <header id="header">
+        <div id="h_top">
+            <div>
+                <ul class="lnb01 f_l">
+                    <li><a href="/kor/sub/sitemap.php">SITEMAP</a></li>
+                    <!-- <li><a href="/eng">ENGLISH</a></li> -->
+                    <li><a href="/eng/index.php">ENGLISH</a></li>
+                </ul>
+                <ul class="lnb02 f_r">
+                    <li><a href="http://www.sogang.ac.kr" target="_blank" title="새창열림">서강대학교</a></li>
+                    <li><a href="http://admission.sogang.ac.kr/admission/html/main/main.asp" target="_blank"
+                           title="새창열림">서강대학교 입학처</a></li>
+                    <li><a href="http://eng.sogang.ac.kr " target="_blank" title="새창열림">공과대학</a></li>
+                    <li><a href="http://library.sogang.ac.kr" target="_blank" title="새창열림">도서관</a></li>
+                    <li><a href="http://bk21cheme.sogang.ac.kr/kor" target="_blank" title="새창열림">BK21(FOUR)</a></li>
+                    <li><a href="/kor/sub/08_01.php">학과회의실 예약</a></li>
+                    <!-- <li><a href="http://cxenergy.sogang.ac.kr" target="_blank" title="새창열림">에너지인력양성사업단</a></li> -->
+                </ul>
+            </div>
+        </div><!-- h_top e -->
+
+        <div class="header cf">
+            <h1><a href="/"><img src="/kor/images/common/logo.jpg" alt="서강대학교 SOGANG UNIVERSITY"/></a></h1>
+            <nav>
+                <ul id="gnb">
+                    <li class="main"><a href="/kor/sub/01_01.php"><span>화공생명공학</span></a>
+                        <ul id="subSet1">
+                            <li class="sub"><a href="/kor/sub/01_01.php">학과 소개</a></li>
+                            <li class="sub"><a href="/kor/sub/01_02.php">연혁</a></li>
+                            <li class="sub"><a href="/kor/sub/01_03.php">오시는 길</a></li>
+                        </ul>
+                    </li>
+                    <li class="main"><a href="/kor/sub/02_01.php"><span>사람들</span></a>
+                        <ul id="subSet2">
+                            <li class="sub"><a href="/kor/sub/02_01.php">교수</a></li>
+                            <li class="sub"><a href="/kor/sub/02_02.php">퇴임교수</a></li>
+                            <li class="sub"><a href="/kor/sub/02_03.php">직원</a></li>
+                        </ul>
+                    </li>
+                    <!--<li class="main"><a href="/kor/sub/03_01.php"><span>연구</span></a>
+                        <ul id="subSet3">
+                            <li class="sub"><a href="/kor/sub/03_01.php">연구실</a></li>
+                            <li class="sub"><a href="/kor/sub/03_02.php">연구단</a></li>
+                        </ul>
+                    </li>-->
+                    <li class="main"><a href="/kor/sub/03_01.php"><span>연구실</span></a></li>
+                    <li class="main"><a href="/kor/sub/03_02.php"><span>연구센터</span></a></li>
+                    <li class="main"><a href="/kor/sub/04_0106.php"><span>교육</span></a>
+                        <ul id="subSet4">
+                            <li class="sub"><a href="/kor/sub/04_0106.php">학부 교과과정</a></li>
+                            <li class="sub"><a href="/kor/sub/04_02.php">대학원 교과과정</a></li>
+                            <li class="sub"><a href="/kor/sub/04_03.php">학부 규정</a></li>
+                            <li class="sub"><a href="/kor/sub/04_04.php">대학원 규정</a></li>
+                            <!-- <li class="sub"><a href="/kor/sub/04_05.php">학부실험</a></li> -->
+                            <li class="sub"><a href="/kor/sub/04_0503.php">학부실험</a></li>
+                        </ul>
+                    </li>
+                    <li class="main"><a href="/kor/sub/05_01.php"><span>알림</span></a>
+                        <ul id="subSet5">
+                            <li class="sub"><a href="/kor/sub/05_01.php">연구 및 학술 활동</a></li>
+                            <li class="sub"><a href="/kor/sub/05_02.php">세미나</a></li>
+                            <li class="sub"><a href="/kor/sub/05_04.php">학사</a></li>
+                            <li class="sub"><a href="/kor/sub/05_05.php">취업/장학</a></li>
+                            <li class="sub"><a href="/kor/sub/05_06.php">공문서</a></li>
+                            <li class="sub"><a href="/kor/sub/05_03.php">학과 교수 전용</a></li>
+                        </ul>
+                    </li>
+                    <li class="main"><a href="/kor/sub/06_01.php"><span>학교생활</span></a>
+                        <ul id="subSet6">
+                            <li class="sub"><a href="/kor/sub/06_01.php">학교 및 학과 행사</a></li>
+                            <li class="sub"><a href="/kor/sub/06_02.php">동아리 소개</a></li>
+                            <li class="sub"><a href="/kor/sub/06_03.php">포토갤러리</a></li>
+							<li class="sub"><a href="/kor/sub/04_05.php">학사일정</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header><!-- //header -->
+
+<div id="container">
+    <div class="sub_visual"></div>
+
+    <div id="s_top_w">
+        <div class="s_top cf">
+            <ul id="snb" class="cf">
+                <li class="main home"><a href="/"><img src="../images/icon/icon_home.gif" alt="홈으로"/></a></li>
+                <li class="main"><a href="#" class="depth01"><span>알림</span></a>
+                    <ul class="menu_01">
+	<li class="sub"><a href="/kor/sub/01_01.php">화공생명공학</a></li>
+	<li class="sub"><a href="/kor/sub/02_01.php">사람들</a></li>
+	<li class="sub"><a href="/kor/sub/03_01.php">연구실</a></li>
+	<li class="sub"><a href="/kor/sub/03_02.php">연구센터</a></li>
+	<li class="sub"><a href="/kor/sub/04_01.php">교육</a></li>
+	<li class="sub"><a href="/kor/sub/05_01.php">알림</a></li>
+	<li class="sub"><a href="/kor/sub/06_01.php">학교생활</a></li>
+	<li class="sub"><a href="/kor/sub/07_01.php">동문회</a></li>
+</ul>                </li>
+                <li class="main"><a href="#" class="depth02"><span>학사</span></a>
+                    <ul class="menu_02">
+	<li class="sub"><a href="/kor/sub/05_01.php">연구 및 학술 활동</a></li>
+	<li class="sub"><a href="/kor/sub/05_02.php">세미나</a></li>
+	<li class="sub"><a href="/kor/sub/05_04.php">학사</a></li>
+	<li class="sub"><a href="/kor/sub/05_05.php">취업/장학</a></li>
+	<li class="sub"><a href="/kor/sub/05_06.php">공문서</a></li>
+	<li class="sub"><a href="/kor/sub/05_03.php">학과 교수 전용</a></li>
+</ul>                </li>
+            </ul><!-- //snb e -->
+            <script type="text/javascript">
+                $(function () {
+                    $('#snb').nav({
+                        motionType: 'slide'
+                    });
+                })
+            </script>
+            <a href="sitemap.php" class="allMenu"><img src="../images/sub/btn_allMenu.gif" alt="전체메뉴"/></a>
+        </div>
+    </div><!-- s_top_w e -->
+
+    <div id="contents">
+        <div class="s_tt" id="s_tt_05">
+            <div>
+                <p>알림</p>
+                <h2>학사</h2>
+            </div>
+        </div><!-- //s_tt e -->
+
+        <div id="content">
+
+            
+<style>
+    #b_content img {
+        max-width: 840px;
+    }
+</style>
+
+<div id="board_view">
+    <div class="view_content">
+        <p class="bbs_view_tit">
+            <span class="tit">화공생명공학과 대학원 자격시험(QE) 진행 관련 안내 (2026학년도 2학기)</span>
+            <span class="date">2026-09-17</span>
+        </p>
+        <dl class="bbs_view_dl">
+            <dt>작성자 :</dt>
+            <dd>관리자</dd>
+            <dt>조회수 :</dt>
+            <dd>350</dd>
+                            <dt>첨부파일 :</dt>
+                <dd class="file">
+                                            <a href="../../bbs/down.php?download=1&amp;idx=3335">자격시험 양식.zip</a>
+                                    </dd>
+                    </dl>
+        <!-- 글내용 -->
+        <div class="bbs_cont" id="b_content">
+                        <p>&nbsp;</p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-weight: bold; font-size: 9pt; color: rgb(0, 0, 0);">화공생명공학과 대학원 자격시험</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-weight: bold; font-size: 9pt; color: rgb(0, 0, 0);">(QE) </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-weight: bold; font-size: 9pt; color: rgb(0, 0, 0);">진행 관련 안내 </span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-weight: bold; font-size: 9pt; color: rgb(0, 0, 0);">(2026</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-weight: bold; font-size: 9pt; color: rgb(0, 0, 0);">학년도 2</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-weight: bold; font-size: 9pt; color: rgb(0, 0, 0);">학기</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-weight: bold; font-size: 9pt; color: rgb(0, 0, 0);">)</span></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp;</span></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">안녕하세요</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">, </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">학과사무실입니다</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">.</span></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">화공생명공학과 대학원 자격시험</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">(Qualifying Exam, </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">종합시험</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">) </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">진행을 아래와 같이 안내드립니다</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">.</span></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp;</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><o:p></o:p></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">1. </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">시험 진행</span></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp; &nbsp;- </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">자격시험(이하 종합시험으로 기재) <b style="margin: 0px; padding: 0px; border: 0px;"><span style="margin: 0px; padding: 0px; border: 0px;">결과보고서 제출 마감일</span></b></span><b style="margin: 0px; padding: 0px; border: 0px;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">: 2026</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">년 10</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">월 15</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">일</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">(목</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">) 오전</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">까지 제출</span></b></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp;</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><o:p></o:p></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">2. </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">시험 대상&nbsp;</span></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp; &nbsp;- </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">석사 과정 </span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">(3</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">학기 재학생</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">)</span></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp; &nbsp;- </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">석</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">·</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">박 통합</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">, </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">박사 과정 </span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">(4~7</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">학기 재학생</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">)</span></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp; &nbsp;- </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">학</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">·</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">석사 연계과정 입학 학생 </span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">(</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">졸업 직전 학기</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">)</span></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp; &nbsp; &nbsp;&nbsp;</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">* </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">휴학생</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">, </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">수료생</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">, </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">졸업생은 대상에서 제외</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">.</span></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; text-indent: -13.3pt; color: rgb(0, 0, 0);">&nbsp; &nbsp;- 발표 일정과 방식은 지도교수님과 상의하여 진행</span></p><p class="0" style="margin: 0px 0px 0px 30.1pt; border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px; text-indent: -30.1pt;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp; &nbsp; &nbsp; &nbsp;→ </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">장소는 학과세미나실</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">(R521A)</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">를 예약하시어 진행하시면 됩니다</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">. (</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">주심</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">, </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">부심의 경우도 지도교수님과 상의</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">)</span></p><p class="0" style="margin: 0px 0px 0px 30.1pt; border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px; text-indent: -30.1pt;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);"><span style="margin: 0px; padding: 0px; border: 0px; font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 13.3333px;">&nbsp; &nbsp;&nbsp;</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 13.3333px; color: rgb(255, 0, 0);">* 과정 변경후에는 자격시험(종합시험)을 재응시하여 합격해야 합니다. 기존 과목명이 중복되지 않도록 해 주세요.</span>&nbsp;</span></p><p class="0" style="margin: 0px 0px 0px 30.1pt; border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px; text-indent: -30.1pt;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp;</span></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp;</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><o:p></o:p></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">3. </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">제출 서류 </span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">(</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">기한</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">: 2026</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">년 10</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">월 </span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">15</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">일(목) 오전까지</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">)</span></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp; &nbsp;- </span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">(</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">첨부</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">2) </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">또는 </span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">(</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">첨부</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">3) </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">서명본 </span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">1</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">부</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">, </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">증빙용 발표 자료</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">(2page</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">내</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">) 1</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">부&nbsp;</span></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><b style="margin: 0px; padding: 0px; border: 0px;"><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp; &nbsp; &nbsp;→ </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">첨부 서류에 날짜는 공란으로 제출해 주세요</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">.</span></b></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp;</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><o:p></o:p></p><p class="0" style="border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">4. </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">평가 방식</span></p><p class="0" style="margin: 0px 0px 0px 28.2pt; border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px; text-indent: -28.2pt;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp; &nbsp;- </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">종합시험 심사보고서에 학생이 인적사항과 논문제목</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">, </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">인정받기를 희망하는 과목 </span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">2</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">개 기재</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">: </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">발표내용과 연관성이 있는 과목을&nbsp;</span></p><p class="0" style="margin: 0px 0px 0px 28.2pt; border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px; text-indent: -28.2pt;"><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp; &nbsp; &nbsp; &nbsp;체크하여 심사일정에 맞추어 지도교수님께 전달</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">.</span></p><p class="0" style="margin: 0px 0px 0px 28.2pt; border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px; text-indent: -28.2pt;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp; &nbsp;- </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">발표 후 심사 담당 교수님이 학생이 선택한 </span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">2</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">개 과목에 대해서 과목</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">1, </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">과목</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">2</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">에 각각 점수를 개별적으로 기재함</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">: 70</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">점 이상 합격</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">.</span></p><p class="0" style="margin: 0px 0px 0px 28.5pt; border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px; text-indent: -28.5pt;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt;"></span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp; &nbsp;- </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">평가란에 과목</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">1, </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">과목</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">2</span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">에 대해서 최종 합격</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">, </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">불합격을 해당란에 체크한 후 학과사무실에 해당 서류를 제출</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">.</span></p><p class="0" style="margin: 0px 0px 0px 28.5pt; border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px; text-indent: -28.5pt;"><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;<b style="margin: 0px; padding: 0px; border: 0px; color: rgb(102, 102, 102); font-family: 'Nanum Gothic', 나눔고딕, Dotum, 돋움, Gulim, 굴림, Verdana, Tahoma, AppleGothic, sans-serif; font-size: 13px;"><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">→ </span><span style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; font-size: 9pt; color: rgb(0, 0, 0);">첨부 서류에 날짜는 공란으로 제출해 주세요</span><span lang="EN-US" style="margin: 0px; padding: 0px; border: 0px; font-family: 돋움, dotum; letter-spacing: 0pt; font-size: 9pt; color: rgb(0, 0, 0);">.</span></b></span></p><p>&nbsp;</p>        </div>
+    </div>
+    <div class="paging">
+        <dl>
+            <dt>이전글</dt>
+            <dd><a href="/kor/sub/05_04.php?mode=view&idx=3345&">2026학년도 2학기 연구활동종사자 추가 신규교육 안내</a></dd>
+        </dl>
+        <dl>
+            <dt>다음글</dt>
+            <dd><a href="/kor/sub/05_04.php?mode=view&idx=3334&">제 49회 알파시그마누 신입단원 모집</a></dd>
+        </dl>
+    </div>
+</div><!-- board_view e -->
+
+<div class="btn_area">
+    <div class="f_r">
+                        <a href="/kor/sub/05_04.php?">LIST</a>
+    </div>
+</div>
+
+        </div><!-- //content e -->
+    </div>
+
+</div><!-- //container -->
+
+    <footer id="footer">
+        <div class="sitemap_w">
+            <div class="sitemap">
+                <div>
+                    <p><a href="/kor/sub/01_01.php">화공생명공학</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/01_01.php">학과 소개</a></li>
+                        <li><a href="/kor/sub/01_02.php">연혁</a></li>
+                        <li><a href="/kor/sub/01_03.php">오시는 길</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p><a href="/kor/sub/02_01.php">사람들</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/02_01.php">교수</a></li>
+                        <li><a href="/kor/sub/02_02.php">퇴임교수</a></li>
+                        <li><a href="/kor/sub/02_03.php">직원</a></li>
+                    </ul>
+                </div>
+                <div><p><a href="/kor/sub/03_01.php">연구실</a></p></div>
+                <div><p><a href="/kor/sub/03_02.php">연구센터</a></p></div>
+                <div>
+                    <p><a href="/kor/sub/04_01.php">교육</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/04_01.php">학부 교과과정</a></li>
+                        <li><a href="/kor/sub/04_02.php">대학원 교과과정</a></li>
+                        <li><a href="/kor/sub/04_03.php">학부 규정</a></li>
+                        <li><a href="/kor/sub/04_04.php">대학원 규정</a></li>
+                        <!-- <li><a href="/kor/sub/04_05.php">학부실험</a> -->
+                        <li><a href="/kor/sub/04_0503.php">학부실험</a>
+                            <ul>
+                                <!-- <li><a href="/kor/sub/04_05.php">일정</a></li> -->
+                                <li><a href="/kor/sub/04_0502.php">교수게시판</a></li>
+                                <li><a href="/kor/sub/04_0503.php">학생게시판</a></li>
+                                <li><a href="/kor/sub/04_0504.php">건의/질의</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <p><a href="/kor/sub/05_01.php">알림</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/05_01.php">연구 및 학술 활동</a></li>
+                        <li><a href="/kor/sub/05_02.php">세미나</a></li>
+                        <li><a href="/kor/sub/05_04.php">학사</a></li>
+                        <li><a href="/kor/sub/05_05.php">취업/장학</a></li>
+                        <li><a href="/kor/sub/05_06.php">공문서</a></li>
+                        <li><a href="/kor/sub/05_03.php">학과 교수 전용</a></li>
+                    </ul>
+                </div>
+                <div class="mr0">
+                    <p><a href="/kor/sub/06_01.php">학교생활</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/06_01.php">학교 및 학과 행사</a></li>
+                        <li><a href="/kor/sub/06_02.php">동아리 소개</a></li>
+                        <li><a href="/kor/sub/06_03.php">포토갤러리</a></li>
+						<li><a href="/kor/sub/04_05.php">학사일정</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div><!-- sitemap_w e -->
+
+        <div class="ftx">
+            <p class="f_logo"><img src="/kor/images/common/f_logo.gif" alt=""/></p>
+            <div class="f_txt">
+                <ul>
+                    <li><a href="/kor/index.php">KOREAN</a></li>
+                    <li><a href="/eng/index.php">ENGLISH</a></li>
+                </ul>
+                <p>
+                    서울특별시 마포구 백범로35 (신수동) R관 521호&nbsp;&nbsp;&nbsp;&nbsp;
+                    TEL. 02)705-8474&nbsp;&nbsp;&nbsp;&nbsp;
+                    FAX. 02)711-0439<br/>
+                    COPYRIGHT (C) 1976~2010 서강대학교 화공생명공학과 ALL RIGHTS RESERVED.
+                                    </p>
+            </div>
+            <div class="quick_link">
+                <form method="post">
+                    <fieldset>
+                        <legend>관련사이트 바로가기</legend>
+                        <select onchange="head_select(this);">
+                            <option value="">Quick Link</option>
+                            <!-- <option value="http://www.naver.com">네이버</option> -->
+							<option value="http://sogang.ac.kr/bachelor/index.html">학부 학사공지</option>
+							<option value="https://gradsch.sogang.ac.kr/front/cmsboardlist.do?siteId=gradsch&bbsConfigFK=401">일반대학원 학사공지</option>
+                        </select>
+                    </fieldset>
+                </form>
+            </div>
+            <script type="text/javascript">
+                //관련사이트로 바로이동
+                function head_select(sel) {
+                    var idx = sel.selectedIndex;
+                    var openNewWindow = window.open("about:blank");
+                    openNewWindow.location.href = sel.value;
+                }
+            </script>
+        </div>
+    </footer><!-- //footer -->
+
+        </div>
+
+</div>
+
+</body>
+</html>

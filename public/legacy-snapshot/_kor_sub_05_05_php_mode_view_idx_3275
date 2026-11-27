@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <title>서강대학교</title>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<!-- <meta http-equiv="refresh" content="0; url=http://easeldesign.kr/parking/wait.html"> -->
+    <meta name="format-detection" content="telephone=no"/>
+    <link href="/kor/css/import.css?v=250920" rel="stylesheet" type="text/css"/>
+    <!--[if lt IE 9]>
+    <script src="/kor/js/html5shiv.js"></script>
+    <![endif]-->
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.9.1/themes/base/jquery-ui.css" rel="stylesheet" type="text/css">
+    <script type="text/javascript" src="/kor/js/jquery-1.12.4.min.js"></script>
+    <script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.9.1/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="/kor/js/jquery.bxslider.min.js"></script>
+    <script type="text/javascript" src="/kor/js/nav.js"></script>
+    <script type="text/javascript" src="/kor/js/jquery.dbQuickBanner.js"></script>
+    <script type="text/javascript" src="/kor/js/common.js"></script>
+    <script type="text/javascript" src="/js/angular.min.js"></script>
+    <script type="text/javascript">
+        var dep1_id = "05";
+        var dep1_tit = "알림";
+        var dep2_tit = "취업/장학";
+    </script>
+    <script type="text/javascript">
+        $(function () {
+            $('#gnb').nav();
+        })
+    </script>
+</head>
+
+<body id="sub">
+<!-- 팝업영역 start -->
+<!-- <div class="pop_w" id="pop_01">
+	<div class="popup">
+		<p><a href="#"><img src="/kor/images/popup/pop_01.jpg" alt="2016 2학기 수강 신청 관련 공지 - 화공수학Ⅱ수강 안내" /></a></p>
+		<span><input type="checkbox" name="close_01" id="chk" /><label for="chk">오늘 하루 그만보기</label></span>
+		<a href="#n" onclick="hidePopup('01');return false;" class="btn_p_close"><img src="/kor/images/popup/btn_p_close.png" alt="닫기" /></a>
+	</div>
+</div>
+<script>
+	if (GetCookie( "popup_01" ) == "done"){
+		$("#pop_01").hide();
+	}
+</script> -->
+<!-- 팝업영역 end -->
+<div id="wrap">
+    <header id="header">
+        <div id="h_top">
+            <div>
+                <ul class="lnb01 f_l">
+                    <li><a href="/kor/sub/sitemap.php">SITEMAP</a></li>
+                    <!-- <li><a href="/eng">ENGLISH</a></li> -->
+                    <li><a href="/eng/index.php">ENGLISH</a></li>
+                </ul>
+                <ul class="lnb02 f_r">
+                    <li><a href="http://www.sogang.ac.kr" target="_blank" title="새창열림">서강대학교</a></li>
+                    <li><a href="http://admission.sogang.ac.kr/admission/html/main/main.asp" target="_blank"
+                           title="새창열림">서강대학교 입학처</a></li>
+                    <li><a href="http://eng.sogang.ac.kr " target="_blank" title="새창열림">공과대학</a></li>
+                    <li><a href="http://library.sogang.ac.kr" target="_blank" title="새창열림">도서관</a></li>
+                    <li><a href="http://bk21cheme.sogang.ac.kr/kor" target="_blank" title="새창열림">BK21(FOUR)</a></li>
+                    <li><a href="/kor/sub/08_01.php">학과회의실 예약</a></li>
+                    <!-- <li><a href="http://cxenergy.sogang.ac.kr" target="_blank" title="새창열림">에너지인력양성사업단</a></li> -->
+                </ul>
+            </div>
+        </div><!-- h_top e -->
+
+        <div class="header cf">
+            <h1><a href="/"><img src="/kor/images/common/logo.jpg" alt="서강대학교 SOGANG UNIVERSITY"/></a></h1>
+            <nav>
+                <ul id="gnb">
+                    <li class="main"><a href="/kor/sub/01_01.php"><span>화공생명공학</span></a>
+                        <ul id="subSet1">
+                            <li class="sub"><a href="/kor/sub/01_01.php">학과 소개</a></li>
+                            <li class="sub"><a href="/kor/sub/01_02.php">연혁</a></li>
+                            <li class="sub"><a href="/kor/sub/01_03.php">오시는 길</a></li>
+                        </ul>
+                    </li>
+                    <li class="main"><a href="/kor/sub/02_01.php"><span>사람들</span></a>
+                        <ul id="subSet2">
+                            <li class="sub"><a href="/kor/sub/02_01.php">교수</a></li>
+                            <li class="sub"><a href="/kor/sub/02_02.php">퇴임교수</a></li>
+                            <li class="sub"><a href="/kor/sub/02_03.php">직원</a></li>
+                        </ul>
+                    </li>
+                    <!--<li class="main"><a href="/kor/sub/03_01.php"><span>연구</span></a>
+                        <ul id="subSet3">
+                            <li class="sub"><a href="/kor/sub/03_01.php">연구실</a></li>
+                            <li class="sub"><a href="/kor/sub/03_02.php">연구단</a></li>
+                        </ul>
+                    </li>-->
+                    <li class="main"><a href="/kor/sub/03_01.php"><span>연구실</span></a></li>
+                    <li class="main"><a href="/kor/sub/03_02.php"><span>연구센터</span></a></li>
+                    <li class="main"><a href="/kor/sub/04_0106.php"><span>교육</span></a>
+                        <ul id="subSet4">
+                            <li class="sub"><a href="/kor/sub/04_0106.php">학부 교과과정</a></li>
+                            <li class="sub"><a href="/kor/sub/04_02.php">대학원 교과과정</a></li>
+                            <li class="sub"><a href="/kor/sub/04_03.php">학부 규정</a></li>
+                            <li class="sub"><a href="/kor/sub/04_04.php">대학원 규정</a></li>
+                            <!-- <li class="sub"><a href="/kor/sub/04_05.php">학부실험</a></li> -->
+                            <li class="sub"><a href="/kor/sub/04_0503.php">학부실험</a></li>
+                        </ul>
+                    </li>
+                    <li class="main"><a href="/kor/sub/05_01.php"><span>알림</span></a>
+                        <ul id="subSet5">
+                            <li class="sub"><a href="/kor/sub/05_01.php">연구 및 학술 활동</a></li>
+                            <li class="sub"><a href="/kor/sub/05_02.php">세미나</a></li>
+                            <li class="sub"><a href="/kor/sub/05_04.php">학사</a></li>
+                            <li class="sub"><a href="/kor/sub/05_05.php">취업/장학</a></li>
+                            <li class="sub"><a href="/kor/sub/05_06.php">공문서</a></li>
+                            <li class="sub"><a href="/kor/sub/05_03.php">학과 교수 전용</a></li>
+                        </ul>
+                    </li>
+                    <li class="main"><a href="/kor/sub/06_01.php"><span>학교생활</span></a>
+                        <ul id="subSet6">
+                            <li class="sub"><a href="/kor/sub/06_01.php">학교 및 학과 행사</a></li>
+                            <li class="sub"><a href="/kor/sub/06_02.php">동아리 소개</a></li>
+                            <li class="sub"><a href="/kor/sub/06_03.php">포토갤러리</a></li>
+							<li class="sub"><a href="/kor/sub/04_05.php">학사일정</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header><!-- //header -->
+
+<div id="container">
+    <div class="sub_visual"></div>
+
+    <div id="s_top_w">
+        <div class="s_top cf">
+            <ul id="snb" class="cf">
+                <li class="main home"><a href="/"><img src="../images/icon/icon_home.gif" alt="홈으로"/></a></li>
+                <li class="main"><a href="#" class="depth01"><span>알림</span></a>
+                    <ul class="menu_01">
+	<li class="sub"><a href="/kor/sub/01_01.php">화공생명공학</a></li>
+	<li class="sub"><a href="/kor/sub/02_01.php">사람들</a></li>
+	<li class="sub"><a href="/kor/sub/03_01.php">연구실</a></li>
+	<li class="sub"><a href="/kor/sub/03_02.php">연구센터</a></li>
+	<li class="sub"><a href="/kor/sub/04_01.php">교육</a></li>
+	<li class="sub"><a href="/kor/sub/05_01.php">알림</a></li>
+	<li class="sub"><a href="/kor/sub/06_01.php">학교생활</a></li>
+	<li class="sub"><a href="/kor/sub/07_01.php">동문회</a></li>
+</ul>                </li>
+                <li class="main"><a href="#" class="depth02"><span>취업/장학</span></a>
+                    <ul class="menu_02">
+	<li class="sub"><a href="/kor/sub/05_01.php">연구 및 학술 활동</a></li>
+	<li class="sub"><a href="/kor/sub/05_02.php">세미나</a></li>
+	<li class="sub"><a href="/kor/sub/05_04.php">학사</a></li>
+	<li class="sub"><a href="/kor/sub/05_05.php">취업/장학</a></li>
+	<li class="sub"><a href="/kor/sub/05_06.php">공문서</a></li>
+	<li class="sub"><a href="/kor/sub/05_03.php">학과 교수 전용</a></li>
+</ul>                </li>
+            </ul><!-- //snb e -->
+            <script type="text/javascript">
+                $(function () {
+                    $('#snb').nav({
+                        motionType: 'slide'
+                    });
+                })
+            </script>
+            <a href="sitemap.php" class="allMenu"><img src="../images/sub/btn_allMenu.gif" alt="전체메뉴"/></a>
+        </div>
+    </div><!-- s_top_w e -->
+
+    <div id="contents">
+        <div class="s_tt" id="s_tt_05">
+            <div>
+                <p>알림</p>
+                <h2>취업/장학</h2>
+            </div>
+        </div><!-- //s_tt e -->
+
+        <div id="content">
+
+            
+<style>
+    #b_content img {
+        max-width: 840px;
+    }
+</style>
+
+<div id="board_view">
+    <div class="view_content">
+        <p class="bbs_view_tit">
+            <span class="tit">2026 한국공학한림원 산하 차세대공학리더 YEHS 회원 모집 공고 (~4/29)</span>
+            <span class="date">2026-04-16</span>
+        </p>
+        <dl class="bbs_view_dl">
+            <dt>작성자 :</dt>
+            <dd>관리자</dd>
+            <dt>조회수 :</dt>
+            <dd>340</dd>
+                            <dt>첨부파일 :</dt>
+                <dd class="file">
+                                            <a href="../../bbs/down.php?download=1&amp;idx=3275">2026 한국공학한림원 차세대공학리더 YEHS.zip</a>
+                                    </dd>
+                    </dl>
+        <!-- 글내용 -->
+        <div class="bbs_cont" id="b_content">
+                        <p style="box-sizing: border-box; position: relative; border: 0px; font-size: 14px; vertical-align: top; color: rgb(85, 85, 85); font-family: 맑은고딕, " malgun="" gothic",="" dotum,="" 돋움,="" arial,="" sans-serif;="" letter-spacing:="" -0.35px;="" text-align:="" center;="" line-height:="" 1.5;"=""><span style="box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; font-size: 12px; vertical-align: top; color: rgb(17, 17, 17); font-family: Verdana, sans-serif;"><b style="box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top;"><span style="box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; font-size: 14pt; vertical-align: top;">[한국공학한림원 산하 차세대공학리더&nbsp;YEHS&nbsp;회원 모집 공고]</span></b></span></p><p style="box-sizing: border-box; position: relative; border: 0px; font-size: 14px; vertical-align: top; color: rgb(85, 85, 85); font-family: 맑은고딕, 'Malgun Gothic', Dotum, 돋움, Arial, sans-serif; letter-spacing: -0.35px;">&nbsp;</p><p style="box-sizing: border-box; position: relative; border: 0px; font-size: 14px; vertical-align: top; color: rgb(85, 85, 85); font-family: 맑은고딕, " malgun="" gothic",="" dotum,="" 돋움,="" arial,="" sans-serif;="" letter-spacing:="" -0.35px;="" line-height:="" 1.5;"=""><span style="box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; font-size: 11pt; vertical-align: top; color: rgb(17, 17, 17); font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif;">한국공학한림원 산하 차세대공학리더&nbsp;YEHS (Young Engineers Honor Society)의 회원으로 활동할 학생들을 모집합니다.</span></p><p style="box-sizing: border-box; position: relative; border: 0px; vertical-align: top; color: rgb(85, 85, 85); letter-spacing: -0.35px; line-height: 1.5;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">한국공학한림원(NAEK)는 학계,&nbsp;산업계 및 국가기관 등에서 기술 발전에 현저한 공을 세운 공학기술인을 발굴하여 우대하고,&nbsp;공학기술과 관련된 학술연구와 지원사업을 통해 국가의 창조적인 공학기술 개발과 지속적인 발전에 기여하고자 설립된 단체입니다.</span></p><p style="box-sizing: border-box; position: relative; border: 0px; vertical-align: top; color: rgb(85, 85, 85); letter-spacing: -0.35px; line-height: 1.5;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">NAEK Forum은 한국공학한림원 회원을 비롯한 산업기술 관련 기관장 등 지도급자 인사분들이 참석,&nbsp;국내외&nbsp;CEO,&nbsp;정책입안자,&nbsp;각 분야 최고 전문가를 연사/패널로 초청하여&nbsp;산업기술정책,&nbsp;공학교육,&nbsp;산업발전 전략에 대한 토론을 진행하고 그 결과물을 널리 공유하는 것을 목적으로 하는 포럼입니다.</span></p><p style="box-sizing: border-box; position: relative; border: 0px; vertical-align: top; color: rgb(85, 85, 85); letter-spacing: -0.35px; line-height: 1.5;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">NAEK&nbsp;포럼에는 리더급 학생들을 초청하여 엔지니어로서의 자긍심을 심어주고자 공과대학 학부과정 재학생을 초청하며,&nbsp;</span><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">이번 제285회&nbsp;5월&nbsp;NAEK&nbsp;포럼에는&nbsp;1차 서류접수, 2차 면접 선발 후 공과대학장님 승인을 거쳐 서강대학교 학부생&nbsp;2명이 초청받아 참석하게 될 예정입니다.&nbsp;</span></p><p style="box-sizing: border-box; position: relative; border: 0px; vertical-align: top; color: rgb(85, 85, 85); letter-spacing: -0.35px; line-height: 1.5;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">선정된 학생들은&nbsp;5월 18일 월요일 17시에 예정된&nbsp;NAEK&nbsp;포럼 및&nbsp;YEHS&nbsp;신입회원&nbsp;OT에 반드시&nbsp;참여하셔야 합니다.</span><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">또한 이렇게 추천받은 학생들은 한국공학한림원 산하의 대학생 모임&nbsp;YEHS (Young Engineers Honor Society)에 입회하게 됩니다.</span><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">YEHS는 여러 학교에서 다양한 전공에 몸담고 있는 공학도 약 2,000명 사이의 교류를 활성화하고 장기적으로 전국적인 규모의 공대생 네트워크를 구축하기 위해&nbsp;국내 여러 대학의 공학도들이 모여 설립한 조직입니다.&nbsp;주요 활동으로는 세미나,&nbsp;주니어공학교실,&nbsp;고교방문전공설명회,&nbsp;리더십강좌,&nbsp;산업체 방문 등이 있습니다.</span></p><p style="box-sizing: border-box; position: relative; border: 0px; vertical-align: top; color: rgb(85, 85, 85); letter-spacing: -0.35px; line-height: 1.5;"><font face="나눔고딕코딩, NanumGothicCoding, sans-serif"><span style="font-size: 13.3333px;"><br style="box-sizing: border-box; color: rgb(17, 17, 17);"></span></font><span style="font-family: sans-serif; font-size: 12px; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);"><span style="box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt;">자세한 사항은 첨부파일 및 홈페이지(</span><span style="box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt;">&nbsp;</span></span><a target="_blank" href="https://www.naekyehs.org/" style="font-family: sans-serif; font-size: 12px; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; display: inline-block; cursor: pointer; text-decoration: none;"><span style="box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt;">https://www.naekyehs.org</span></a><span style="font-family: sans-serif; font-size: 12px; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);"><span style="box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt;">&nbsp;</span><span style="box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt;">)를&nbsp;참고하시기 바랍니다.</span></span></p><p style="box-sizing: border-box; position: relative; border: 0px; vertical-align: top; color: rgb(85, 85, 85); letter-spacing: -0.35px; line-height: 1.5;"><font face="나눔고딕코딩, NanumGothicCoding, sans-serif"><span style="font-size: 13.3333px;"><br style="box-sizing: border-box; color: rgb(17, 17, 17);"></span></font><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 9pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);"><b><span style="font-size: 11pt; font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif;">* 지원 및 선발 개요</span></b></span><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">■&nbsp;접수 기한: 2026. 04. 15(수) ~ 04. 29(수) (29일&nbsp;23시&nbsp;59분 도착에 한함.)</span><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">■&nbsp;참여 방법:&nbsp;이메일 접수(첨부파일의 지원서를 작성하여&nbsp;wongyu.lee@yehs.or.kr로 전송,&nbsp;파일명:&nbsp;학과_학번_이름)</span><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">■&nbsp;지원 자격:</span><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">&nbsp; &nbsp; &nbsp; 1.&nbsp;화공생명공학과, 전자공학과, 기계공학과, 시스템반도체공학과, 반도체공학과&nbsp;학부 1학년-3학년 재학생</span><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">&nbsp; &nbsp; &nbsp; 2. 전체 학점(CGPA) 3.3 / 4.5 (3.0 / 4.3) 이상</span><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">&nbsp; &nbsp; &nbsp; 3. 한국공학한림원 차세대공학리더 활동 1년 이상 할 수 있는 학생</span><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">&nbsp; &nbsp; &nbsp; 4.&nbsp;5/18(월) 17시&nbsp;NAEK&nbsp;포럼 및&nbsp;YEHS&nbsp;자체&nbsp;OT&nbsp;참석 가능 학생</span><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">■&nbsp;선발 방법:&nbsp;지원자 중&nbsp;1차 서류 심사 후 면접을 통해 선발</span><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">■&nbsp;면접 일시:&nbsp;추후 서류 합격자 개별통지</span><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">■&nbsp;선발 인원: 2명</span><br style="box-sizing: border-box; color: rgb(17, 17, 17); font-family: sans-serif; font-size: 12px;"><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif; font-size: 11pt; box-sizing: border-box; position: relative; margin: 0px; padding: 0px; border: 0px; vertical-align: top; color: rgb(17, 17, 17);">■&nbsp;문의: YEHS&nbsp;서강대학교 대표 이원규 (화공생명공학과&nbsp;3학년&nbsp;010-4086-9783)</span></p><p>&nbsp;</p>        </div>
+    </div>
+    <div class="paging">
+        <dl>
+            <dt>이전글</dt>
+            <dd><a href="/kor/sub/05_05.php?mode=view&idx=3279&">2026년도 하반기 (주)한주 신입사원 채용 공고</a></dd>
+        </dl>
+        <dl>
+            <dt>다음글</dt>
+            <dd><a href="/kor/sub/05_05.php?mode=view&idx=3273&">(대학원생)현대모비스 채용상담회 안내</a></dd>
+        </dl>
+    </div>
+</div><!-- board_view e -->
+
+<div class="btn_area">
+    <div class="f_r">
+                        <a href="/kor/sub/05_05.php?">LIST</a>
+    </div>
+</div>
+
+        </div><!-- //content e -->
+    </div>
+
+</div><!-- //container -->
+
+    <footer id="footer">
+        <div class="sitemap_w">
+            <div class="sitemap">
+                <div>
+                    <p><a href="/kor/sub/01_01.php">화공생명공학</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/01_01.php">학과 소개</a></li>
+                        <li><a href="/kor/sub/01_02.php">연혁</a></li>
+                        <li><a href="/kor/sub/01_03.php">오시는 길</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p><a href="/kor/sub/02_01.php">사람들</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/02_01.php">교수</a></li>
+                        <li><a href="/kor/sub/02_02.php">퇴임교수</a></li>
+                        <li><a href="/kor/sub/02_03.php">직원</a></li>
+                    </ul>
+                </div>
+                <div><p><a href="/kor/sub/03_01.php">연구실</a></p></div>
+                <div><p><a href="/kor/sub/03_02.php">연구센터</a></p></div>
+                <div>
+                    <p><a href="/kor/sub/04_01.php">교육</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/04_01.php">학부 교과과정</a></li>
+                        <li><a href="/kor/sub/04_02.php">대학원 교과과정</a></li>
+                        <li><a href="/kor/sub/04_03.php">학부 규정</a></li>
+                        <li><a href="/kor/sub/04_04.php">대학원 규정</a></li>
+                        <!-- <li><a href="/kor/sub/04_05.php">학부실험</a> -->
+                        <li><a href="/kor/sub/04_0503.php">학부실험</a>
+                            <ul>
+                                <!-- <li><a href="/kor/sub/04_05.php">일정</a></li> -->
+                                <li><a href="/kor/sub/04_0502.php">교수게시판</a></li>
+                                <li><a href="/kor/sub/04_0503.php">학생게시판</a></li>
+                                <li><a href="/kor/sub/04_0504.php">건의/질의</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <p><a href="/kor/sub/05_01.php">알림</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/05_01.php">연구 및 학술 활동</a></li>
+                        <li><a href="/kor/sub/05_02.php">세미나</a></li>
+                        <li><a href="/kor/sub/05_04.php">학사</a></li>
+                        <li><a href="/kor/sub/05_05.php">취업/장학</a></li>
+                        <li><a href="/kor/sub/05_06.php">공문서</a></li>
+                        <li><a href="/kor/sub/05_03.php">학과 교수 전용</a></li>
+                    </ul>
+                </div>
+                <div class="mr0">
+                    <p><a href="/kor/sub/06_01.php">학교생활</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/06_01.php">학교 및 학과 행사</a></li>
+                        <li><a href="/kor/sub/06_02.php">동아리 소개</a></li>
+                        <li><a href="/kor/sub/06_03.php">포토갤러리</a></li>
+						<li><a href="/kor/sub/04_05.php">학사일정</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div><!-- sitemap_w e -->
+
+        <div class="ftx">
+            <p class="f_logo"><img src="/kor/images/common/f_logo.gif" alt=""/></p>
+            <div class="f_txt">
+                <ul>
+                    <li><a href="/kor/index.php">KOREAN</a></li>
+                    <li><a href="/eng/index.php">ENGLISH</a></li>
+                </ul>
+                <p>
+                    서울특별시 마포구 백범로35 (신수동) R관 521호&nbsp;&nbsp;&nbsp;&nbsp;
+                    TEL. 02)705-8474&nbsp;&nbsp;&nbsp;&nbsp;
+                    FAX. 02)711-0439<br/>
+                    COPYRIGHT (C) 1976~2010 서강대학교 화공생명공학과 ALL RIGHTS RESERVED.
+                                    </p>
+            </div>
+            <div class="quick_link">
+                <form method="post">
+                    <fieldset>
+                        <legend>관련사이트 바로가기</legend>
+                        <select onchange="head_select(this);">
+                            <option value="">Quick Link</option>
+                            <!-- <option value="http://www.naver.com">네이버</option> -->
+							<option value="http://sogang.ac.kr/bachelor/index.html">학부 학사공지</option>
+							<option value="https://gradsch.sogang.ac.kr/front/cmsboardlist.do?siteId=gradsch&bbsConfigFK=401">일반대학원 학사공지</option>
+                        </select>
+                    </fieldset>
+                </form>
+            </div>
+            <script type="text/javascript">
+                //관련사이트로 바로이동
+                function head_select(sel) {
+                    var idx = sel.selectedIndex;
+                    var openNewWindow = window.open("about:blank");
+                    openNewWindow.location.href = sel.value;
+                }
+            </script>
+        </div>
+    </footer><!-- //footer -->
+
+        </div>
+
+</div>
+
+</body>
+</html>

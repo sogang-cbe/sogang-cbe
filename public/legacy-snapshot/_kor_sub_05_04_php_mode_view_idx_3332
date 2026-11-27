@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <title>서강대학교</title>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<!-- <meta http-equiv="refresh" content="0; url=http://easeldesign.kr/parking/wait.html"> -->
+    <meta name="format-detection" content="telephone=no"/>
+    <link href="/kor/css/import.css?v=250920" rel="stylesheet" type="text/css"/>
+    <!--[if lt IE 9]>
+    <script src="/kor/js/html5shiv.js"></script>
+    <![endif]-->
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.9.1/themes/base/jquery-ui.css" rel="stylesheet" type="text/css">
+    <script type="text/javascript" src="/kor/js/jquery-1.12.4.min.js"></script>
+    <script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.9.1/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="/kor/js/jquery.bxslider.min.js"></script>
+    <script type="text/javascript" src="/kor/js/nav.js"></script>
+    <script type="text/javascript" src="/kor/js/jquery.dbQuickBanner.js"></script>
+    <script type="text/javascript" src="/kor/js/common.js"></script>
+    <script type="text/javascript" src="/js/angular.min.js"></script>
+    <script type="text/javascript">
+        var dep1_id = "05";
+        var dep1_tit = "알림";
+        var dep2_tit = "학사";
+    </script>
+    <script type="text/javascript">
+        $(function () {
+            $('#gnb').nav();
+        })
+    </script>
+</head>
+
+<body id="sub">
+<!-- 팝업영역 start -->
+<!-- <div class="pop_w" id="pop_01">
+	<div class="popup">
+		<p><a href="#"><img src="/kor/images/popup/pop_01.jpg" alt="2016 2학기 수강 신청 관련 공지 - 화공수학Ⅱ수강 안내" /></a></p>
+		<span><input type="checkbox" name="close_01" id="chk" /><label for="chk">오늘 하루 그만보기</label></span>
+		<a href="#n" onclick="hidePopup('01');return false;" class="btn_p_close"><img src="/kor/images/popup/btn_p_close.png" alt="닫기" /></a>
+	</div>
+</div>
+<script>
+	if (GetCookie( "popup_01" ) == "done"){
+		$("#pop_01").hide();
+	}
+</script> -->
+<!-- 팝업영역 end -->
+<div id="wrap">
+    <header id="header">
+        <div id="h_top">
+            <div>
+                <ul class="lnb01 f_l">
+                    <li><a href="/kor/sub/sitemap.php">SITEMAP</a></li>
+                    <!-- <li><a href="/eng">ENGLISH</a></li> -->
+                    <li><a href="/eng/index.php">ENGLISH</a></li>
+                </ul>
+                <ul class="lnb02 f_r">
+                    <li><a href="http://www.sogang.ac.kr" target="_blank" title="새창열림">서강대학교</a></li>
+                    <li><a href="http://admission.sogang.ac.kr/admission/html/main/main.asp" target="_blank"
+                           title="새창열림">서강대학교 입학처</a></li>
+                    <li><a href="http://eng.sogang.ac.kr " target="_blank" title="새창열림">공과대학</a></li>
+                    <li><a href="http://library.sogang.ac.kr" target="_blank" title="새창열림">도서관</a></li>
+                    <li><a href="http://bk21cheme.sogang.ac.kr/kor" target="_blank" title="새창열림">BK21(FOUR)</a></li>
+                    <li><a href="/kor/sub/08_01.php">학과회의실 예약</a></li>
+                    <!-- <li><a href="http://cxenergy.sogang.ac.kr" target="_blank" title="새창열림">에너지인력양성사업단</a></li> -->
+                </ul>
+            </div>
+        </div><!-- h_top e -->
+
+        <div class="header cf">
+            <h1><a href="/"><img src="/kor/images/common/logo.jpg" alt="서강대학교 SOGANG UNIVERSITY"/></a></h1>
+            <nav>
+                <ul id="gnb">
+                    <li class="main"><a href="/kor/sub/01_01.php"><span>화공생명공학</span></a>
+                        <ul id="subSet1">
+                            <li class="sub"><a href="/kor/sub/01_01.php">학과 소개</a></li>
+                            <li class="sub"><a href="/kor/sub/01_02.php">연혁</a></li>
+                            <li class="sub"><a href="/kor/sub/01_03.php">오시는 길</a></li>
+                        </ul>
+                    </li>
+                    <li class="main"><a href="/kor/sub/02_01.php"><span>사람들</span></a>
+                        <ul id="subSet2">
+                            <li class="sub"><a href="/kor/sub/02_01.php">교수</a></li>
+                            <li class="sub"><a href="/kor/sub/02_02.php">퇴임교수</a></li>
+                            <li class="sub"><a href="/kor/sub/02_03.php">직원</a></li>
+                        </ul>
+                    </li>
+                    <!--<li class="main"><a href="/kor/sub/03_01.php"><span>연구</span></a>
+                        <ul id="subSet3">
+                            <li class="sub"><a href="/kor/sub/03_01.php">연구실</a></li>
+                            <li class="sub"><a href="/kor/sub/03_02.php">연구단</a></li>
+                        </ul>
+                    </li>-->
+                    <li class="main"><a href="/kor/sub/03_01.php"><span>연구실</span></a></li>
+                    <li class="main"><a href="/kor/sub/03_02.php"><span>연구센터</span></a></li>
+                    <li class="main"><a href="/kor/sub/04_0106.php"><span>교육</span></a>
+                        <ul id="subSet4">
+                            <li class="sub"><a href="/kor/sub/04_0106.php">학부 교과과정</a></li>
+                            <li class="sub"><a href="/kor/sub/04_02.php">대학원 교과과정</a></li>
+                            <li class="sub"><a href="/kor/sub/04_03.php">학부 규정</a></li>
+                            <li class="sub"><a href="/kor/sub/04_04.php">대학원 규정</a></li>
+                            <!-- <li class="sub"><a href="/kor/sub/04_05.php">학부실험</a></li> -->
+                            <li class="sub"><a href="/kor/sub/04_0503.php">학부실험</a></li>
+                        </ul>
+                    </li>
+                    <li class="main"><a href="/kor/sub/05_01.php"><span>알림</span></a>
+                        <ul id="subSet5">
+                            <li class="sub"><a href="/kor/sub/05_01.php">연구 및 학술 활동</a></li>
+                            <li class="sub"><a href="/kor/sub/05_02.php">세미나</a></li>
+                            <li class="sub"><a href="/kor/sub/05_04.php">학사</a></li>
+                            <li class="sub"><a href="/kor/sub/05_05.php">취업/장학</a></li>
+                            <li class="sub"><a href="/kor/sub/05_06.php">공문서</a></li>
+                            <li class="sub"><a href="/kor/sub/05_03.php">학과 교수 전용</a></li>
+                        </ul>
+                    </li>
+                    <li class="main"><a href="/kor/sub/06_01.php"><span>학교생활</span></a>
+                        <ul id="subSet6">
+                            <li class="sub"><a href="/kor/sub/06_01.php">학교 및 학과 행사</a></li>
+                            <li class="sub"><a href="/kor/sub/06_02.php">동아리 소개</a></li>
+                            <li class="sub"><a href="/kor/sub/06_03.php">포토갤러리</a></li>
+							<li class="sub"><a href="/kor/sub/04_05.php">학사일정</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header><!-- //header -->
+
+<div id="container">
+    <div class="sub_visual"></div>
+
+    <div id="s_top_w">
+        <div class="s_top cf">
+            <ul id="snb" class="cf">
+                <li class="main home"><a href="/"><img src="../images/icon/icon_home.gif" alt="홈으로"/></a></li>
+                <li class="main"><a href="#" class="depth01"><span>알림</span></a>
+                    <ul class="menu_01">
+	<li class="sub"><a href="/kor/sub/01_01.php">화공생명공학</a></li>
+	<li class="sub"><a href="/kor/sub/02_01.php">사람들</a></li>
+	<li class="sub"><a href="/kor/sub/03_01.php">연구실</a></li>
+	<li class="sub"><a href="/kor/sub/03_02.php">연구센터</a></li>
+	<li class="sub"><a href="/kor/sub/04_01.php">교육</a></li>
+	<li class="sub"><a href="/kor/sub/05_01.php">알림</a></li>
+	<li class="sub"><a href="/kor/sub/06_01.php">학교생활</a></li>
+	<li class="sub"><a href="/kor/sub/07_01.php">동문회</a></li>
+</ul>                </li>
+                <li class="main"><a href="#" class="depth02"><span>학사</span></a>
+                    <ul class="menu_02">
+	<li class="sub"><a href="/kor/sub/05_01.php">연구 및 학술 활동</a></li>
+	<li class="sub"><a href="/kor/sub/05_02.php">세미나</a></li>
+	<li class="sub"><a href="/kor/sub/05_04.php">학사</a></li>
+	<li class="sub"><a href="/kor/sub/05_05.php">취업/장학</a></li>
+	<li class="sub"><a href="/kor/sub/05_06.php">공문서</a></li>
+	<li class="sub"><a href="/kor/sub/05_03.php">학과 교수 전용</a></li>
+</ul>                </li>
+            </ul><!-- //snb e -->
+            <script type="text/javascript">
+                $(function () {
+                    $('#snb').nav({
+                        motionType: 'slide'
+                    });
+                })
+            </script>
+            <a href="sitemap.php" class="allMenu"><img src="../images/sub/btn_allMenu.gif" alt="전체메뉴"/></a>
+        </div>
+    </div><!-- s_top_w e -->
+
+    <div id="contents">
+        <div class="s_tt" id="s_tt_05">
+            <div>
+                <p>알림</p>
+                <h2>학사</h2>
+            </div>
+        </div><!-- //s_tt e -->
+
+        <div id="content">
+
+            
+<style>
+    #b_content img {
+        max-width: 840px;
+    }
+</style>
+
+<div id="board_view">
+    <div class="view_content">
+        <p class="bbs_view_tit">
+            <span class="tit">2026-2학기 연구실안전 신규교육 실시 안내</span>
+            <span class="date">2026-09-15</span>
+        </p>
+        <dl class="bbs_view_dl">
+            <dt>작성자 :</dt>
+            <dd>관리자</dd>
+            <dt>조회수 :</dt>
+            <dd>188</dd>
+                    </dl>
+        <!-- 글내용 -->
+        <div class="bbs_cont" id="b_content">
+                        <p><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif;"><b><span style="font-size: 10pt;">학과사무실입니다.</span></b></span></p><p><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif;"><b><span style="font-size: 10pt;">26-2학기 신규 연구활동종사자들은(신입생) 아래 일정 참조하셔서 연구실안전 신규교육을 필히 이수하시기 바랍니다.</span></b></span></p><p><span style="font-family: 나눔고딕코딩, NanumGothicCoding, sans-serif;"><b><span style="font-size: 10pt;">수고하세요.</span></b></span></p><p>&nbsp;</p><p><img src="data:image/png;base64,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" alt="">&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>        </div>
+    </div>
+    <div class="paging">
+        <dl>
+            <dt>이전글</dt>
+            <dd><a href="/kor/sub/05_04.php?mode=view&idx=3333&">제 49회 알파시그마누 신입단원 모집</a></dd>
+        </dl>
+        <dl>
+            <dt>다음글</dt>
+            <dd><a href="/kor/sub/05_04.php?mode=view&idx=3330&">리치과학관 5층 출입구 택배 관리 방안 공지 건</a></dd>
+        </dl>
+    </div>
+</div><!-- board_view e -->
+
+<div class="btn_area">
+    <div class="f_r">
+                        <a href="/kor/sub/05_04.php?">LIST</a>
+    </div>
+</div>
+
+        </div><!-- //content e -->
+    </div>
+
+</div><!-- //container -->
+
+    <footer id="footer">
+        <div class="sitemap_w">
+            <div class="sitemap">
+                <div>
+                    <p><a href="/kor/sub/01_01.php">화공생명공학</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/01_01.php">학과 소개</a></li>
+                        <li><a href="/kor/sub/01_02.php">연혁</a></li>
+                        <li><a href="/kor/sub/01_03.php">오시는 길</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p><a href="/kor/sub/02_01.php">사람들</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/02_01.php">교수</a></li>
+                        <li><a href="/kor/sub/02_02.php">퇴임교수</a></li>
+                        <li><a href="/kor/sub/02_03.php">직원</a></li>
+                    </ul>
+                </div>
+                <div><p><a href="/kor/sub/03_01.php">연구실</a></p></div>
+                <div><p><a href="/kor/sub/03_02.php">연구센터</a></p></div>
+                <div>
+                    <p><a href="/kor/sub/04_01.php">교육</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/04_01.php">학부 교과과정</a></li>
+                        <li><a href="/kor/sub/04_02.php">대학원 교과과정</a></li>
+                        <li><a href="/kor/sub/04_03.php">학부 규정</a></li>
+                        <li><a href="/kor/sub/04_04.php">대학원 규정</a></li>
+                        <!-- <li><a href="/kor/sub/04_05.php">학부실험</a> -->
+                        <li><a href="/kor/sub/04_0503.php">학부실험</a>
+                            <ul>
+                                <!-- <li><a href="/kor/sub/04_05.php">일정</a></li> -->
+                                <li><a href="/kor/sub/04_0502.php">교수게시판</a></li>
+                                <li><a href="/kor/sub/04_0503.php">학생게시판</a></li>
+                                <li><a href="/kor/sub/04_0504.php">건의/질의</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <p><a href="/kor/sub/05_01.php">알림</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/05_01.php">연구 및 학술 활동</a></li>
+                        <li><a href="/kor/sub/05_02.php">세미나</a></li>
+                        <li><a href="/kor/sub/05_04.php">학사</a></li>
+                        <li><a href="/kor/sub/05_05.php">취업/장학</a></li>
+                        <li><a href="/kor/sub/05_06.php">공문서</a></li>
+                        <li><a href="/kor/sub/05_03.php">학과 교수 전용</a></li>
+                    </ul>
+                </div>
+                <div class="mr0">
+                    <p><a href="/kor/sub/06_01.php">학교생활</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/06_01.php">학교 및 학과 행사</a></li>
+                        <li><a href="/kor/sub/06_02.php">동아리 소개</a></li>
+                        <li><a href="/kor/sub/06_03.php">포토갤러리</a></li>
+						<li><a href="/kor/sub/04_05.php">학사일정</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div><!-- sitemap_w e -->
+
+        <div class="ftx">
+            <p class="f_logo"><img src="/kor/images/common/f_logo.gif" alt=""/></p>
+            <div class="f_txt">
+                <ul>
+                    <li><a href="/kor/index.php">KOREAN</a></li>
+                    <li><a href="/eng/index.php">ENGLISH</a></li>
+                </ul>
+                <p>
+                    서울특별시 마포구 백범로35 (신수동) R관 521호&nbsp;&nbsp;&nbsp;&nbsp;
+                    TEL. 02)705-8474&nbsp;&nbsp;&nbsp;&nbsp;
+                    FAX. 02)711-0439<br/>
+                    COPYRIGHT (C) 1976~2010 서강대학교 화공생명공학과 ALL RIGHTS RESERVED.
+                                    </p>
+            </div>
+            <div class="quick_link">
+                <form method="post">
+                    <fieldset>
+                        <legend>관련사이트 바로가기</legend>
+                        <select onchange="head_select(this);">
+                            <option value="">Quick Link</option>
+                            <!-- <option value="http://www.naver.com">네이버</option> -->
+							<option value="http://sogang.ac.kr/bachelor/index.html">학부 학사공지</option>
+							<option value="https://gradsch.sogang.ac.kr/front/cmsboardlist.do?siteId=gradsch&bbsConfigFK=401">일반대학원 학사공지</option>
+                        </select>
+                    </fieldset>
+                </form>
+            </div>
+            <script type="text/javascript">
+                //관련사이트로 바로이동
+                function head_select(sel) {
+                    var idx = sel.selectedIndex;
+                    var openNewWindow = window.open("about:blank");
+                    openNewWindow.location.href = sel.value;
+                }
+            </script>
+        </div>
+    </footer><!-- //footer -->
+
+        </div>
+
+</div>
+
+</body>
+</html>

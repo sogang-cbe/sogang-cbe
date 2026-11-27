@@ -1,0 +1,3215 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <title>서강대학교</title>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<!-- <meta http-equiv="refresh" content="0; url=http://easeldesign.kr/parking/wait.html"> -->
+    <meta name="format-detection" content="telephone=no"/>
+    <link href="/kor/css/import.css?v=250920" rel="stylesheet" type="text/css"/>
+    <!--[if lt IE 9]>
+    <script src="/kor/js/html5shiv.js"></script>
+    <![endif]-->
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.9.1/themes/base/jquery-ui.css" rel="stylesheet" type="text/css">
+    <script type="text/javascript" src="/kor/js/jquery-1.12.4.min.js"></script>
+    <script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.9.1/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="/kor/js/jquery.bxslider.min.js"></script>
+    <script type="text/javascript" src="/kor/js/nav.js"></script>
+    <script type="text/javascript" src="/kor/js/jquery.dbQuickBanner.js"></script>
+    <script type="text/javascript" src="/kor/js/common.js"></script>
+    <script type="text/javascript" src="/js/angular.min.js"></script>
+    <script type="text/javascript">
+        var dep1_id = "05";
+        var dep1_tit = "알림";
+        var dep2_tit = "학사";
+    </script>
+    <script type="text/javascript">
+        $(function () {
+            $('#gnb').nav();
+        })
+    </script>
+</head>
+
+<body id="sub">
+<!-- 팝업영역 start -->
+<!-- <div class="pop_w" id="pop_01">
+	<div class="popup">
+		<p><a href="#"><img src="/kor/images/popup/pop_01.jpg" alt="2016 2학기 수강 신청 관련 공지 - 화공수학Ⅱ수강 안내" /></a></p>
+		<span><input type="checkbox" name="close_01" id="chk" /><label for="chk">오늘 하루 그만보기</label></span>
+		<a href="#n" onclick="hidePopup('01');return false;" class="btn_p_close"><img src="/kor/images/popup/btn_p_close.png" alt="닫기" /></a>
+	</div>
+</div>
+<script>
+	if (GetCookie( "popup_01" ) == "done"){
+		$("#pop_01").hide();
+	}
+</script> -->
+<!-- 팝업영역 end -->
+<div id="wrap">
+    <header id="header">
+        <div id="h_top">
+            <div>
+                <ul class="lnb01 f_l">
+                    <li><a href="/kor/sub/sitemap.php">SITEMAP</a></li>
+                    <!-- <li><a href="/eng">ENGLISH</a></li> -->
+                    <li><a href="/eng/index.php">ENGLISH</a></li>
+                </ul>
+                <ul class="lnb02 f_r">
+                    <li><a href="http://www.sogang.ac.kr" target="_blank" title="새창열림">서강대학교</a></li>
+                    <li><a href="http://admission.sogang.ac.kr/admission/html/main/main.asp" target="_blank"
+                           title="새창열림">서강대학교 입학처</a></li>
+                    <li><a href="http://eng.sogang.ac.kr " target="_blank" title="새창열림">공과대학</a></li>
+                    <li><a href="http://library.sogang.ac.kr" target="_blank" title="새창열림">도서관</a></li>
+                    <li><a href="http://bk21cheme.sogang.ac.kr/kor" target="_blank" title="새창열림">BK21(FOUR)</a></li>
+                    <li><a href="/kor/sub/08_01.php">학과회의실 예약</a></li>
+                    <!-- <li><a href="http://cxenergy.sogang.ac.kr" target="_blank" title="새창열림">에너지인력양성사업단</a></li> -->
+                </ul>
+            </div>
+        </div><!-- h_top e -->
+
+        <div class="header cf">
+            <h1><a href="/"><img src="/kor/images/common/logo.jpg" alt="서강대학교 SOGANG UNIVERSITY"/></a></h1>
+            <nav>
+                <ul id="gnb">
+                    <li class="main"><a href="/kor/sub/01_01.php"><span>화공생명공학</span></a>
+                        <ul id="subSet1">
+                            <li class="sub"><a href="/kor/sub/01_01.php">학과 소개</a></li>
+                            <li class="sub"><a href="/kor/sub/01_02.php">연혁</a></li>
+                            <li class="sub"><a href="/kor/sub/01_03.php">오시는 길</a></li>
+                        </ul>
+                    </li>
+                    <li class="main"><a href="/kor/sub/02_01.php"><span>사람들</span></a>
+                        <ul id="subSet2">
+                            <li class="sub"><a href="/kor/sub/02_01.php">교수</a></li>
+                            <li class="sub"><a href="/kor/sub/02_02.php">퇴임교수</a></li>
+                            <li class="sub"><a href="/kor/sub/02_03.php">직원</a></li>
+                        </ul>
+                    </li>
+                    <!--<li class="main"><a href="/kor/sub/03_01.php"><span>연구</span></a>
+                        <ul id="subSet3">
+                            <li class="sub"><a href="/kor/sub/03_01.php">연구실</a></li>
+                            <li class="sub"><a href="/kor/sub/03_02.php">연구단</a></li>
+                        </ul>
+                    </li>-->
+                    <li class="main"><a href="/kor/sub/03_01.php"><span>연구실</span></a></li>
+                    <li class="main"><a href="/kor/sub/03_02.php"><span>연구센터</span></a></li>
+                    <li class="main"><a href="/kor/sub/04_0106.php"><span>교육</span></a>
+                        <ul id="subSet4">
+                            <li class="sub"><a href="/kor/sub/04_0106.php">학부 교과과정</a></li>
+                            <li class="sub"><a href="/kor/sub/04_02.php">대학원 교과과정</a></li>
+                            <li class="sub"><a href="/kor/sub/04_03.php">학부 규정</a></li>
+                            <li class="sub"><a href="/kor/sub/04_04.php">대학원 규정</a></li>
+                            <!-- <li class="sub"><a href="/kor/sub/04_05.php">학부실험</a></li> -->
+                            <li class="sub"><a href="/kor/sub/04_0503.php">학부실험</a></li>
+                        </ul>
+                    </li>
+                    <li class="main"><a href="/kor/sub/05_01.php"><span>알림</span></a>
+                        <ul id="subSet5">
+                            <li class="sub"><a href="/kor/sub/05_01.php">연구 및 학술 활동</a></li>
+                            <li class="sub"><a href="/kor/sub/05_02.php">세미나</a></li>
+                            <li class="sub"><a href="/kor/sub/05_04.php">학사</a></li>
+                            <li class="sub"><a href="/kor/sub/05_05.php">취업/장학</a></li>
+                            <li class="sub"><a href="/kor/sub/05_06.php">공문서</a></li>
+                            <li class="sub"><a href="/kor/sub/05_03.php">학과 교수 전용</a></li>
+                        </ul>
+                    </li>
+                    <li class="main"><a href="/kor/sub/06_01.php"><span>학교생활</span></a>
+                        <ul id="subSet6">
+                            <li class="sub"><a href="/kor/sub/06_01.php">학교 및 학과 행사</a></li>
+                            <li class="sub"><a href="/kor/sub/06_02.php">동아리 소개</a></li>
+                            <li class="sub"><a href="/kor/sub/06_03.php">포토갤러리</a></li>
+							<li class="sub"><a href="/kor/sub/04_05.php">학사일정</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header><!-- //header -->
+
+<div id="container">
+    <div class="sub_visual"></div>
+
+    <div id="s_top_w">
+        <div class="s_top cf">
+            <ul id="snb" class="cf">
+                <li class="main home"><a href="/"><img src="../images/icon/icon_home.gif" alt="홈으로"/></a></li>
+                <li class="main"><a href="#" class="depth01"><span>알림</span></a>
+                    <ul class="menu_01">
+	<li class="sub"><a href="/kor/sub/01_01.php">화공생명공학</a></li>
+	<li class="sub"><a href="/kor/sub/02_01.php">사람들</a></li>
+	<li class="sub"><a href="/kor/sub/03_01.php">연구실</a></li>
+	<li class="sub"><a href="/kor/sub/03_02.php">연구센터</a></li>
+	<li class="sub"><a href="/kor/sub/04_01.php">교육</a></li>
+	<li class="sub"><a href="/kor/sub/05_01.php">알림</a></li>
+	<li class="sub"><a href="/kor/sub/06_01.php">학교생활</a></li>
+	<li class="sub"><a href="/kor/sub/07_01.php">동문회</a></li>
+</ul>                </li>
+                <li class="main"><a href="#" class="depth02"><span>학사</span></a>
+                    <ul class="menu_02">
+	<li class="sub"><a href="/kor/sub/05_01.php">연구 및 학술 활동</a></li>
+	<li class="sub"><a href="/kor/sub/05_02.php">세미나</a></li>
+	<li class="sub"><a href="/kor/sub/05_04.php">학사</a></li>
+	<li class="sub"><a href="/kor/sub/05_05.php">취업/장학</a></li>
+	<li class="sub"><a href="/kor/sub/05_06.php">공문서</a></li>
+	<li class="sub"><a href="/kor/sub/05_03.php">학과 교수 전용</a></li>
+</ul>                </li>
+            </ul><!-- //snb e -->
+            <script type="text/javascript">
+                $(function () {
+                    $('#snb').nav({
+                        motionType: 'slide'
+                    });
+                })
+            </script>
+            <a href="sitemap.php" class="allMenu"><img src="../images/sub/btn_allMenu.gif" alt="전체메뉴"/></a>
+        </div>
+    </div><!-- s_top_w e -->
+
+    <div id="contents">
+        <div class="s_tt" id="s_tt_05">
+            <div>
+                <p>알림</p>
+                <h2>학사</h2>
+            </div>
+        </div><!-- //s_tt e -->
+
+        <div id="content">
+
+            
+<style>
+    #b_content img {
+        max-width: 840px;
+    }
+</style>
+
+<div id="board_view">
+    <div class="view_content">
+        <p class="bbs_view_tit">
+            <span class="tit">2026학년도 2학기 연구활동종사자 추가 신규교육 안내</span>
+            <span class="date">2026-10-07</span>
+        </p>
+        <dl class="bbs_view_dl">
+            <dt>작성자 :</dt>
+            <dd>관리자</dd>
+            <dt>조회수 :</dt>
+            <dd>187</dd>
+                    </dl>
+        <!-- 글내용 -->
+        <div class="bbs_cont" id="b_content">
+                        <p>&nbsp;</p><p class="0" style="text-align:center;word-break:keep-all;text-autospace:none;"><span style="font-family:맑은 고딕;font-weight:bold;font-size:20.0pt;">알     림</span></p><p class="0">  <!--[if !supportEmptyParas]-->&nbsp;<!--[endif]-->  <o:p></o:p></p><p class="0">  <!--[if !supportEmptyParas]-->&nbsp;<!--[endif]-->  <o:p></o:p></p><p class="0"><u><span style="font-family:맑은 고딕;font-weight:bold;font-size:14.0pt;">제목 </span></u><u><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-weight:bold;font-size:14.0pt;">: 2026</span></u><u><span style="font-family:맑은 고딕;font-weight:bold;font-size:14.0pt;">학년도 </span></u><u><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-weight:bold;font-size:14.0pt;">2</span></u><u><span style="font-family:맑은 고딕;font-weight:bold;font-size:14.0pt;">학기 연구활동종사자 추가 신규교육 안내</span></u></p><p class="0" style="text-autospace:none;font-weight:bold;font-size:13.0pt;">  <!--[if !supportEmptyParas]-->&nbsp;<!--[endif]-->  <o:p></o:p></p><p class="0" style="line-height:180%;word-break:keep-all;text-autospace:none;"><span style="font-family:맑은 고딕;letter-spacing:0pt;font-size:12.0pt;">「</span><span style="font-family:맑은 고딕;font-size:12.0pt;">연구실 안전환경 조성에 관한 법률</span><span style="font-family:맑은 고딕;letter-spacing:0pt;font-size:12.0pt;">」 </span><span style="font-family:맑은 고딕;font-size:12.0pt;">제</span><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-size:12.0pt;">20</span><span style="font-family:맑은 고딕;font-size:12.0pt;">조에 따라 연구활동종사자는 연구실 사고 예방 및 대응에 필요한 연구실 안전교육을 이수하여야 합니다</span><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-size:12.0pt;">. </span><span style="font-family:맑은 고딕;font-size:12.0pt;">이에 </span><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-size:12.0pt;">2026</span><span style="font-family:맑은 고딕;font-size:12.0pt;">학년도 </span><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-size:12.0pt;">2</span><span style="font-family:맑은 고딕;font-size:12.0pt;">학기 신규 연구활동종사자를 대상으로 </span><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-size:12.0pt;">9</span><span style="font-family:맑은 고딕;font-size:12.0pt;">월 </span><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-size:12.0pt;">28</span><span style="font-family:맑은 고딕;font-size:12.0pt;">일</span><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-size:12.0pt;">~29</span><span style="font-family:맑은 고딕;font-size:12.0pt;">일 연구실안전 </span><u><span style="font-family:맑은 고딕;font-weight:bold;font-size:12.0pt;">신규교육을 실시하였으나 교육 이수율이 저조</span></u><span style="font-family:맑은 고딕;font-size:12.0pt;">하여 </span><u><span style="font-family:맑은 고딕;letter-spacing:-0.1pt;font-weight:bold;font-size:12.0pt;">미이수자를 대상으로 아래와 같이 추가 교육을 실시</span></u><span style="font-family:맑은 고딕;letter-spacing:-0.1pt;font-size:12.0pt;">합니다</span><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:-0.1pt;font-size:12.0pt;">. </span><span style="font-family:맑은 고딕;letter-spacing:-0.1pt;font-size:12.0pt;">해당 연구활동종사자께서는</span><span lang="EN-US" style="font-size:12.0pt;"> </span><u><span style="font-family:맑은 고딕;font-weight:bold;font-size:12.0pt;color:#ff0000;">반드시 참석하여 교육을 이수</span></u><span style="font-family:맑은 고딕;font-size:12.0pt;">하여 주시기 바랍니다</span><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-size:12.0pt;">. </span></p><p class="0" style="line-height:180%;text-autospace:none;font-size:12.0pt;">  <!--[if !supportEmptyParas]-->&nbsp;<!--[endif]-->  <o:p></o:p></p><p class="0" style="line-height:180%;text-autospace:none;font-size:12.0pt;">  <!--[if !supportEmptyParas]-->&nbsp;<!--[endif]-->  <o:p></o:p></p><p class="0" style="line-height:180%;text-align:center;word-break:keep-all;text-autospace:none;"><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:-0.5pt;font-weight:bold;font-size:12.0pt;">-  </span><span style="font-family:맑은 고딕;letter-spacing:-0.5pt;font-weight:bold;font-size:12.0pt;">아   래  </span><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:-0.5pt;font-weight:bold;font-size:12.0pt;">-</span></p><p class="0">  <!--[if !supportEmptyParas]-->&nbsp;<!--[endif]-->  <o:p></o:p></p><p class="0" style="text-align:center;word-break:keep-all;text-autospace:none;">&nbsp;</p><table style="border-collapse:collapse;table-layout:fixed;border-top:none;border-left:none;border-bottom:none;border-right:none;"><tbody><tr style="height:18px;"><td style="mso-style-name:'바탕글';line-height:160%;margin-left:0pt;margin-right:0pt;text-indent:0pt;margin-top:0pt;margin-bottom:0pt;text-align:justify;word-break:break-hangul;layout-grid-mode:both;vertical-align:baseline;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt;mso-ascii-font-family:함초롬바탕;mso-ascii-font-family:함초롬바탕;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-size:10.0pt;color:#000000;mso-font-kerning:0pt; width:142.77333333333334px;height:27.546666666666667px;padding:0.00pt 0.00pt 0.00pt 0.00pt;border-top:solid #000000 1.13pt;border-left:solid #000000 1.13pt;border-bottom:double #000000 1.13pt;border-right:solid #000000 1.13pt;" valign="middle"><p class="0" style="line-height:105%;margin-left:12.6pt;text-indent:-12.6pt;margin-top:4.0pt;text-align:center;word-break:keep-all;text-autospace:none;"><span style="font-family:맑은 고딕;font-size:11.0pt;">일시</span></p></td><td style="mso-style-name:'바탕글';line-height:160%;margin-left:0pt;margin-right:0pt;text-indent:0pt;margin-top:0pt;margin-bottom:0pt;text-align:justify;word-break:break-hangul;layout-grid-mode:both;vertical-align:baseline;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt;mso-ascii-font-family:함초롬바탕;mso-ascii-font-family:함초롬바탕;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-size:10.0pt;color:#000000;mso-font-kerning:0pt; width:127.50666666666666px;height:27.546666666666667px;padding:0.00pt 0.00pt 0.00pt 0.00pt;border-top:solid #000000 1.13pt;border-left:solid #000000 1.13pt;border-bottom:double #000000 1.13pt;border-right:solid #000000 1.13pt;" valign="middle"><p class="0" style="line-height:105%;margin-left:12.6pt;text-indent:-12.6pt;margin-top:4.0pt;text-align:center;word-break:keep-all;text-autospace:none;"><span style="font-family:맑은 고딕;font-size:11.0pt;">장소</span></p></td><td style="mso-style-name:'바탕글';line-height:160%;margin-left:0pt;margin-right:0pt;text-indent:0pt;margin-top:0pt;margin-bottom:0pt;text-align:justify;word-break:break-hangul;layout-grid-mode:both;vertical-align:baseline;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt;mso-ascii-font-family:함초롬바탕;mso-ascii-font-family:함초롬바탕;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-size:10.0pt;color:#000000;mso-font-kerning:0pt; width:279px;height:27.546666666666667px;padding:0.00pt 0.00pt 0.00pt 0.00pt;border-top:solid #000000 1.13pt;border-left:solid #000000 1.13pt;border-bottom:double #000000 1.13pt;border-right:solid #000000 1.13pt;" valign="middle"><p class="0" style="line-height:105%;margin-left:12.6pt;text-indent:-12.6pt;margin-top:4.0pt;text-align:center;word-break:keep-all;text-autospace:none;"><span style="font-family:맑은 고딕;font-size:11.0pt;">대상</span></p></td></tr><tr style="height:18px;"><td style="mso-style-name:'바탕글';line-height:160%;margin-left:0pt;margin-right:0pt;text-indent:0pt;margin-top:0pt;margin-bottom:0pt;text-align:justify;word-break:break-hangul;layout-grid-mode:both;vertical-align:baseline;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt;mso-ascii-font-family:함초롬바탕;mso-ascii-font-family:함초롬바탕;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-size:10.0pt;color:#000000;mso-font-kerning:0pt; width:142.77333333333334px;height:58.506666666666675px;padding:0.00pt 0.00pt 0.00pt 0.00pt;border-top:double #000000 1.13pt;border-left:solid #000000 1.13pt;border-bottom:solid #000000 1.13pt;border-right:solid #000000 1.13pt;" valign="middle"><p class="0" style="line-height:105%;margin-left:12.6pt;text-indent:-12.6pt;margin-top:4.0pt;text-align:center;word-break:keep-all;text-autospace:none;"><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-size:11.0pt;">2026.10.23.(</span><span style="font-family:맑은 고딕;font-size:11.0pt;">금</span><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-size:11.0pt;">) </span></p><p class="0" style="line-height:105%;margin-left:12.6pt;text-indent:-12.6pt;margin-top:4.0pt;text-align:center;word-break:keep-all;text-autospace:none;"><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-size:11.0pt;">10:00 ~ 11:30</span></p></td><td style="mso-style-name:'바탕글';line-height:160%;margin-left:0pt;margin-right:0pt;text-indent:0pt;margin-top:0pt;margin-bottom:0pt;text-align:justify;word-break:break-hangul;layout-grid-mode:both;vertical-align:baseline;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt;mso-ascii-font-family:함초롬바탕;mso-ascii-font-family:함초롬바탕;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-size:10.0pt;color:#000000;mso-font-kerning:0pt; width:127.50666666666666px;height:58.506666666666675px;padding:0.00pt 0.00pt 0.00pt 0.00pt;border-top:double #000000 1.13pt;border-left:solid #000000 1.13pt;border-bottom:solid #000000 1.13pt;border-right:solid #000000 1.13pt;" valign="middle"><p class="0" style="line-height:105%;margin-left:12.6pt;text-indent:-12.6pt;margin-top:4.0pt;text-align:center;word-break:keep-all;text-autospace:none;"><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-size:11.0pt;">AS412</span></p></td><td style="mso-style-name:'바탕글';line-height:160%;margin-left:0pt;margin-right:0pt;text-indent:0pt;margin-top:0pt;margin-bottom:0pt;text-align:justify;word-break:break-hangul;layout-grid-mode:both;vertical-align:baseline;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt;mso-ascii-font-family:함초롬바탕;mso-ascii-font-family:함초롬바탕;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-size:10.0pt;color:#000000;mso-font-kerning:0pt; width:279px;height:58.506666666666675px;padding:0.00pt 8.50pt 0.00pt 0.00pt;border-top:double #000000 1.13pt;border-left:solid #000000 1.13pt;border-bottom:solid #000000 1.13pt;border-right:solid #000000 1.13pt;" valign="middle"><p class="0" style="line-height: 105%; margin-left: 12.6pt; text-indent: -12.6pt; margin-top: 4pt; word-break: keep-all;"><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-size:11.0pt;">2026</span><span style="font-family:맑은 고딕;font-size:11.0pt;">년 </span><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-size:11.0pt;">2</span><span style="font-family:맑은 고딕;font-size:11.0pt;">학기 신규교육 미이수자</span></p></td></tr></tbody></table><p>&nbsp;</p><p class="0" style="line-height:105%;margin-left:12.6pt;text-indent:-12.6pt;margin-top:4.0pt;text-autospace:none;font-size:11.0pt;">  <!--[if !supportEmptyParas]-->&nbsp;<!--[endif]-->  <o:p></o:p></p><p class="0" style="line-height:135%;margin-left:12.6pt;text-indent:-12.6pt;margin-top:4.0pt;text-autospace:none;">  <!--[if !supportEmptyParas]-->&nbsp;<!--[endif]-->  <o:p></o:p></p><p class="0" style="line-height:135%;margin-left:12.6pt;text-indent:-12.6pt;margin-top:4.0pt;text-autospace:none;">  <!--[if !supportEmptyParas]-->&nbsp;<!--[endif]-->  <o:p></o:p></p><p class="0" style="line-height:180%;text-autospace:none;"><span style="font-family:맑은 고딕;letter-spacing:-0.5pt;font-size:12.0pt;">문의 </span><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:-0.5pt;font-size:12.0pt;">: </span><span style="font-family:맑은 고딕;letter-spacing:-0.5pt;font-size:12.0pt;">안전관리센터 </span><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:-0.5pt;font-size:12.0pt;">(</span><span style="font-family:맑은 고딕;letter-spacing:-0.5pt;font-size:12.0pt;">☎</span><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:-0.5pt;font-size:12.0pt;">02-705-8999) </span><span style="font-family:맑은 고딕;letter-spacing:-0.5pt;font-size:12.0pt;">및 소속 대학행정팀</span></p><p class="0" style="text-autospace:none;font-weight:bold;font-size:12.0pt;">  <!--[if !supportEmptyParas]-->&nbsp;<!--[endif]-->  <o:p></o:p></p><p class="0" style="text-autospace:none;font-weight:bold;font-size:12.0pt;">  <!--[if !supportEmptyParas]-->&nbsp;<!--[endif]-->  <o:p></o:p></p><p class="0" style="line-height:180%;text-align:center;word-break:keep-all;text-autospace:none;font-weight:bold;font-size:13.0pt;">  <!--[if !supportEmptyParas]-->&nbsp;<!--[endif]-->  <o:p></o:p></p><p class="0" style="line-height:180%;text-align:center;word-break:keep-all;text-autospace:none;"><span lang="EN-US" style="font-family:맑은 고딕;letter-spacing:0pt;font-weight:bold;font-size:13.0pt;">2026. 10. 7.</span></p><p class="0" style="line-height:180%;text-align:center;word-break:keep-all;text-autospace:none;font-weight:bold;font-size:13.0pt;">  <!--[if !supportEmptyParas]-->&nbsp;<!--[endif]-->  <o:p></o:p></p><p class="0" style="line-height:180%;text-align:center;word-break:keep-all;text-autospace:none;"><span style="font-family:맑은 고딕;font-weight:bold;font-size:20.0pt;">관 리 처 장</span></p><div id="hwpEditorBoardContent" class="hwp_editor_board_content" data-hjsonver="1.0" data-jsonlen="34993"><!--[data-hwpjson]{
+"documentPr": {
+"di": "",
+"dp": {
+"dn": "test.hwp",
+"ta": 1,
+"d1": 5,
+"d2": 1,
+"dv": 0,
+"dr": 1,
+"do": 1,
+"vj": "1.1",
+"an": "Hancom Office Hangul",
+"av": "13, 0, 0, 2151",
+"ao": "WIN",
+"ab": "32",
+"ar": "LE"
+},
+"dis": false,
+"ds": {
+"ti": "",
+"la": "ko",
+"cr": "",
+"su": "",
+"de": "",
+"cd": "2026-10-07T08:45:53.326Z",
+"ke": ""
+}
+},
+"dh": {
+"do": {
+"pa": 1,
+"fo": 1,
+"en": 1,
+"pi": 1,
+"tb": 1,
+"eq": 1
+},
+"fo": [ ],
+"cd": {
+"tp": 0,
+"lc": {
+"af": false,
+"ui": false,
+"fu": false,
+"dn": false,
+"ul": false,
+"el": false,
+"at": false,
+"tq": false,
+"da": false,
+"dw": false,
+"dj": false,
+"bc": false,
+"bu": false,
+"al": false,
+"ab": false,
+"ap": false,
+"an": false,
+"aa": false,
+"ds": false,
+"de": false,
+"as": false,
+"cp": false,
+"ao": false,
+"et": false,
+"ay": false,
+"am": false,
+"a1": false,
+"bt": false,
+"av": false,
+"dh": false,
+"dp": false,
+"d1": false,
+"mf": false,
+"bl": false,
+"ag": false,
+"dg": false,
+"ae": false,
+"df": false,
+"do": false,
+"dl": false,
+"di": false,
+"d2": false,
+"d3": false,
+"ob": false,
+"d4": false,
+"ev": false,
+"d5": false,
+"d6": false,
+"a2": false,
+"dc": false
+}
+},
+"ld": {
+"pa": "",
+"pi": true,
+"fo": false
+}
+},
+"bf": {
+"01DD56384652ED2000000025": {
+"id": 1,
+"td": false,
+"sh": false,
+"st": 0,
+"sc": 0,
+"si": false,
+"bt": 0,
+"bi": false,
+"cl": 0,
+"bc": false,
+"lt": 0,
+"lw": 0,
+"lc": 0,
+"rt": 0,
+"rw": 0,
+"rc": 0,
+"tt": 0,
+"tw": 0,
+"tc": 0,
+"bbt": 0,
+"bbw": 0,
+"bbc": 0,
+"dt": 1,
+"dw": 0,
+"dc": 0,
+"fi": { }
+},
+"01DD56384652ED2000000026": {
+"id": 2,
+"td": false,
+"sh": false,
+"st": 0,
+"sc": 0,
+"si": false,
+"bt": 0,
+"bi": false,
+"cl": 0,
+"bc": false,
+"lt": 0,
+"lw": 0,
+"lc": 0,
+"rt": 0,
+"rw": 0,
+"rc": 0,
+"tt": 0,
+"tw": 0,
+"tc": 0,
+"bbt": 0,
+"bbw": 0,
+"bbc": 0,
+"dt": 1,
+"dw": 0,
+"dc": 0,
+"fi": {
+"wb": {
+"fc": 4294967295,
+"hc": 0,
+"al": 0,
+"hs": -1
+}
+}
+},
+"01DD56384652ED2000000027": {
+"id": 3,
+"td": false,
+"sh": false,
+"st": 0,
+"sc": 0,
+"si": false,
+"bt": 0,
+"bi": false,
+"cl": 0,
+"bc": false,
+"lt": 1,
+"lw": 1,
+"lc": 0,
+"rt": 1,
+"rw": 1,
+"rc": 0,
+"tt": 1,
+"tw": 1,
+"tc": 0,
+"bbt": 1,
+"bbw": 1,
+"bbc": 0,
+"dt": 1,
+"dw": 0,
+"dc": 0,
+"fi": { }
+},
+"01DD56384652ED2000000028": {
+"id": 4,
+"td": false,
+"sh": false,
+"st": 0,
+"sc": 0,
+"si": false,
+"bt": 0,
+"bi": false,
+"cl": 0,
+"bc": false,
+"lt": 1,
+"lw": 4,
+"lc": 0,
+"rt": 1,
+"rw": 4,
+"rc": 0,
+"tt": 1,
+"tw": 4,
+"tc": 0,
+"bbt": 8,
+"bbw": 4,
+"bbc": 0,
+"dt": 1,
+"dw": 0,
+"dc": 0,
+"fi": { }
+},
+"01DD56384652ED2000000029": {
+"id": 5,
+"td": false,
+"sh": false,
+"st": 0,
+"sc": 0,
+"si": false,
+"bt": 0,
+"bi": false,
+"cl": 0,
+"bc": false,
+"lt": 1,
+"lw": 4,
+"lc": 0,
+"rt": 1,
+"rw": 4,
+"rc": 0,
+"tt": 8,
+"tw": 4,
+"tc": 0,
+"bbt": 1,
+"bbw": 4,
+"bbc": 0,
+"dt": 1,
+"dw": 0,
+"dc": 0,
+"fi": { }
+}
+},
+"cp": {
+"01DD56384652ED200000002A": {
+"id": 0,
+"he": 1000,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "함초롬바탕",
+"t1": 1,
+"f2": "함초롬바탕",
+"t2": 1,
+"f3": "함초롬바탕",
+"t3": 1,
+"f4": "함초롬바탕",
+"t4": 1,
+"f5": "함초롬바탕",
+"t5": 1,
+"f6": "함초롬바탕",
+"t6": 1,
+"f7": "함초롬바탕",
+"t7": 1,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": 0,
+"s2": 0,
+"s3": 0,
+"s4": 0,
+"s5": 0,
+"s6": 0,
+"s7": 0,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": false,
+"ut": 0,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED200000002B": {
+"id": 1,
+"he": 2000,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "맑은 고딕",
+"t1": 1,
+"f2": "맑은 고딕",
+"t2": 1,
+"f3": "맑은 고딕",
+"t3": 1,
+"f4": "맑은 고딕",
+"t4": 1,
+"f5": "맑은 고딕",
+"t5": 1,
+"f6": "맑은 고딕",
+"t6": 1,
+"f7": "맑은 고딕",
+"t7": 1,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": 0,
+"s2": 0,
+"s3": 0,
+"s4": 0,
+"s5": 0,
+"s6": 0,
+"s7": 0,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": true,
+"ut": 0,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED200000002C": {
+"id": 2,
+"he": 1000,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "맑은 고딕",
+"t1": 1,
+"f2": "맑은 고딕",
+"t2": 1,
+"f3": "맑은 고딕",
+"t3": 1,
+"f4": "맑은 고딕",
+"t4": 1,
+"f5": "맑은 고딕",
+"t5": 1,
+"f6": "맑은 고딕",
+"t6": 1,
+"f7": "맑은 고딕",
+"t7": 1,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": 0,
+"s2": 0,
+"s3": 0,
+"s4": 0,
+"s5": 0,
+"s6": 0,
+"s7": 0,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": false,
+"ut": 0,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED200000002D": {
+"id": 3,
+"he": 1400,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "맑은 고딕",
+"t1": 1,
+"f2": "맑은 고딕",
+"t2": 1,
+"f3": "맑은 고딕",
+"t3": 1,
+"f4": "맑은 고딕",
+"t4": 1,
+"f5": "맑은 고딕",
+"t5": 1,
+"f6": "맑은 고딕",
+"t6": 1,
+"f7": "맑은 고딕",
+"t7": 1,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": 0,
+"s2": 0,
+"s3": 0,
+"s4": 0,
+"s5": 0,
+"s6": 0,
+"s7": 0,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": true,
+"ut": 1,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED200000002E": {
+"id": 4,
+"he": 1300,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "맑은 고딕",
+"t1": 1,
+"f2": "맑은 고딕",
+"t2": 1,
+"f3": "맑은 고딕",
+"t3": 1,
+"f4": "맑은 고딕",
+"t4": 1,
+"f5": "맑은 고딕",
+"t5": 1,
+"f6": "맑은 고딕",
+"t6": 1,
+"f7": "맑은 고딕",
+"t7": 1,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": 0,
+"s2": 0,
+"s3": 0,
+"s4": 0,
+"s5": 0,
+"s6": 0,
+"s7": 0,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": true,
+"ut": 0,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED200000002F": {
+"id": 5,
+"he": 1200,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "맑은 고딕",
+"t1": 1,
+"f2": "맑은 고딕",
+"t2": 1,
+"f3": "맑은 고딕",
+"t3": 1,
+"f4": "맑은 고딕",
+"t4": 1,
+"f5": "맑은 고딕",
+"t5": 1,
+"f6": "맑은 고딕",
+"t6": 1,
+"f7": "맑은 고딕",
+"t7": 1,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": 0,
+"s2": 0,
+"s3": 0,
+"s4": 0,
+"s5": 0,
+"s6": 0,
+"s7": 0,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": false,
+"ut": 0,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED2000000030": {
+"id": 6,
+"he": 1200,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "맑은 고딕",
+"t1": 1,
+"f2": "맑은 고딕",
+"t2": 1,
+"f3": "맑은 고딕",
+"t3": 1,
+"f4": "맑은 고딕",
+"t4": 1,
+"f5": "맑은 고딕",
+"t5": 1,
+"f6": "맑은 고딕",
+"t6": 1,
+"f7": "맑은 고딕",
+"t7": 1,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": 0,
+"s2": 0,
+"s3": 0,
+"s4": 0,
+"s5": 0,
+"s6": 0,
+"s7": 0,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": true,
+"ut": 1,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED2000000031": {
+"id": 7,
+"he": 1200,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "맑은 고딕",
+"t1": 1,
+"f2": "맑은 고딕",
+"t2": 1,
+"f3": "맑은 고딕",
+"t3": 1,
+"f4": "맑은 고딕",
+"t4": 1,
+"f5": "맑은 고딕",
+"t5": 1,
+"f6": "맑은 고딕",
+"t6": 1,
+"f7": "맑은 고딕",
+"t7": 1,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": -1,
+"s2": -1,
+"s3": -1,
+"s4": -1,
+"s5": -1,
+"s6": -1,
+"s7": -1,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": true,
+"ut": 1,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED2000000032": {
+"id": 8,
+"he": 1200,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "맑은 고딕",
+"t1": 1,
+"f2": "맑은 고딕",
+"t2": 1,
+"f3": "맑은 고딕",
+"t3": 1,
+"f4": "맑은 고딕",
+"t4": 1,
+"f5": "맑은 고딕",
+"t5": 1,
+"f6": "맑은 고딕",
+"t6": 1,
+"f7": "맑은 고딕",
+"t7": 1,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": -1,
+"s2": -1,
+"s3": -1,
+"s4": -1,
+"s5": -1,
+"s6": -1,
+"s7": -1,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": false,
+"ut": 0,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED2000000033": {
+"id": 9,
+"he": 1200,
+"tc": 255,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "맑은 고딕",
+"t1": 1,
+"f2": "맑은 고딕",
+"t2": 1,
+"f3": "맑은 고딕",
+"t3": 1,
+"f4": "맑은 고딕",
+"t4": 1,
+"f5": "맑은 고딕",
+"t5": 1,
+"f6": "맑은 고딕",
+"t6": 1,
+"f7": "맑은 고딕",
+"t7": 1,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": 0,
+"s2": 0,
+"s3": 0,
+"s4": 0,
+"s5": 0,
+"s6": 0,
+"s7": 0,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": true,
+"ut": 1,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED2000000034": {
+"id": 10,
+"he": 1200,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "맑은 고딕",
+"t1": 1,
+"f2": "맑은 고딕",
+"t2": 1,
+"f3": "맑은 고딕",
+"t3": 1,
+"f4": "맑은 고딕",
+"t4": 1,
+"f5": "맑은 고딕",
+"t5": 1,
+"f6": "맑은 고딕",
+"t6": 1,
+"f7": "맑은 고딕",
+"t7": 1,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": -5,
+"s2": -5,
+"s3": -5,
+"s4": -5,
+"s5": -5,
+"s6": -5,
+"s7": -5,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": true,
+"ut": 0,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED2000000035": {
+"id": 11,
+"he": 1000,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "굴림",
+"t1": 1,
+"f2": "굴림",
+"t2": 1,
+"f3": "굴림",
+"t3": 1,
+"f4": "굴림",
+"t4": 1,
+"f5": "굴림",
+"t5": 1,
+"f6": "굴림",
+"t6": 1,
+"f7": "굴림",
+"t7": 1,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": 0,
+"s2": 0,
+"s3": 0,
+"s4": 0,
+"s5": 0,
+"s6": 0,
+"s7": 0,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": false,
+"ut": 0,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED2000000036": {
+"id": 12,
+"he": 1000,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "맑은",
+"t1": 5,
+"f2": "맑은",
+"t2": 5,
+"f3": "맑은",
+"t3": 5,
+"f4": "맑은",
+"t4": 5,
+"f5": "맑은",
+"t5": 5,
+"f6": "맑은",
+"t6": 5,
+"f7": "맑은",
+"t7": 5,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": 0,
+"s2": 0,
+"s3": 0,
+"s4": 0,
+"s5": 0,
+"s6": 0,
+"s7": 0,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": false,
+"ut": 0,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED2000000037": {
+"id": 13,
+"he": 1100,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "맑은 고딕",
+"t1": 1,
+"f2": "맑은 고딕",
+"t2": 1,
+"f3": "맑은 고딕",
+"t3": 1,
+"f4": "맑은 고딕",
+"t4": 1,
+"f5": "맑은 고딕",
+"t5": 1,
+"f6": "맑은 고딕",
+"t6": 1,
+"f7": "맑은 고딕",
+"t7": 1,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": 0,
+"s2": 0,
+"s3": 0,
+"s4": 0,
+"s5": 0,
+"s6": 0,
+"s7": 0,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": false,
+"ut": 0,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED2000000038": {
+"id": 14,
+"he": 1100,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "한양중고딕",
+"t1": 2,
+"f2": "한양중고딕",
+"t2": 2,
+"f3": "한양중고딕",
+"t3": 2,
+"f4": "한양중고딕",
+"t4": 2,
+"f5": "한양신명조",
+"t5": 2,
+"f6": "한양중고딕",
+"t6": 2,
+"f7": "명조",
+"t7": 2,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": 0,
+"s2": 0,
+"s3": 0,
+"s4": 0,
+"s5": 0,
+"s6": 0,
+"s7": 0,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": false,
+"ut": 0,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED2000000039": {
+"id": 15,
+"he": 1200,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "맑은 고딕",
+"t1": 1,
+"f2": "맑은 고딕",
+"t2": 1,
+"f3": "맑은 고딕",
+"t3": 1,
+"f4": "맑은 고딕",
+"t4": 1,
+"f5": "맑은 고딕",
+"t5": 1,
+"f6": "맑은 고딕",
+"t6": 1,
+"f7": "맑은 고딕",
+"t7": 1,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": -5,
+"s2": -5,
+"s3": -5,
+"s4": -5,
+"s5": -5,
+"s6": -5,
+"s7": -5,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": false,
+"ut": 0,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+},
+"01DD56384652ED200000003A": {
+"id": 16,
+"he": 1200,
+"tc": 0,
+"sc": 4294967295,
+"uf": false,
+"uk": false,
+"sm": 0,
+"bf": "01DD56384652ED2000000026",
+"f1": "맑은 고딕",
+"t1": 1,
+"f2": "맑은 고딕",
+"t2": 1,
+"f3": "맑은 고딕",
+"t3": 1,
+"f4": "맑은 고딕",
+"t4": 1,
+"f5": "맑은 고딕",
+"t5": 1,
+"f6": "맑은 고딕",
+"t6": 1,
+"f7": "맑은 고딕",
+"t7": 1,
+"r1": 100,
+"r2": 100,
+"r3": 100,
+"r4": 100,
+"r5": 100,
+"r6": 100,
+"r7": 100,
+"s1": 0,
+"s2": 0,
+"s3": 0,
+"s4": 0,
+"s5": 0,
+"s6": 0,
+"s7": 0,
+"e1": 100,
+"e2": 100,
+"e3": 100,
+"e4": 100,
+"e5": 100,
+"e6": 100,
+"e7": 100,
+"o1": 0,
+"o2": 0,
+"o3": 0,
+"o4": 0,
+"o5": 0,
+"o6": 0,
+"o7": 0,
+"it": false,
+"bo": true,
+"ut": 0,
+"us": 1,
+"uc": 0,
+"st": false,
+"ss": 1,
+"so": 0,
+"ot": 0,
+"ht": 0,
+"hc": 0,
+"hx": 0,
+"hy": 0,
+"em": false,
+"en": false,
+"su": false,
+"sb": false
+}
+},
+"tp": {
+"01DD56384652ED200000003B": {
+"id": 0,
+"al": true,
+"ar": false,
+"tp": [ ]
+}
+},
+"nu": {
+"01DD56384652ED200000003C": {
+"id": 1,
+"sn": 0,
+"ph": [
+{
+"le": 1,
+"al": 0,
+"ui": true,
+"ai": true,
+"wa": 0,
+"tt": 0,
+"to": 50,
+"cp": "",
+"uf": 0,
+"st": 1,
+"sf": "^1."
+},
+{
+"le": 2,
+"al": 0,
+"ui": true,
+"ai": true,
+"wa": 0,
+"tt": 0,
+"to": 50,
+"cp": "",
+"uf": 8,
+"st": 1,
+"sf": "^2."
+},
+{
+"le": 3,
+"al": 0,
+"ui": true,
+"ai": true,
+"wa": 0,
+"tt": 0,
+"to": 50,
+"cp": "",
+"uf": 0,
+"st": 1,
+"sf": "^3)"
+},
+{
+"le": 4,
+"al": 0,
+"ui": true,
+"ai": true,
+"wa": 0,
+"tt": 0,
+"to": 50,
+"cp": "",
+"uf": 8,
+"st": 1,
+"sf": "^4)"
+},
+{
+"le": 5,
+"al": 0,
+"ui": true,
+"ai": true,
+"wa": 0,
+"tt": 0,
+"to": 50,
+"cp": "",
+"uf": 0,
+"st": 1,
+"sf": "(^5)"
+},
+{
+"le": 6,
+"al": 0,
+"ui": true,
+"ai": true,
+"wa": 0,
+"tt": 0,
+"to": 50,
+"cp": "",
+"uf": 8,
+"st": 1,
+"sf": "(^6)"
+},
+{
+"le": 7,
+"al": 0,
+"ui": true,
+"ai": true,
+"wa": 0,
+"tt": 0,
+"to": 50,
+"cp": "",
+"uf": 1,
+"st": 1,
+"sf": "^7"
+},
+{
+"le": 8,
+"al": 0,
+"ui": false,
+"ai": false,
+"wa": 0,
+"tt": 0,
+"to": 0,
+"cp": "01DD56384652ED200000002A",
+"uf": 0,
+"st": 1,
+"sf": ""
+},
+{
+"le": 9,
+"al": 0,
+"ui": false,
+"ai": false,
+"wa": 0,
+"tt": 0,
+"to": 0,
+"cp": "01DD56384652ED200000002A",
+"uf": 0,
+"st": 1,
+"sf": ""
+},
+{
+"le": 10,
+"al": 0,
+"ui": false,
+"ai": false,
+"wa": 0,
+"tt": 0,
+"to": 0,
+"cp": "01DD56384652ED200000002A",
+"uf": 0,
+"st": 1,
+"sf": ""
+}
+]
+}
+},
+"bu": { },
+"pp": {
+"01DD56384652ED200000003D": {
+"id": 0,
+"ah": 3,
+"av": 0,
+"ht": 0,
+"hi": "",
+"hl": 0,
+"tp": "01DD56384652ED200000003B",
+"kb": 0,
+"kn": false,
+"ko": false,
+"kk": false,
+"kl": false,
+"kp": false,
+"kw": 0,
+"co": 0,
+"fl": false,
+"st": true,
+"sl": false,
+"ae": false,
+"aa": false,
+"mi": 0,
+"ml": 0,
+"mr": 0,
+"mp": 0,
+"mn": 0,
+"lt": 0,
+"lv": 160,
+"bf": "01DD56384652ED2000000026",
+"bl": 0,
+"br": 0,
+"bt": 0,
+"bb": 0,
+"bc": false,
+"bi": false
+},
+"01DD56384652ED200000003E": {
+"id": 1,
+"ah": 0,
+"av": 0,
+"ht": 0,
+"hi": "",
+"hl": 0,
+"tp": "01DD56384652ED200000003B",
+"kb": 0,
+"kn": true,
+"ko": false,
+"kk": false,
+"kl": false,
+"kp": false,
+"kw": 0,
+"co": 0,
+"fl": false,
+"st": true,
+"sl": false,
+"ae": false,
+"aa": false,
+"mi": 0,
+"ml": 0,
+"mr": 0,
+"mp": 0,
+"mn": 0,
+"lt": 0,
+"lv": 160,
+"bf": "01DD56384652ED2000000026",
+"bl": 0,
+"br": 0,
+"bt": 0,
+"bb": 0,
+"bc": false,
+"bi": false
+},
+"01DD56384652ED200000003F": {
+"id": 2,
+"ah": 0,
+"av": 0,
+"ht": 0,
+"hi": "",
+"hl": 0,
+"tp": "01DD56384652ED200000003B",
+"kb": 0,
+"kn": false,
+"ko": false,
+"kk": false,
+"kl": false,
+"kp": false,
+"kw": 0,
+"co": 0,
+"fl": false,
+"st": true,
+"sl": false,
+"ae": false,
+"aa": false,
+"mi": 0,
+"ml": 0,
+"mr": 0,
+"mp": 0,
+"mn": 0,
+"lt": 0,
+"lv": 180,
+"bf": "01DD56384652ED2000000026",
+"bl": 0,
+"br": 0,
+"bt": 0,
+"bb": 0,
+"bc": false,
+"bi": false
+},
+"01DD56384652ED2000000040": {
+"id": 3,
+"ah": 0,
+"av": 0,
+"ht": 0,
+"hi": "",
+"hl": 0,
+"tp": "01DD56384652ED200000003B",
+"kb": 0,
+"kn": true,
+"ko": false,
+"kk": false,
+"kl": false,
+"kp": false,
+"kw": 0,
+"co": 0,
+"fl": false,
+"st": true,
+"sl": false,
+"ae": false,
+"aa": false,
+"mi": 0,
+"ml": 0,
+"mr": 0,
+"mp": 0,
+"mn": 0,
+"lt": 0,
+"lv": 180,
+"bf": "01DD56384652ED2000000026",
+"bl": 0,
+"br": 0,
+"bt": 0,
+"bb": 0,
+"bc": false,
+"bi": false
+},
+"01DD56384652ED2000000041": {
+"id": 4,
+"ah": 3,
+"av": 0,
+"ht": 0,
+"hi": "",
+"hl": 0,
+"tp": "01DD56384652ED200000003B",
+"kb": 0,
+"kn": false,
+"ko": false,
+"kk": false,
+"kl": false,
+"kp": false,
+"kw": 0,
+"co": 0,
+"fl": false,
+"st": true,
+"sl": false,
+"ae": false,
+"aa": false,
+"mi": 0,
+"ml": 0,
+"mr": 0,
+"mp": 0,
+"mn": 0,
+"lt": 0,
+"lv": 180,
+"bf": "01DD56384652ED2000000026",
+"bl": 0,
+"br": 0,
+"bt": 0,
+"bb": 0,
+"bc": false,
+"bi": false
+},
+"01DD56384652ED2000000042": {
+"id": 5,
+"ah": 3,
+"av": 0,
+"ht": 0,
+"hi": "",
+"hl": 0,
+"tp": "01DD56384652ED200000003B",
+"kb": 0,
+"kn": false,
+"ko": false,
+"kk": false,
+"kl": false,
+"kp": false,
+"kw": 0,
+"co": 0,
+"fl": false,
+"st": true,
+"sl": false,
+"ae": false,
+"aa": false,
+"mi": -2520,
+"ml": 0,
+"mr": 0,
+"mp": 800,
+"mn": 0,
+"lt": 0,
+"lv": 105,
+"bf": "01DD56384652ED2000000026",
+"bl": 0,
+"br": 0,
+"bt": 0,
+"bb": 0,
+"bc": false,
+"bi": false
+},
+"01DD56384652ED2000000043": {
+"id": 6,
+"ah": 1,
+"av": 0,
+"ht": 0,
+"hi": "",
+"hl": 0,
+"tp": "01DD56384652ED200000003B",
+"kb": 0,
+"kn": false,
+"ko": false,
+"kk": false,
+"kl": false,
+"kp": false,
+"kw": 0,
+"co": 0,
+"fl": false,
+"st": true,
+"sl": false,
+"ae": false,
+"aa": false,
+"mi": -2520,
+"ml": 0,
+"mr": 0,
+"mp": 800,
+"mn": 0,
+"lt": 0,
+"lv": 105,
+"bf": "01DD56384652ED2000000026",
+"bl": 0,
+"br": 0,
+"bt": 0,
+"bb": 0,
+"bc": false,
+"bi": false
+},
+"01DD56384652ED2000000044": {
+"id": 7,
+"ah": 0,
+"av": 0,
+"ht": 0,
+"hi": "",
+"hl": 0,
+"tp": "01DD56384652ED200000003B",
+"kb": 0,
+"kn": true,
+"ko": false,
+"kk": false,
+"kl": false,
+"kp": false,
+"kw": 0,
+"co": 0,
+"fl": false,
+"st": true,
+"sl": false,
+"ae": false,
+"aa": false,
+"mi": -2520,
+"ml": 0,
+"mr": 0,
+"mp": 800,
+"mn": 0,
+"lt": 0,
+"lv": 105,
+"bf": "01DD56384652ED2000000026",
+"bl": 0,
+"br": 0,
+"bt": 0,
+"bb": 0,
+"bc": false,
+"bi": false
+},
+"01DD56384652ED2000000045": {
+"id": 8,
+"ah": 0,
+"av": 0,
+"ht": 0,
+"hi": "",
+"hl": 0,
+"tp": "01DD56384652ED200000003B",
+"kb": 0,
+"kn": true,
+"ko": false,
+"kk": false,
+"kl": false,
+"kp": false,
+"kw": 0,
+"co": 0,
+"fl": false,
+"st": true,
+"sl": false,
+"ae": false,
+"aa": false,
+"mi": -2520,
+"ml": 0,
+"mr": 0,
+"mp": 800,
+"mn": 0,
+"lt": 0,
+"lv": 135,
+"bf": "01DD56384652ED2000000026",
+"bl": 0,
+"br": 0,
+"bt": 0,
+"bb": 0,
+"bc": false,
+"bi": false
+}
+},
+"st": {
+"01DD56384652ED2000000046": {
+"id": 0,
+"ty": 0,
+"na": "바탕글",
+"en": "Normal",
+"pp": "01DD56384652ED200000003E",
+"cp": "01DD56384652ED200000002A",
+"ns": "01DD56384652ED2000000046",
+"li": 1042,
+"lf": false
+}
+},
+"mp": {
+"01DD56384652ED2000000047": {
+"id": 1,
+"wi": 15591,
+"lw": 1,
+"lt": 1,
+"lc": 11458486,
+"fc": 15335408,
+"ac": 13103567,
+"mt": 0
+}
+},
+"ro": {
+"hp": "01DD56384652C61000000003",
+"01DD56384652C61000000003": {
+"np": "01DD56384652C61000000004",
+"id": 0,
+"pp": "01DD56384652ED200000003D",
+"si": "01DD56384652ED2000000046",
+"bf": 3,
+"ru": [
+{
+"cp": "01DD56384652ED200000002B",
+"ch": [
+{
+"cc": 2,
+"ci": 1936024420,
+"co": "01DD56384652C61000000000"
+}
+,
+{
+"cc": 2,
+"ci": 1668246628,
+"co": "01DD56384652C61000000001"
+}
+,
+{
+"t": "알     림"
+}
+]
+}
+]
+},
+"01DD56384652C61000000004": {
+"np": "01DD56384652C61000000005",
+"id": -2147483648,
+"pp": "01DD56384652ED200000003E",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED200000002C",
+"ch": [
+{
+"t": ""
+}
+]
+}
+]
+},
+"01DD56384652C61000000005": {
+"np": "01DD56384652C61000000006",
+"id": -2147483648,
+"pp": "01DD56384652ED200000003E",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED200000002C",
+"ch": [
+{
+"t": ""
+}
+]
+}
+]
+},
+"01DD56384652C61000000006": {
+"np": "01DD56384652C61000000007",
+"id": -2147483648,
+"pp": "01DD56384652ED200000003E",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED200000002D",
+"ch": [
+{
+"t": "제목 : 2026학년도 2학기 연구활동종사자 추가 신규교육 안내"
+}
+]
+}
+]
+},
+"01DD56384652C61000000007": {
+"np": "01DD56384652C61000000008",
+"id": -2147483648,
+"pp": "01DD56384652ED200000003E",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED200000002E",
+"ch": [
+{
+"t": ""
+}
+]
+}
+]
+},
+"01DD56384652C61000000008": {
+"np": "01DD56384652C61000000009",
+"id": -2147483648,
+"pp": "01DD56384652ED200000003F",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED200000002F",
+"ch": [
+{
+"t": "「연구실 안전환경 조성에 관한 법률」 제20조에 따라 연구활동종사자는 연구실 사고 예방 및 대응에 필요한 연구실 안전교육을 이수하여야 합니다. 이에 2026학년도 2학기 신규 연구활동종사자를 대상으로 9월 28일~29일 연구실안전 "
+}
+]
+}
+,
+{
+"cp": "01DD56384652ED2000000030",
+"ch": [
+{
+"t": "신규교육을 실시하였으나 교육 이수율이 저조"
+}
+]
+}
+,
+{
+"cp": "01DD56384652ED200000002F",
+"ch": [
+{
+"t": "하여 "
+}
+]
+}
+,
+{
+"cp": "01DD56384652ED2000000031",
+"ch": [
+{
+"t": "미이수자를 대상으로 아래와 같이 추가 교육을 실시"
+}
+]
+}
+,
+{
+"cp": "01DD56384652ED2000000032",
+"ch": [
+{
+"t": "합니다. 해당 연구활동종사자께서는"
+}
+]
+}
+,
+{
+"cp": "01DD56384652ED200000002F",
+"ch": [
+{
+"t": " "
+}
+]
+}
+,
+{
+"cp": "01DD56384652ED2000000033",
+"ch": [
+{
+"t": "반드시 참석하여 교육을 이수"
+}
+]
+}
+,
+{
+"cp": "01DD56384652ED200000002F",
+"ch": [
+{
+"t": "하여 주시기 바랍니다. "
+}
+]
+}
+]
+},
+"01DD56384652C61000000009": {
+"np": "01DD56384652C6100000000A",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000040",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED200000002F",
+"ch": [
+{
+"t": ""
+}
+]
+}
+]
+},
+"01DD56384652C6100000000A": {
+"np": "01DD56384652C6100000000B",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000040",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED200000002F",
+"ch": [
+{
+"t": ""
+}
+]
+}
+]
+},
+"01DD56384652C6100000000B": {
+"np": "01DD56384652C6100000000C",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000041",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED2000000034",
+"ch": [
+{
+"t": "-  아   래  -"
+}
+]
+}
+]
+},
+"01DD56384652C6100000000C": {
+"np": "01DD56384652C6100000000D",
+"id": -2147483648,
+"pp": "01DD56384652ED200000003E",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED2000000035",
+"ch": [
+{
+"t": ""
+}
+]
+}
+]
+},
+"01DD56384652C6100000000D": {
+"np": "01DD56384652C6100000000E",
+"id": -2147483648,
+"pp": "01DD56384652ED200000003D",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED2000000036",
+"ch": [
+{
+"cc": 11,
+"ci": 1952607264,
+"co": "01DD56384652C61000000002"
+}
+,
+{
+"t": ""
+}
+]
+}
+]
+},
+"01DD56384652C6100000000E": {
+"np": "01DD56384652C6100000000F",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000044",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED2000000038",
+"ch": [
+{
+"t": ""
+}
+]
+}
+]
+},
+"01DD56384652C6100000000F": {
+"np": "01DD56384652C61000000010",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000045",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED2000000036",
+"ch": [
+{
+"t": ""
+}
+]
+}
+]
+},
+"01DD56384652C61000000010": {
+"np": "01DD56384652C61000000011",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000045",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED2000000036",
+"ch": [
+{
+"t": ""
+}
+]
+}
+]
+},
+"01DD56384652C61000000011": {
+"np": "01DD56384652C61000000012",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000040",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED2000000039",
+"ch": [
+{
+"t": "문의 : 안전관리센터 (☎02-705-8999) 및 소속 대학행정팀"
+}
+]
+}
+]
+},
+"01DD56384652C61000000012": {
+"np": "01DD56384652C61000000013",
+"id": -2147483648,
+"pp": "01DD56384652ED200000003E",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED200000003A",
+"ch": [
+{
+"t": ""
+}
+]
+}
+]
+},
+"01DD56384652C61000000013": {
+"np": "01DD56384652C61000000014",
+"id": -2147483648,
+"pp": "01DD56384652ED200000003E",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED200000003A",
+"ch": [
+{
+"t": ""
+}
+]
+}
+]
+},
+"01DD56384652C61000000014": {
+"np": "01DD56384652C61000000015",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000041",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED200000002E",
+"ch": [
+{
+"t": ""
+}
+]
+}
+]
+},
+"01DD56384652C61000000015": {
+"np": "01DD56384652C61000000016",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000041",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED200000002E",
+"ch": [
+{
+"t": "2026. 10. 7."
+}
+]
+}
+]
+},
+"01DD56384652C61000000016": {
+"np": "01DD56384652C61000000017",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000041",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED200000002E",
+"ch": [
+{
+"t": ""
+}
+]
+}
+]
+},
+"01DD56384652C61000000017": {
+"np": "",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000041",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED200000002B",
+"ch": [
+{
+"t": "관 리 처 장"
+}
+]
+}
+]
+}
+},
+"sl": {
+"01DD56384652C61000000018": {
+"co": "01DD56384652C61000000002",
+"id": 1,
+"td": 0,
+"lw": 0,
+"va": 1,
+"ll": "",
+"ln": "",
+"tc": {
+"he": false,
+"hm": true,
+"pr": false,
+"ed": false,
+"di": false,
+"bf": "01DD56384652ED2000000028",
+"ac": 0,
+"ar": 0,
+"sc": 1,
+"sr": 1,
+"sw": 10708,
+"sh": 2066,
+"ml": 0,
+"mr": 0,
+"mt": 0,
+"mb": 0
+},
+"hp": "01DD56384652C61000000019"
+},
+"01DD56384652C61000000019": {
+"np": "",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000042",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED2000000037",
+"ch": [
+{
+"t": "일시"
+}
+]
+}
+]
+}
+,
+"01DD56384652C6100000001A": {
+"co": "01DD56384652C61000000002",
+"id": 2,
+"td": 0,
+"lw": 0,
+"va": 1,
+"ll": "",
+"ln": "",
+"tc": {
+"he": false,
+"hm": true,
+"pr": false,
+"ed": false,
+"di": false,
+"bf": "01DD56384652ED2000000028",
+"ac": 1,
+"ar": 0,
+"sc": 1,
+"sr": 1,
+"sw": 9563,
+"sh": 2066,
+"ml": 0,
+"mr": 0,
+"mt": 0,
+"mb": 0
+},
+"hp": "01DD56384652C6100000001B"
+},
+"01DD56384652C6100000001B": {
+"np": "",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000042",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED2000000037",
+"ch": [
+{
+"t": "장소"
+}
+]
+}
+]
+}
+,
+"01DD56384652C6100000001C": {
+"co": "01DD56384652C61000000002",
+"id": 3,
+"td": 0,
+"lw": 0,
+"va": 1,
+"ll": "",
+"ln": "",
+"tc": {
+"he": false,
+"hm": true,
+"pr": false,
+"ed": false,
+"di": false,
+"bf": "01DD56384652ED2000000028",
+"ac": 2,
+"ar": 0,
+"sc": 1,
+"sr": 1,
+"sw": 20925,
+"sh": 2066,
+"ml": 0,
+"mr": 0,
+"mt": 0,
+"mb": 0
+},
+"hp": "01DD56384652C6100000001D"
+},
+"01DD56384652C6100000001D": {
+"np": "",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000042",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED2000000037",
+"ch": [
+{
+"t": "대상"
+}
+]
+}
+]
+}
+,
+"01DD56384652C6100000001E": {
+"co": "01DD56384652C61000000002",
+"id": 4,
+"td": 0,
+"lw": 0,
+"va": 1,
+"ll": "",
+"ln": "",
+"tc": {
+"he": false,
+"hm": true,
+"pr": false,
+"ed": false,
+"di": false,
+"bf": "01DD56384652ED2000000029",
+"ac": 0,
+"ar": 1,
+"sc": 1,
+"sr": 1,
+"sw": 10708,
+"sh": 4388,
+"ml": 0,
+"mr": 0,
+"mt": 0,
+"mb": 0
+},
+"hp": "01DD56384652C6100000001F"
+},
+"01DD56384652C6100000001F": {
+"np": "01DD56384652C61000000020",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000042",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED2000000037",
+"ch": [
+{
+"t": "2026.10.23.(금) "
+}
+]
+}
+]
+},
+"01DD56384652C61000000020": {
+"np": "",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000042",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED2000000037",
+"ch": [
+{
+"t": "10:00 ~ 11:30"
+}
+]
+}
+]
+}
+,
+"01DD56384652C61000000021": {
+"co": "01DD56384652C61000000002",
+"id": 5,
+"td": 0,
+"lw": 0,
+"va": 1,
+"ll": "",
+"ln": "",
+"tc": {
+"he": false,
+"hm": true,
+"pr": false,
+"ed": false,
+"di": false,
+"bf": "01DD56384652ED2000000029",
+"ac": 1,
+"ar": 1,
+"sc": 1,
+"sr": 1,
+"sw": 9563,
+"sh": 4388,
+"ml": 0,
+"mr": 0,
+"mt": 0,
+"mb": 0
+},
+"hp": "01DD56384652C61000000022"
+},
+"01DD56384652C61000000022": {
+"np": "",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000042",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED2000000037",
+"ch": [
+{
+"t": "AS412"
+}
+]
+}
+]
+}
+,
+"01DD56384652C61000000023": {
+"co": "01DD56384652C61000000002",
+"id": 6,
+"td": 0,
+"lw": 0,
+"va": 1,
+"ll": "",
+"ln": "",
+"tc": {
+"he": false,
+"hm": true,
+"pr": false,
+"ed": false,
+"di": false,
+"bf": "01DD56384652ED2000000029",
+"ac": 2,
+"ar": 1,
+"sc": 1,
+"sr": 1,
+"sw": 20925,
+"sh": 4388,
+"ml": 850,
+"mr": 0,
+"mt": 0,
+"mb": 0
+},
+"hp": "01DD56384652C61000000024"
+},
+"01DD56384652C61000000024": {
+"np": "",
+"id": -2147483648,
+"pp": "01DD56384652ED2000000043",
+"si": "01DD56384652ED2000000046",
+"bf": 0,
+"ru": [
+{
+"cp": "01DD56384652ED2000000037",
+"ch": [
+{
+"t": "2026년 2학기 신규교육 미이수자"
+}
+]
+}
+]
+}
+},
+"cs": {
+"01DD56384652C61000000000": {
+"cc": 2,
+"ci": 1936024420,
+"td": 0,
+"tv": false,
+"sc": 1134,
+"ts": 8000,
+"ms": "01DD56384652ED2000000047",
+"os": "01DD56384652ED200000003C",
+"gl": 0,
+"gc": 0,
+"gw": false,
+"ns": 0,
+"np": 0,
+"ni": 0,
+"nt": 0,
+"ne": 0,
+"hh": false,
+"hf": false,
+"hm": false,
+"fb": false,
+"hb": false,
+"fi": false,
+"hi": false,
+"hp": false,
+"he": false,
+"sl": false,
+"lr": 0,
+"lc": 0,
+"ld": 0,
+"ls": 0,
+"pp": {
+"ls": false,
+"wi": 59528,
+"he": 84188,
+"gt": 0,
+"ml": 8504,
+"mr": 8504,
+"mt": 5668,
+"mb": 4252,
+"mh": 4252,
+"mf": 4252,
+"mg": 0
+},
+"fn": {
+"at": 0,
+"au": "",
+"ap": "",
+"ac": ")",
+"as": false,
+"ll": -1,
+"lt": 1,
+"lw": 1,
+"lc": 0,
+"sa": 850,
+"sb": 567,
+"st": 283
+,
+"nt": 0,
+"nn": 1,
+"pp": 0,
+"pb": false
+},
+"en": {
+"at": 0,
+"au": "",
+"ap": "",
+"ac": ")",
+"as": false,
+"ll": 14692344,
+"lt": 1,
+"lw": 1,
+"lc": 0,
+"sa": 850,
+"sb": 567,
+"st": 0
+,
+"nt": 0,
+"nn": 1,
+"pp": 0,
+"pb": false
+},
+"pb": [
+{
+"ty": 0,
+"bf": "01DD56384652ED2000000025",
+"tb": true,
+"hi": false,
+"fi": false,
+"fa": 0,
+"ol": 1417,
+"or": 1417,
+"ot": 1417,
+"ob": 1417
+},
+{
+"ty": 1,
+"bf": "01DD56384652ED2000000025",
+"tb": true,
+"hi": false,
+"fi": false,
+"fa": 0,
+"ol": 1417,
+"or": 1417,
+"ot": 1417,
+"ob": 1417
+},
+{
+"ty": 2,
+"bf": "01DD56384652ED2000000025",
+"tb": true,
+"hi": false,
+"fi": false,
+"fa": 0,
+"ol": 1417,
+"or": 1417,
+"ot": 1417,
+"ob": 1417
+}
+],
+"mp": [ ]
+}
+,
+"01DD56384652C61000000001": {
+"cc": 2,
+"ci": 1668246628,
+"ty": 0,
+"la": 0,
+"co": 1,
+"ss": true,
+"sg": 0,
+"lt": 0,
+"lw": 0,
+"lc": 0,
+"cs": [ ]
+}
+,
+"01DD56384652C61000000002": {
+"cc": 11,
+"ci": 1952607264,
+"id": 1214377031,
+"zo": 0,
+"nt": 2,
+"tw": 1,
+"tf": 0,
+"lo": false,
+"swi": 41196,
+"she": 6454,
+"swr": 4,
+"shr": 2,
+"spr": false,
+"pta": true,
+"pal": false,
+"pvr": 2,
+"phr": 3,
+"pva": 0,
+"ph1": 0,
+"pvo": 0,
+"ph2": 0,
+"pfw": true,
+"pao": false,
+"pha": false,
+"ole": 141,
+"ori": 141,
+"oto": 141,
+"obo": 141,
+"ca": { },
+"sc": ""
+,
+"pb": 2,
+"rh": true,
+"na": false,
+"ho": false,
+"if": true,
+"sa": false,
+"rc": 2,
+"cco": 3,
+"cs": 0,
+"bf": "01DD56384652ED2000000027",
+"ile": 0,
+"iri": 0,
+"ito": 0,
+"ibo": 0,
+"cl": [ ],
+"tr": [
+[
+{
+"so": "01DD56384652C61000000018",
+"li": 1
+}
+,
+{
+"so": "01DD56384652C6100000001A",
+"li": 2
+}
+,
+{
+"so": "01DD56384652C6100000001C",
+"li": 3
+}
+],
+[
+{
+"so": "01DD56384652C6100000001E",
+"li": 4
+}
+,
+{
+"so": "01DD56384652C61000000021",
+"li": 5
+}
+,
+{
+"so": "01DD56384652C61000000023",
+"li": 6
+}
+]
+]
+}
+},
+"bi": [ ],
+"bidt": { }
+}--></div><p>&nbsp;</p>        </div>
+    </div>
+    <div class="paging">
+        <dl>
+            <dt>이전글</dt>
+            <dd><a href="/kor/sub/05_04.php?mode=view&idx=3351&">신규 유고결석계 양식 안내 (구양식 사용 금지)</a></dd>
+        </dl>
+        <dl>
+            <dt>다음글</dt>
+            <dd><a href="/kor/sub/05_04.php?mode=view&idx=3335&">화공생명공학과 대학원 자격시험(QE) 진행 관련 안내 (2026학년도 2학기)</a></dd>
+        </dl>
+    </div>
+</div><!-- board_view e -->
+
+<div class="btn_area">
+    <div class="f_r">
+                        <a href="/kor/sub/05_04.php?">LIST</a>
+    </div>
+</div>
+
+        </div><!-- //content e -->
+    </div>
+
+</div><!-- //container -->
+
+    <footer id="footer">
+        <div class="sitemap_w">
+            <div class="sitemap">
+                <div>
+                    <p><a href="/kor/sub/01_01.php">화공생명공학</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/01_01.php">학과 소개</a></li>
+                        <li><a href="/kor/sub/01_02.php">연혁</a></li>
+                        <li><a href="/kor/sub/01_03.php">오시는 길</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p><a href="/kor/sub/02_01.php">사람들</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/02_01.php">교수</a></li>
+                        <li><a href="/kor/sub/02_02.php">퇴임교수</a></li>
+                        <li><a href="/kor/sub/02_03.php">직원</a></li>
+                    </ul>
+                </div>
+                <div><p><a href="/kor/sub/03_01.php">연구실</a></p></div>
+                <div><p><a href="/kor/sub/03_02.php">연구센터</a></p></div>
+                <div>
+                    <p><a href="/kor/sub/04_01.php">교육</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/04_01.php">학부 교과과정</a></li>
+                        <li><a href="/kor/sub/04_02.php">대학원 교과과정</a></li>
+                        <li><a href="/kor/sub/04_03.php">학부 규정</a></li>
+                        <li><a href="/kor/sub/04_04.php">대학원 규정</a></li>
+                        <!-- <li><a href="/kor/sub/04_05.php">학부실험</a> -->
+                        <li><a href="/kor/sub/04_0503.php">학부실험</a>
+                            <ul>
+                                <!-- <li><a href="/kor/sub/04_05.php">일정</a></li> -->
+                                <li><a href="/kor/sub/04_0502.php">교수게시판</a></li>
+                                <li><a href="/kor/sub/04_0503.php">학생게시판</a></li>
+                                <li><a href="/kor/sub/04_0504.php">건의/질의</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <p><a href="/kor/sub/05_01.php">알림</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/05_01.php">연구 및 학술 활동</a></li>
+                        <li><a href="/kor/sub/05_02.php">세미나</a></li>
+                        <li><a href="/kor/sub/05_04.php">학사</a></li>
+                        <li><a href="/kor/sub/05_05.php">취업/장학</a></li>
+                        <li><a href="/kor/sub/05_06.php">공문서</a></li>
+                        <li><a href="/kor/sub/05_03.php">학과 교수 전용</a></li>
+                    </ul>
+                </div>
+                <div class="mr0">
+                    <p><a href="/kor/sub/06_01.php">학교생활</a></p>
+                    <ul>
+                        <li><a href="/kor/sub/06_01.php">학교 및 학과 행사</a></li>
+                        <li><a href="/kor/sub/06_02.php">동아리 소개</a></li>
+                        <li><a href="/kor/sub/06_03.php">포토갤러리</a></li>
+						<li><a href="/kor/sub/04_05.php">학사일정</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div><!-- sitemap_w e -->
+
+        <div class="ftx">
+            <p class="f_logo"><img src="/kor/images/common/f_logo.gif" alt=""/></p>
+            <div class="f_txt">
+                <ul>
+                    <li><a href="/kor/index.php">KOREAN</a></li>
+                    <li><a href="/eng/index.php">ENGLISH</a></li>
+                </ul>
+                <p>
+                    서울특별시 마포구 백범로35 (신수동) R관 521호&nbsp;&nbsp;&nbsp;&nbsp;
+                    TEL. 02)705-8474&nbsp;&nbsp;&nbsp;&nbsp;
+                    FAX. 02)711-0439<br/>
+                    COPYRIGHT (C) 1976~2010 서강대학교 화공생명공학과 ALL RIGHTS RESERVED.
+                                    </p>
+            </div>
+            <div class="quick_link">
+                <form method="post">
+                    <fieldset>
+                        <legend>관련사이트 바로가기</legend>
+                        <select onchange="head_select(this);">
+                            <option value="">Quick Link</option>
+                            <!-- <option value="http://www.naver.com">네이버</option> -->
+							<option value="http://sogang.ac.kr/bachelor/index.html">학부 학사공지</option>
+							<option value="https://gradsch.sogang.ac.kr/front/cmsboardlist.do?siteId=gradsch&bbsConfigFK=401">일반대학원 학사공지</option>
+                        </select>
+                    </fieldset>
+                </form>
+            </div>
+            <script type="text/javascript">
+                //관련사이트로 바로이동
+                function head_select(sel) {
+                    var idx = sel.selectedIndex;
+                    var openNewWindow = window.open("about:blank");
+                    openNewWindow.location.href = sel.value;
+                }
+            </script>
+        </div>
+    </footer><!-- //footer -->
+
+        </div>
+
+</div>
+
+</body>
+</html>
