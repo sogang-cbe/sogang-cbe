@@ -23,20 +23,21 @@ const decode = (s: string) =>
 const text = (html: string) => decode(html.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
 const norm = (s: string) => s.replace(/\s+/g, '').toLowerCase();
 
-/** 옛 서버는 가끔 연결을 끊는다 — 브라우저처럼 요청하고, 실패하면 잠깐 쉬었다 두 번 더 시도한다 */
+/** 해외(Vercel)에서 옛 서버로 가는 요청은 가끔 응답 없이 멈춘다(2026-11-27 진단: 정상은 1초 안팎).
+ *  그래서 짧게 끊고 여러 번 다시 시도한다 */
 async function grab(url: string): Promise<Response> {
   let last: any;
-  for (let i = 0; i < 3; i++) {
+  for (let i = 0; i < 5; i++) {
     try {
       return await fetch(url, {
         cache: 'no-store',
-        signal: AbortSignal.timeout(20000),
+        signal: AbortSignal.timeout(i < 3 ? 6000 : 9000),
         headers: {
           'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36',
           Referer: `${OLD_SITE}/kor/index.php`, Accept: '*/*', Connection: 'close',
         },
       });
-    } catch (e: any) { last = e; await new Promise((r) => setTimeout(r, 800 * (i + 1))); }
+    } catch (e: any) { last = e; await new Promise((r) => setTimeout(r, 300)); }
   }
   const c = last?.cause;
   throw new Error(`옛 홈페이지 연결 실패(${c?.code || c?.message || last?.message || 'fetch failed'}): ${url.replace(OLD_SITE, '')}`);
@@ -72,9 +73,10 @@ function parseList(html: string, src: LegacySource): LegacyItem[] {
 }
 
 /** 새 홈페이지에 아직 없는 옛 글을 찾는다. pages: 게시판마다 앞에서부터 몇 쪽까지 볼지 */
-export async function scanLegacy(sb: SupabaseClient, pages = 3): Promise<LegacyItem[]> {
+export async function scanLegacy(sb: SupabaseClient, pages = 3, only?: string): Promise<LegacyItem[]> {
   const missing: LegacyItem[] = [];
   for (const src of LEGACY_SOURCES) {
+    if (only && src.page !== only) continue;
     const seen = new Map<number, LegacyItem>();
     for (let p = 1; p <= pages; p++) {
       const items = parseList(await get(`${OLD_SITE}/kor/sub/${src.page}.php?pageNo=${p}`), src);

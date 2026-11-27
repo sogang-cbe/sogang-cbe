@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 import { scanAction, importAction, finishAction } from '@/app/admin/legacy/actions';
-import type { LegacyItem } from '@/lib/legacy-sync';
+import { LEGACY_SOURCES, type LegacyItem } from '@/lib/legacy-sync';
 
 type Row = LegacyItem & { on: boolean; status?: string };
 const key = (r: { page: string; idx: number }) => `${r.page}:${r.idx}`;
@@ -13,12 +13,19 @@ export default function LegacySync() {
   const [pages, setPages] = useState(3);
 
   async function scan() {
-    setBusy(true); setMsg('옛 홈페이지 목록을 읽는 중…'); setRows(null);
-    const r = await scanAction(pages);
+    setBusy(true); setRows(null);
+    const found: LegacyItem[] = []; const errs: string[] = [];
+    for (const src of LEGACY_SOURCES) {
+      setMsg(`옛 홈페이지 목록을 읽는 중… (${src.name})`);
+      let r = await scanAction(pages, src.page);
+      if (r.error) r = await scanAction(pages, src.page);   // 옛 서버가 가끔 응답하지 않아 한 번 더
+      if (r.error) errs.push(`${src.name}: ${r.error}`); else found.push(...(r.items || []));
+    }
     setBusy(false);
-    if (r.error) { setMsg(`오류: ${r.error}`); return; }
-    setRows((r.items || []).map((it) => ({ ...it, on: true })));
-    setMsg(r.items?.length ? `새 홈페이지에 없는 글 ${r.items.length}건을 찾았습니다. 옮길 글을 고른 뒤 가져오기를 누르세요.` : '빠진 글이 없습니다.');
+    found.sort((a, b) => (b.date || '').localeCompare(a.date || '') || b.idx - a.idx);
+    setRows(found.map((it) => ({ ...it, on: true })));
+    const head = found.length ? `새 홈페이지에 없는 글 ${found.length}건을 찾았습니다. 옮길 글을 고른 뒤 가져오기를 누르세요.` : '빠진 글이 없습니다.';
+    setMsg(errs.length ? `${head} (읽지 못한 게시판 — 다시 눌러 주세요: ${errs.join(' / ')})` : head);
   }
 
   async function run() {
@@ -28,7 +35,8 @@ export default function LegacySync() {
     let ok = 0;
     for (const [i, r] of todo.entries()) {
       setMsg(`가져오는 중… (${i + 1}/${todo.length}) ${r.title}`);
-      const res = await importAction(r.page, r.idx);
+      let res = await importAction(r.page, r.idx);
+      if (res.error) res = await importAction(r.page, r.idx);   // 연결이 끊긴 경우 한 번 더
       const status = res.error ? `실패: ${res.error}` : res.skipped ? '완료(이미 있음)' : `완료 · 그림 ${res.images} · 첨부 ${res.files}`;
       if (!res.error) ok += 1;
       setRows((prev) => prev && prev.map((x) => (key(x) === key(r) ? { ...x, status } : x)));
