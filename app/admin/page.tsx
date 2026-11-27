@@ -29,6 +29,7 @@ export default async function Dashboard({ searchParams }: { searchParams?: { ref
           <div><p className="eyebrow">사이트 새로고침</p><p className="mt-2 text-[13px] text-sg-steel break-keep">SQL로 DB를 직접 고친 뒤 누르면 사이트에 바로 반영됩니다.{searchParams?.refreshed && <span className="block mt-1 text-sg-cardinal font-semibold">새로고침했습니다.</span>}</p></div>
           <button className="btn-ghost self-start !px-4 !py-2">지금 새로고침</button>
         </form>
+        <Link href={`${b}/legacy`} className="card p-5"><p className="eyebrow">옛 홈페이지</p><p className="mt-2 font-semibold">새 글 가져오기</p><p className="mt-1 text-[13px] text-sg-steel break-keep">9월 백업 이후 옛 홈페이지에 올라온 글을 옮깁니다. 도메인 이전 전까지 사용.</p></Link>
       </div>
       <h2 className="mt-10 font-bold">게시판별 글 수</h2>
       <div className="mt-3 grid gap-2 sm:grid-cols-3">{counts.map(([bd, c]) => <Link key={bd} href={`${b}/posts?board=${bd}`} className="card p-4 flex justify-between"><span>{ui.ko[bd]}</span><span className="font-mono">{c}</span></Link>)}</div>
