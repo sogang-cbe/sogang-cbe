@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import Link from '@/components/Link';
 import HeroVideo from '@/components/HeroVideo';
-import NewsRows from '@/components/NewsRows';
+import NewsRows, { ResearchRow } from '@/components/NewsRows';
 import Reveal from '@/components/Reveal';
 import { getHomeData, getLabCount } from '@/lib/data';
 import { T, t, isLocale, type Locale } from '@/lib/i18n';
@@ -56,10 +56,17 @@ export default async function Home({ params }: { params: { locale: Locale } }) {
         </section>
       )}
 
+      {/* 연구성과를 학과 소식보다 먼저(2026-12-01) */}
       {on('news') && (
-        <section id="news" className="container-site py-20 scroll-mt-24">
+        <section id="research-news" className="container-site pt-20 pb-6 scroll-mt-24">
+          <ResearchRow locale={l} groups={groups} />
+        </section>
+      )}
+
+      {on('news') && (
+        <section id="news" className="container-site pt-14 pb-20 scroll-mt-24">
           <Reveal className="mb-12"><p className="eyebrow">{T(l, 'newsTitle')}</p><h2 className="h-section mt-3">{ko ? '화공생명공학과 소식' : 'News from the department'}</h2></Reveal>
-          <NewsRows locale={l} groups={groups} />
+          <NewsRows locale={l} groups={groups} withResearch={false} />
         </section>
       )}
 

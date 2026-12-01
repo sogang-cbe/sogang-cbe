@@ -140,7 +140,12 @@ function Row({ locale, board, posts, variant }: { locale: Locale; board: string;
   );
 }
 
-export default function NewsRows({ locale, groups }: { locale: Locale; groups: Record<string, Post[]> }) {
+/** 연구성과 줄만 따로 — 홈에서 「화공생명공학과 소식」보다 먼저 보여 준다(2026-12-01 책임자 요청) */
+export function ResearchRow({ locale, groups }: { locale: Locale; groups: Record<string, Post[]> }) {
+  return <Reveal className="[&>div]:border-b-0 [&>div]:pt-0 [&>div]:pb-0"><Row locale={locale} board="research" posts={groups.research || []} variant="image" /></Reveal>;
+}
+
+export default function NewsRows({ locale, groups, withResearch = true }: { locale: Locale; groups: Record<string, Post[]>; withResearch?: boolean }) {
   return (
     <div>
       {/* 공지: 카드 대신 두 칼럼 제목 리스트 — 학사공지(왼쪽) / 장학·취업(오른쪽) */}
@@ -150,7 +155,7 @@ export default function NewsRows({ locale, groups }: { locale: Locale; groups: R
           <Reveal className="h-full" delay={100}><NoticeList locale={locale} board="scholarship" posts={groups.scholarship || []} /></Reveal>
         </div>
       </div>
-      <Reveal><Row locale={locale} board="research" posts={groups.research || []} variant="image" /></Reveal>
+      {withResearch && <Reveal><Row locale={locale} board="research" posts={groups.research || []} variant="image" /></Reveal>}
       <Reveal className="[&>div]:border-b-0"><Row locale={locale} board="seminar" posts={groups.seminar || []} variant="image" /></Reveal>
     </div>
   );
