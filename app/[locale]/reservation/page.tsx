@@ -16,35 +16,29 @@ export default async function Reservation({ params, searchParams }: { params: { 
   const yN = Number(searchParams.y); const mN = Number(searchParams.m); // 잘못된 값이면 이번 달로 (깨진 달력 방지)
   const y = Number.isInteger(yN) && yN >= 2000 && yN <= 2100 ? yN : now.getUTCFullYear();
   const m = Number.isInteger(mN) && mN >= 1 && mN <= 12 ? mN : now.getUTCMonth() + 1;
-  // 시설마다 달력을 하나씩 위아래로 보여 준다(2026-12 소회의실 R403 추가)
+  // 달력은 고른 시설 하나만 보여 준다 — 위 버튼으로 학과회의실·소회의실(R403)을 바꾼다(2026-12-01 책임자 요청)
+  const raw = await getReservations(facility, y, m);
+  // 예약자 칸은 국문으로 입력된다("정헌재 교수님") → 영문 페이지에서는 교수는 공식 영문 이름, 학생 이름은 로마자로(일반 낱말은 그대로)
   const names = ko ? [] : await facultyNames();
-  const cals = await Promise.all(facilities.map(async (f) => {
-    const raw = await getReservations(f.id, y, m);
-    // 예약자 칸은 국문으로 입력된다("정헌재 교수님") → 영문 페이지에서는 교수는 공식 영문 이름, 학생 이름은 로마자로(일반 낱말은 그대로)
-    const rows = ko ? raw : (raw as any[]).map((r) => ({ ...r, user_name: peopleEn(names, r.user_name, 3) }));
-    return { f, rows };
-  }));
+  const rows = ko ? raw : (raw as any[]).map((r) => ({ ...r, user_name: peopleEn(names, r.user_name, 3) }));
+  const fac = facilities.find((x) => x.id === facility)!;
   const prev = m === 1 ? { y: y - 1, m: 12 } : { y, m: m - 1 }; const next = m === 12 ? { y: y + 1, m: 1 } : { y, m: m + 1 };
   const todayStr = now.toISOString().slice(0, 10);
-  const href = (yy: number, mm: number) => `/${l}/reservation?y=${yy}&m=${mm}`;
+  const href = (yy: number, mm: number) => `/${l}/reservation?f=${facility}&y=${yy}&m=${mm}`;
   const monthLabel = ko ? `${y}년 ${m}월` : new Date(y, m - 1).toLocaleString('en', { month: 'long', year: 'numeric' });
   return (<>
     <PageHero locale={l} section="facility" current="rooms" narrow />
     <div className="container-narrow py-12">
       <div className="flex flex-wrap gap-2 mb-6">
-        {facilities.map((f) => <a key={f.id} href={`#${f.id}`} className="px-4 py-2 text-[13px] border border-sg-line hover:border-sg-ink">{ko ? f.ko : f.en}</a>)}
+        {facilities.map((f) => <Link key={f.id} href={`/${l}/reservation?f=${f.id}&y=${y}&m=${m}`} aria-current={f.id === facility ? 'page' : undefined} className={`px-4 py-2 text-[13px] border ${f.id === facility ? 'bg-sg-ink text-white border-sg-ink' : 'border-sg-line hover:border-sg-ink'}`}>{ko ? f.ko : f.en}</Link>)}
       </div>
       <div className="text-[13px] text-sg-steel mb-6 space-y-1 break-keep">
         <p>{ko ? '* 예약은 아래 신청 양식으로 요청하시거나 학과사무실(02-705-8474)로 문의해 주세요. 신청 즉시 캘린더에 「승인 대기」로 표시되어 겹치는 시간에는 신청할 수 없으며, 학과사무실 승인 후 확정으로 바뀝니다.' : '* Request a reservation with the form below or contact the department office (+82-2-705-8631). New requests appear on the calendar immediately as “pending”, overlapping requests are blocked, and slots are confirmed once approved.'}</p>
         <p>{ko ? '* 랩미팅처럼 같은 시간에 여러 날짜를 한 번에 예약(정기 예약)하거나 여러 건을 묶어 예약하려면 학과사무실(02-705-8474, chemeng@sogang.ac.kr)로 연락해 주세요.' : '* For recurring bookings (e.g. weekly lab meetings) or multiple bookings at once, please contact the department office (+82-2-705-8631, chemeng@sogang.ac.kr).'}</p>
       </div>
-      {cals.map(({ f, rows }, i) => (
-        <section key={f.id} id={f.id} className={`scroll-mt-24 ${i ? 'mt-12' : ''}`}>
-          <ReservationCalendar y={y} m={m} rows={rows as any} ko={ko} todayStr={todayStr}
-            title={`${monthLabel} · ${ko ? f.ko : f.en}`}
-            prevHref={href(prev.y, prev.m)} nextHref={href(next.y, next.m)} />
-        </section>
-      ))}
+      <ReservationCalendar y={y} m={m} rows={rows as any} ko={ko} todayStr={todayStr}
+        title={`${monthLabel} · ${ko ? fac.ko : fac.en}`}
+        prevHref={href(prev.y, prev.m)} nextHref={href(next.y, next.m)} />
       <h2 className="h-section mt-14 mb-6">{T(l, 'reserve')}</h2>
       <ReservationForm locale={l} facility={facility} />
     </div>
