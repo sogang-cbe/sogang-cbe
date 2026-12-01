@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { createClient } from '@/lib/supabase-server';
 import { addReservation, updateReservation } from '@/app/admin/actions';
-import { ReservationStatusButton } from '@/components/admin/ReservationButtons';
+import { ReservationStatusButton, ApproveAllButton } from '@/components/admin/ReservationButtons';
 import ReservationCalendar from '@/components/ReservationCalendar';
 import { facilities } from '@/lib/nav';
 import { adminBase } from '@/lib/admin';
@@ -69,7 +69,10 @@ export default async function ReservationsAdmin({ searchParams }: { searchParams
     <h1 className="text-2xl font-bold">시설 예약 관리</h1>
     {searchParams.note && <p className="mt-3 border-l-4 border-sg-cardinal px-4 py-2 text-[13px] font-semibold break-keep" style={{ backgroundColor: 'rgba(175,39,47,.06)' }}>{searchParams.note}</p>}
 
-    <h2 className="mt-6 font-bold">승인 대기 <span className="font-mono text-sg-red">{pending?.length || 0}</span></h2>
+    <div className="mt-6 flex items-center justify-between gap-3">
+      <h2 className="font-bold">승인 대기 <span className="font-mono text-sg-red">{pending?.length || 0}</span></h2>
+      {(pending?.length || 0) > 0 && <ApproveAllButton count={pending!.length} back={here} />}
+    </div>
     <div className="overflow-x-auto"><table className="mt-2 w-full text-[13px] bg-white border border-sg-line"><tbody>{(pending || []).map((r: any) => <Row key={r.id} r={r} warn={clashOf(r)} showFacility />)}{!pending?.length && <tr><td className="p-4 text-sg-steel">대기 중인 신청이 없습니다.</td></tr>}</tbody></table></div>
 
     {editing && (

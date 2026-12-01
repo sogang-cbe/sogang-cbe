@@ -278,6 +278,29 @@ export async function setReservation(fd: FormData) {
   refreshSite(); redirect(safeBack(str(fd, 'back')));
 }
 
+/** 승인 대기 전체 승인(2026-12-01). 이미 확정된 예약과 겹치는 신청은 건너뛰고 결과를 알려준다. */
+export async function approveAllReservations(fd: FormData) {
+  const sb = await admin();
+  const { data: pending } = await sb.from('reservations').select('id,facility,date,start_time,end_time,user_name').eq('status', 'pending').order('created_at');
+  const list = pending || [];
+  const dates = Array.from(new Set(list.map((r: any) => r.date)));
+  const { data: approved } = dates.length
+    ? await sb.from('reservations').select('id,facility,date,start_time,end_time,user_name').eq('status', 'approved').in('date', dates)
+    : { data: [] as any[] };
+  const taken: any[] = [...(approved || [])];
+  const ok: number[] = []; const skipped: any[] = [];
+  for (const r of list as any[]) {
+    const clash = taken.some((a) => a.facility === r.facility && a.date === r.date && a.start_time < r.end_time && a.end_time > r.start_time);
+    if (clash) skipped.push(r); else { ok.push(r.id); taken.push(r); }
+  }
+  if (ok.length) { const { error } = await sb.from('reservations').update({ status: 'approved' }).in('id', ok); if (error) throw new Error(error.message); }
+  refreshSite();
+  let note = ok.length ? `${ok.length}건을 승인했습니다.` : '승인할 신청이 없습니다.';
+  if (skipped.length) note += ` 확정 예약과 겹쳐 남겨 둔 신청: ${skipped.map(fmtClash).join(', ')}`;
+  const back = safeBack(str(fd, 'back'));
+  redirect(`${back}${back.includes('?') ? '&' : '?'}note=${encodeURIComponent(note)}`);
+}
+
 /** 직접 등록(즉시 확정). 반복(매주/격주)이면 종료일까지 여러 날짜를 한 번에 넣고, 겹치는 날짜만 건너뛰어 결과를 알려준다. */
 export async function addReservation(fd: FormData) {
   const sb = await admin();
