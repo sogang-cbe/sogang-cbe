@@ -40,7 +40,7 @@ async function legacyRedirect(req: NextRequest): Promise<NextResponse | null> {
 
   const m = pathname.match(/^\/(kor|eng)(?:\/(?:sub\/)?([\w]+)\.php)?\/?$/);
   if (!m) {
-    if (pathname === '/index.php') return to('/');
+    if (pathname === '/index.php' || pathname === '/sogang.php') return to('/');
     return null;
   }
   const l = m[1] === 'kor' ? 'ko' : 'en';
@@ -143,6 +143,6 @@ export const config = {
     '/((?!api|auth/|legacy-snapshot/|_next/static|_next/image|images|ko(?:/|$)|en(?:/|$)|favicon.ico|robots.txt|sitemap.xml|.*\\..*).*)',
     { source: '/(ko|en)/:path*', has: [{ type: 'query', key: 'setlang' }] },
     // 옛 사이트 리다이렉트 대상 (점(.)이 들어간 경로는 위 일반 매처에서 제외되므로 명시)
-    '/kor/:path*', '/eng/:path*', '/index.php',
+    '/kor/:path*', '/eng/:path*', '/index.php', '/sogang.php',
   ],
 };
