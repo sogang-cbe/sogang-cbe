@@ -40,7 +40,7 @@ export const nav: NavItem[] = [
   ]},
   { id: 'facility', ko: '예약', en: 'Reservation', href: '/equipment', sub: [
     { id: 'equipment', ko: '공용장비', en: 'Shared Instruments', href: '/equipment' },
-    { id: 'rooms', ko: '학과회의실', en: 'Meeting Room', href: '/reservation' },
+    { id: 'rooms', ko: '회의실', en: 'Meeting Rooms', href: '/reservation' },
   ]},
   { id: 'alumni', ko: '동문회', en: 'Alumni', href: '/alumni/intro', sub: [
     { id: 'intro', ko: '동문회 소개', en: 'About Alumni', href: '/alumni/intro' },
@@ -67,9 +67,10 @@ export const adminOnlyBoards = ['internal', 'archive', 'grad_intro'] as const;
 /** 로그인(구성원) 전용 게시판 — 지금은 없음(자료실을 닫으면서 비움). */
 export const memberOnlyBoards: readonly string[] = [];
 export type Board = (typeof boards)[number];
-/** 예약 대상 시설. 화공과는 현재 학과회의실(R521A) 하나. 공용장비는 별도 모듈(/equipment)에서 다룬다. */
+/** 예약 대상 시설 — 학과회의실(R521A), 소회의실(R403, 2026-12 추가). 공용장비는 별도 모듈(/equipment)에서 다룬다. */
 export const facilities = [
   { id: 'meeting', ko: '학과회의실 (R521A)', en: 'Meeting room (R521A)' },
+  { id: 'small', ko: '소회의실 (R403)', en: 'Small meeting room (R403)' },
 ];
 /** 기계과에서 물려받은 상수 — 화공과에서는 쓰지 않는다. 관련 화면 제거 후 함께 삭제한다. */
 export const festivalCategories: { id: string; ko: string; en: string }[] = [];

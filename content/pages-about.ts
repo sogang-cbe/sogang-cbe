@@ -71,7 +71,7 @@ export const about: Record<string, PageContent> = {
 <h2>무엇을 어디에 문의할까요</h2>
 <table><tbody>
 <tr><th>수강·졸업·학적</th><td>학과사무실 (02-705-8474). 학사 일정과 규정은 <a href="/ko/undergraduate/rules">학사규정</a> 페이지를 먼저 확인해 주세요.</td></tr>
-<tr><th>학과회의실(R521A) 예약</th><td>홈페이지 <a href="/ko/reservation">예약 › 학과회의실</a>에서 직접 예약합니다.</td></tr>
+<tr><th>학과회의실(R521A)·소회의실(R403) 예약</th><td>홈페이지 <a href="/ko/reservation">예약 › 회의실</a>에서 직접 예약합니다.</td></tr>
 <tr><th>공용장비 사용</th><td>홈페이지 <a href="/ko/equipment">예약 › 공용장비</a>에서 예약합니다. 대학원생 로그인이 필요합니다.</td></tr>
 <tr><th>홈페이지 수정 요청</th><td>학과사무실로 알려 주시면 반영합니다.</td></tr>
 </tbody></table>`,
