@@ -26,7 +26,7 @@ const norm = (s: string) => s.replace(/\s+/g, '').toLowerCase();
 /** 해외(Vercel)에서 옛 서버로 가는 요청은 가끔 응답 없이 멈춘다(2026-11-27 진단: 정상은 1초 안팎).
  *  그래서 짧게 끊고 여러 번 다시 시도한다 */
 /** 2026-11-27 옛 서버에서 맥으로 받아 둔 사본(public/legacy-snapshot). 해외에서 옛 서버 접속이 끊길 때 쓴다 */
-const SNAP_BASE = `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL || 'sogang-cbe.vercel.app'}/legacy-snapshot/`;
+const SNAP_BASE = 'https://sogang-cbe.vercel.app/legacy-snapshot/';   // vercel.app 주소는 도메인 연결 상태와 상관없이 항상 열린다
 const snapKey = (url: string) => url.replace(OLD_SITE, '').replace(/[^A-Za-z0-9]/g, '_');
 async function snapshot(url: string): Promise<Response | null> {
   try {
@@ -35,26 +35,12 @@ async function snapshot(url: string): Promise<Response | null> {
   } catch { return null; }
 }
 
+/** 2026-12-01 도메인 이전 완료 — chemeng.sogang.ac.kr은 이제 새 홈페이지를 가리키므로 옛 서버로는 직접 가지 않는다.
+ *  옛 서버에서 받아 둔 사본(public/legacy-snapshot)만 읽는다. 12-01 확인 결과 사본 이후 옛 사이트에 새 글은 없었다. */
 async function grab(url: string): Promise<Response> {
-  const isList = /pageNo=/.test(url);
-  // 글·첨부는 바뀌지 않으니 사본부터, 목록은 새 글이 있을 수 있으니 옛 서버부터 본다
-  if (!isList) { const s = await snapshot(url); if (s) return s; }
-  let last: any;
-  for (let i = 0; i < (isList ? 2 : 5); i++) {
-    try {
-      return await fetch(url, {
-        cache: 'no-store',
-        signal: AbortSignal.timeout(i < 3 ? 6000 : 9000),
-        headers: {
-          'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36',
-          Referer: `${OLD_SITE}/kor/index.php`, Accept: '*/*', Connection: 'close',
-        },
-      });
-    } catch (e: any) { last = e; await new Promise((r) => setTimeout(r, 300)); }
-  }
-  if (isList) { const s = await snapshot(url); if (s) return s; }
-  const c = last?.cause;
-  throw new Error(`옛 홈페이지 연결 실패(${c?.code || c?.message || last?.message || 'fetch failed'}): ${url.replace(OLD_SITE, '')}`);
+  const s = await snapshot(url);
+  if (s) return s;
+  throw new Error(`옛 홈페이지 사본에 없는 자료입니다: ${url.replace(OLD_SITE, '')}`);
 }
 
 async function get(url: string): Promise<string> {

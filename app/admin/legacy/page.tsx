@@ -11,7 +11,7 @@ export default function LegacyPage() {
         연구 및 학술 활동·세미나·학사·취업/장학·갤러리 게시판만 보며, 본문 그림과 첨부파일도 함께 옮깁니다.
         같은 글은 두 번 들어가지 않으니 여러 번 눌러도 됩니다.
       </p>
-      <p className="mt-2 text-[13px] text-sg-cardinal break-keep">도메인을 새 홈페이지로 옮기기 전까지만 동작합니다. 옮긴 뒤에는 옛 홈페이지에 접속할 수 없습니다.</p>
+      <p className="mt-2 text-[13px] text-sg-cardinal break-keep">도메인을 옮긴 뒤(2026-12-01)에는 옛 홈페이지에서 미리 받아 둔 사본으로 옮깁니다.</p>
       <LegacySync />
     </div>
   );
