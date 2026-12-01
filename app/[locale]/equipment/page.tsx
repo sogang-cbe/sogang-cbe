@@ -6,12 +6,14 @@ import { createClient } from '@/lib/supabase-server';
 import { currentMember, isApproved, roleLabel } from '@/lib/members';
 import { t, type Locale } from '@/lib/i18n';
 import { cancel } from './actions';
+import { equipmentOpen } from '@/lib/nav';
 
 export const dynamic = 'force-dynamic';   // 로그인 상태에 따라 내용이 달라진다
 
 /** 공용장비 — 승인된 구성원(대학원생·교수·행정실)만 볼 수 있다. */
 export default async function Equipment({ params, searchParams }: { params: { locale: Locale }; searchParams: { login?: string } }) {
   const l = params.locale; const ko = l === 'ko';
+  if (!equipmentOpen) return <Preparing locale={l} />;
   const me = await currentMember();
 
   if (!me) return (
@@ -119,6 +121,21 @@ function Gate({ locale, title, children }: { locale: Locale; title?: string; chi
         {ko ? '학과 공용장비 목록과 예약은 대학원생·교수·행정실만 이용할 수 있습니다. 서강대학교 구글 계정으로 로그인해 주세요.' : 'The shared-instrument list and booking are available to graduate students, faculty and staff. Please sign in with your Sogang Google account.'}
       </p>
       <div className="mt-8">{children}</div>
+    </div>
+  </>);
+}
+
+/** 공용장비 예약 준비 중 안내(2026-12-01) */
+function Preparing({ locale }: { locale: Locale }) {
+  const ko = locale === 'ko';
+  return (<>
+    <PageHero locale={locale} section="facility" current="equipment" narrow />
+    <div className="container-narrow py-16">
+      <h2 className="font-brand text-[1.8rem] md:text-[2.2rem] leading-tight break-keep">{ko ? '공용장비 예약은 준비 중입니다' : 'Shared-instrument booking is coming soon'}</h2>
+      <p className="mt-3 text-[15px] text-sg-gray11 break-keep">
+        {ko ? '학과 공용장비 목록과 온라인 예약 서비스를 준비하고 있습니다. 그동안 장비 사용 문의는 학과사무실(02-705-8474, chemeng@sogang.ac.kr)로 연락해 주세요.' : 'The shared-instrument list and online booking are being prepared. In the meantime, please contact the department office (+82-2-705-8474, chemeng@sogang.ac.kr) about instrument use.'}
+      </p>
+      <div className="mt-8"><Link href={`/${locale}/reservation`} className="btn-ghost !px-5 !py-2.5">{ko ? '회의실 예약 바로가기' : 'Book a meeting room'}</Link></div>
     </div>
   </>);
 }

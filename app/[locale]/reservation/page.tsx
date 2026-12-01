@@ -40,7 +40,8 @@ export default async function Reservation({ params, searchParams }: { params: { 
         title={`${monthLabel} · ${ko ? fac.ko : fac.en}`}
         prevHref={href(prev.y, prev.m)} nextHref={href(next.y, next.m)} />
       <h2 className="h-section mt-14 mb-6">{T(l, 'reserve')}</h2>
-      <ReservationForm locale={l} facility={facility} />
+      {/* key: 회의실 버튼을 바꿔 눌러도 양식이 새로 그려져 시설 칸이 고른 회의실로 맞춰진다 */}
+      <ReservationForm key={facility} locale={l} facility={facility} />
     </div>
   </>);
 }

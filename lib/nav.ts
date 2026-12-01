@@ -72,6 +72,10 @@ export const facilities = [
   { id: 'meeting', ko: '학과회의실 (R521A)', en: 'Meeting room (R521A)' },
   { id: 'small', ko: '소회의실 (R403)', en: 'Small meeting room (R403)' },
 ];
+/** 공용장비 예약을 공개 화면에서 열지 여부. false면 /equipment 에 「준비 중」 안내만 나온다(2026-12-01 책임자 결정).
+ *  관리자 화면(/adm/equipment)은 그대로 쓸 수 있다. 준비가 끝나면 true로 바꾼다. */
+export const equipmentOpen = false;
+
 /** 기계과에서 물려받은 상수 — 화공과에서는 쓰지 않는다. 관련 화면 제거 후 함께 삭제한다. */
 export const festivalCategories: { id: string; ko: string; en: string }[] = [];
 export const urecaTerms: { id: string; ko: string; en: string }[] = [];

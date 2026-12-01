@@ -5,12 +5,14 @@ import { createClient } from '@/lib/supabase-server';
 import { currentMember, isApproved } from '@/lib/members';
 import { t, type Locale } from '@/lib/i18n';
 import { notFound, redirect } from 'next/navigation';
+import { equipmentOpen } from '@/lib/nav';
 
 export const dynamic = 'force-dynamic';
 
 /** 장비 상세 — 일주일치 예약 현황과 신청 폼. */
 export default async function EquipmentDetail({ params, searchParams }: { params: { locale: Locale; id: string }; searchParams: { d?: string } }) {
   const l = params.locale; const ko = l === 'ko';
+  if (!equipmentOpen) redirect(`/${l}/equipment`);
   const me = await currentMember();
   if (!me || !isApproved(me.member)) redirect(`/${l}/equipment`);
 
