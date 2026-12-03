@@ -83,7 +83,7 @@ export const about: Record<string, PageContent> = {
 </tbody></table>
 <p>Fax +82-2-711-0439 · Office hours 09:00–17:30 on weekdays (closed 12:00–13:00)</p>`,
   },
-  /* 공문서 — 학과사무실이 보낸 서식(2026-12-03). 파일은 public/forms/. 관리자 「페이지」에서 본문을 고치고 「📎 파일」로 새 서식을 올릴 수 있다. */
+  /* 양식(옛 「공문서」) — 학과사무실이 보낸 서식(2026-12-03). 파일은 public/forms/. 관리자 「페이지」에서 본문을 고치고 「📎 파일」로 새 서식을 올릴 수 있다. */
   'about/forms': {
     ko: `<p>학과 행정에 필요한 서식과 안내 자료입니다. 파일 이름을 누르면 내려받을 수 있습니다. 문의: 학과사무실 02-705-8474, chemeng@sogang.ac.kr</p>
 <h2>자격시험 양식</h2>

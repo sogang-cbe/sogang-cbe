@@ -22,7 +22,7 @@ export default async function StaticPage({ locale, section, slug, children, wide
       <article className={`${wide ? 'container-site' : 'container-narrow'} py-14`}>
         {pageImages[key] && !children && <img src={pageImages[key]} alt="" className="w-full aspect-[21/9] object-cover mb-10 border border-sg-line" />}
         {children}
-        {html && <div className="prose-sg" dangerouslySetInnerHTML={{ __html: wrapTables(toHtml(html)) }} />}
+        {html && <div className={`prose-sg page-${key.replace(/\//g, '-')}`} dangerouslySetInnerHTML={{ __html: wrapTables(toHtml(html)) }} />}
       </article>
     </>
   );

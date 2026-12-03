@@ -6,7 +6,7 @@ export const nav: NavItem[] = [
     { id: 'history', ko: '연혁', en: 'History', href: '/about/history' },
     { id: 'competency', ko: '전공능력', en: 'Program Outcomes', href: '/about/competency' },
     { id: 'location', ko: '오시는 길', en: 'Location', href: '/about/location' },
-    { id: 'forms', ko: '공문서', en: 'Forms', href: '/about/forms' },   // 2026-12-03 학과사무실 요청
+    { id: 'forms', ko: '양식', en: 'Forms', href: '/about/forms' },   // 2026-12-03 학과사무실 요청(옛 「공문서」)
   ]},
   { id: 'faculty', ko: '구성원', en: 'People', href: '/faculty', sub: [
     { id: 'professors', ko: '교수진', en: 'Professors', href: '/faculty' },
