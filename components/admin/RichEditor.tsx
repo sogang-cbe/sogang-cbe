@@ -86,6 +86,25 @@ export default function RichEditor({ name, defaultValue = '', folder = 'posts', 
     input.click();
   }
 
+  /** 서식·문서 파일 올리기 — 커서 위치에 내려받기 링크(파일 이름)를 넣는다 (2026-12, 공문서 페이지용) */
+  async function pickFile() {
+    const input = document.createElement('input'); input.type = 'file'; input.multiple = true;
+    input.onchange = async () => {
+      const files = Array.from(input.files || []); if (!files.length) return;
+      setBusy(true);
+      try {
+        for (const f of files) {
+          const up = await uploadToMedia(f, folder);
+          const href = `${up.url}?download=${encodeURIComponent(f.name)}`;
+          const label = f.name.replace(/[<>&"]/g, '');
+          editor?.chain().focus().insertContent(`<a href="${href}">${label}</a> `).run();
+        }
+      } catch (e: any) { alert(e.message || '업로드 실패'); }
+      setBusy(false);
+    };
+    input.click();
+  }
+
   return (
     <div className="border border-sg-line bg-white">
       <div className="flex flex-wrap items-center gap-1 p-2 border-b border-sg-line bg-sg-mist">
@@ -120,6 +139,7 @@ export default function RichEditor({ name, defaultValue = '', folder = 'posts', 
             <span className="w-px h-5 bg-sg-line mx-1" />
             <B on={() => { const url = prompt('링크 주소 (http로 시작)'); if (url) editor.chain().focus().extendMarkRange('link').setLink({ href: url }).run(); }} active={editor.isActive('link')} title="링크">🔗 링크</B>
             <B on={pickImage} title="사진 넣기">{busy ? '업로드 중…' : '🖼 사진'}</B>
+            <B on={pickFile} title="파일 올리기(서식·문서) — 누르면 내려받는 링크가 들어갑니다">📎 파일</B>
             <span className="w-px h-5 bg-sg-line mx-1" />
             <B on={() => editor.chain().focus().insertTable({ rows: 3, cols: 3, withHeaderRow: true }).run()} title="표 넣기">표 삽입</B>
             {editor.isActive('table') && (<>

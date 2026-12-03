@@ -11,7 +11,7 @@ import { notFound } from 'next/navigation';
 export const revalidate = 86400;
 export function generateStaticParams() { return []; }
 
-const slugs = ['intro', 'history', 'competency', 'location', 'labs', 'centers', 'staff'];
+const slugs = ['intro', 'history', 'competency', 'location', 'labs', 'centers', 'staff', 'forms'];
 /** URL은 /about/... 이지만 메뉴상 소속이 다른 페이지가 있다 — 히어로 탭이 맞는 메뉴를 가리키게 한다. */
 const sectionOf: Record<string, string> = { labs: 'research', centers: 'research', staff: 'faculty' };
 

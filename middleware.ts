@@ -68,7 +68,8 @@ async function legacyRedirect(req: NextRequest): Promise<NextResponse | null> {
   // 학번별 이수계획표(04_0102~04_0112, 04_course_2022~2025)는 한 페이지로 합쳤다
   if (/^04_(01\d\d|course_\d{4})$/.test(page)) return to(`/${l}/undergraduate/curriculum`);
   if (page === '04_0503') return to(`/${l}/board/academic`);
-  if (page === '04_0502' || page === '04_0504' || page === '05_03' || page === '05_06') return to(`/${l}`);
+  if (page === '05_06') return to(`/${l}/about/forms`);   // 옛 공문서 → 새 공문서 페이지
+  if (page === '04_0502' || page === '04_0504' || page === '05_03') return to(`/${l}`);
 
   const dest = LEGACY_PAGES[page];
   if (dest !== undefined) return to(`/${l}${dest}`);

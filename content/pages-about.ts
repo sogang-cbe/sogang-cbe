@@ -83,6 +83,79 @@ export const about: Record<string, PageContent> = {
 </tbody></table>
 <p>Fax +82-2-711-0439 · Office hours 09:00–17:30 on weekdays (closed 12:00–13:00)</p>`,
   },
+  /* 공문서 — 학과사무실이 보낸 서식(2026-12-03). 파일은 public/forms/. 관리자 「페이지」에서 본문을 고치고 「📎 파일」로 새 서식을 올릴 수 있다. */
+  'about/forms': {
+    ko: `<p>학과 행정에 필요한 서식과 안내 자료입니다. 파일 이름을 누르면 내려받을 수 있습니다. 문의: 학과사무실 02-705-8474, chemeng@sogang.ac.kr</p>
+<h2>자격시험 양식</h2>
+<table><thead><tr><th>서식</th><th>형식</th></tr></thead><tbody>
+<tr><td><a href="/forms/%28%EC%B2%A8%EB%B6%801%29%ED%95%99%EC%9C%84%EA%B3%BC%EC%A0%95%20%EC%A2%85%ED%95%A9%EA%B3%BC%EC%A0%95%EC%8B%AC%EC%82%AC%EB%B3%B4%EA%B3%A0_%EC%98%88%EC%8B%9C.pdf">학위과정 종합과정심사보고 예시</a></td><td>PDF</td></tr>
+<tr><td><a href="/forms/%28%EC%B2%A8%EB%B6%802%29%EC%84%9D%EC%82%AC%ED%95%99%EC%9C%84%EA%B3%BC%EC%A0%95%20%EC%A2%85%ED%95%A9%EA%B3%BC%EC%A0%95%EC%8B%AC%EC%82%AC%EB%B3%B4%EA%B3%A0%EC%84%9C.hwp">석사학위과정 종합과정심사보고서</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%28%EC%B2%A8%EB%B6%803%29%EB%B0%95%EC%82%AC%ED%95%99%EC%9C%84%EA%B3%BC%EC%A0%95%20%EC%A2%85%ED%95%A9%EA%B3%BC%EC%A0%95%EC%8B%AC%EC%82%AC%EB%B3%B4%EA%B3%A0%EC%84%9C.hwp">박사학위과정 종합과정심사보고서</a></td><td>HWP</td></tr>
+</tbody></table>
+<h2>구매 처리 방법</h2>
+<table><thead><tr><th>서식</th><th>형식</th></tr></thead><tbody>
+<tr><td><a href="/forms/%EA%B5%AC%EB%A7%A4%20%EC%B2%98%EB%A6%AC%20%EB%B0%A9%EB%B2%95.pptx">구매 처리 방법</a></td><td>PPTX</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D1%5D%20%EA%B5%AC%EB%A7%A4%EC%8B%A0%EC%B2%AD%EC%84%9C%28202510%29.hwpx">[서식1] 구매신청서</a></td><td>HWPX</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D2%5D%20%EA%B5%AC%EB%A7%A4%EC%8B%A0%EC%B2%AD%EC%84%9C%28%EC%84%9C%EB%A9%B4%29%28202510%29.hwp">[서식2] 구매신청서(서면)</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D3%5D%20%EC%88%98%EC%9D%98%EA%B3%84%EC%95%BD%20%EC%9A%94%EC%B2%AD%20%EC%82%AC%EC%9C%A0%EC%84%9C%28202510%29.hwp">[서식3] 수의계약 요청 사유서</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D6%5D%20%EC%82%AC%EC%96%91%EB%B3%80%EA%B2%BD%EC%8B%A0%EC%B2%AD%EC%84%9C%28202510%29.hwp">[서식6] 사양변경신청서</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D7%5D%20%EC%86%8C%EB%AA%A8%ED%92%88%EC%82%AC%EC%96%91%EC%84%9C%28202510%29.hwpx">[서식7] 소모품사양서</a></td><td>HWPX</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D8%5D%20%EA%B7%9C%EA%B2%A9%EC%84%A4%EB%AA%85%EC%84%9C%28202510%29.hwp">[서식8] 규격설명서</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D9%5D%20%EC%9D%B8%EC%87%84%EC%82%AC%EC%96%91%EC%84%9C%28202510%29.hwpx">[서식9] 인쇄사양서</a></td><td>HWPX</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D10%5D%20%EA%B4%80%EC%84%B8%EA%B0%90%EB%A9%B4%EB%93%B1%EB%A1%9D%EC%8B%A0%EC%B2%AD%EC%84%9C%28202510%29.hwp">[서식10] 관세감면등록신청서</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D11%5D%20%EA%B4%80%EC%84%B8%EA%B0%90%EB%A9%B4%EC%8B%A0%EC%B2%AD%EC%84%9C%28202510%29.hwp">[서식11] 관세감면신청서</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D12%5D%20%ED%95%99%EC%88%A0%EC%97%B0%EA%B5%AC%EC%9A%A9%ED%92%88%20%EA%B5%AD%EB%82%B4%EC%A0%9C%EC%9E%91%20%EA%B3%A4%EB%9E%80%EB%AC%BC%ED%92%88%20%EC%B6%94%EC%B2%9C%20%EC%8B%A0%EC%B2%AD%EC%84%9C%28202510%29.hwp">[서식12] 학술연구용품 국내제작 곤란물품 추천 신청서</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D13%5D%20%EA%B8%B0%EA%B3%84%EC%9A%A9%EB%8F%84%EC%84%A4%EB%AA%85%EC%84%9C%28202510%29.hwp">[서식13] 기계용도설명서</a></td><td>HWP</td></tr>
+</tbody></table>
+<h2>회계 처리 관련 양식</h2>
+<table><thead><tr><th>서식</th><th>형식</th></tr></thead><tbody>
+<tr><td><a href="/forms/%28%EC%B2%A8%EB%B6%80%29%EA%B8%B0%EB%B3%B8%20%ED%9A%8C%EA%B3%84%20%EC%B2%98%EB%A6%AC%EB%B2%95.pptx">기본 회계 처리법</a></td><td>PPTX</td></tr>
+<tr><td><a href="/forms/%28%EC%B2%A8%EB%B6%80%29%EC%9E%90%EC%B2%B4%EA%B5%AC%EB%A7%A4%ED%99%95%EC%9D%B8%EC%84%9C%20%EC%96%91%EC%8B%9D%20%EB%B0%8F%20%EC%83%98%ED%94%8C.hwp">자체구매확인서 양식 및 샘플</a></td><td>HWP</td></tr>
+</tbody></table>
+<h2>학과 행정업무 관련 서류</h2>
+<table><thead><tr><th>서식</th><th>형식</th></tr></thead><tbody>
+<tr><td><a href="/forms/%28%EC%B2%A8%EB%B6%80%29%EB%B6%88%EC%9A%A9%ED%92%88%20%EC%8A%A4%ED%8B%B0%EC%BB%A4.hwp">불용품 스티커</a></td><td>HWP</td></tr>
+</tbody></table>
+<h2>열쇠 복사(지급) 신청</h2>
+<table><thead><tr><th>서식</th><th>형식</th></tr></thead><tbody>
+<tr><td><a href="/forms/%EC%97%B4%EC%87%A0_%EB%B3%B5%EC%82%AC%28%EC%A7%80%EA%B8%89%29_%EC%8B%A0%EC%B2%AD%EC%84%9C.hwp">열쇠 복사(지급) 신청서</a></td><td>HWP</td></tr>
+</tbody></table>`,
+    en: `<p>Forms and guides for department administration (in Korean). Click a file name to download. Questions: department office, +82-2-705-8474, chemeng@sogang.ac.kr</p>
+<h2>Qualifying exam forms</h2>
+<table><thead><tr><th>Form</th><th>Format</th></tr></thead><tbody>
+<tr><td><a href="/forms/%28%EC%B2%A8%EB%B6%801%29%ED%95%99%EC%9C%84%EA%B3%BC%EC%A0%95%20%EC%A2%85%ED%95%A9%EA%B3%BC%EC%A0%95%EC%8B%AC%EC%82%AC%EB%B3%B4%EA%B3%A0_%EC%98%88%EC%8B%9C.pdf">Comprehensive exam report — example</a></td><td>PDF</td></tr>
+<tr><td><a href="/forms/%28%EC%B2%A8%EB%B6%802%29%EC%84%9D%EC%82%AC%ED%95%99%EC%9C%84%EA%B3%BC%EC%A0%95%20%EC%A2%85%ED%95%A9%EA%B3%BC%EC%A0%95%EC%8B%AC%EC%82%AC%EB%B3%B4%EA%B3%A0%EC%84%9C.hwp">Comprehensive exam report (M.S.)</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%28%EC%B2%A8%EB%B6%803%29%EB%B0%95%EC%82%AC%ED%95%99%EC%9C%84%EA%B3%BC%EC%A0%95%20%EC%A2%85%ED%95%A9%EA%B3%BC%EC%A0%95%EC%8B%AC%EC%82%AC%EB%B3%B4%EA%B3%A0%EC%84%9C.hwp">Comprehensive exam report (Ph.D.)</a></td><td>HWP</td></tr>
+</tbody></table>
+<h2>Purchasing</h2>
+<table><thead><tr><th>Form</th><th>Format</th></tr></thead><tbody>
+<tr><td><a href="/forms/%EA%B5%AC%EB%A7%A4%20%EC%B2%98%EB%A6%AC%20%EB%B0%A9%EB%B2%95.pptx">How to process purchases (guide)</a></td><td>PPTX</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D1%5D%20%EA%B5%AC%EB%A7%A4%EC%8B%A0%EC%B2%AD%EC%84%9C%28202510%29.hwpx">[Form 1] 구매신청서 (Korean)</a></td><td>HWPX</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D2%5D%20%EA%B5%AC%EB%A7%A4%EC%8B%A0%EC%B2%AD%EC%84%9C%28%EC%84%9C%EB%A9%B4%29%28202510%29.hwp">[Form 2] 구매신청서(서면) (Korean)</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D3%5D%20%EC%88%98%EC%9D%98%EA%B3%84%EC%95%BD%20%EC%9A%94%EC%B2%AD%20%EC%82%AC%EC%9C%A0%EC%84%9C%28202510%29.hwp">[Form 3] 수의계약 요청 사유서 (Korean)</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D6%5D%20%EC%82%AC%EC%96%91%EB%B3%80%EA%B2%BD%EC%8B%A0%EC%B2%AD%EC%84%9C%28202510%29.hwp">[Form 6] 사양변경신청서 (Korean)</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D7%5D%20%EC%86%8C%EB%AA%A8%ED%92%88%EC%82%AC%EC%96%91%EC%84%9C%28202510%29.hwpx">[Form 7] 소모품사양서 (Korean)</a></td><td>HWPX</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D8%5D%20%EA%B7%9C%EA%B2%A9%EC%84%A4%EB%AA%85%EC%84%9C%28202510%29.hwp">[Form 8] 규격설명서 (Korean)</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D9%5D%20%EC%9D%B8%EC%87%84%EC%82%AC%EC%96%91%EC%84%9C%28202510%29.hwpx">[Form 9] 인쇄사양서 (Korean)</a></td><td>HWPX</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D10%5D%20%EA%B4%80%EC%84%B8%EA%B0%90%EB%A9%B4%EB%93%B1%EB%A1%9D%EC%8B%A0%EC%B2%AD%EC%84%9C%28202510%29.hwp">[Form 10] 관세감면등록신청서 (Korean)</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D11%5D%20%EA%B4%80%EC%84%B8%EA%B0%90%EB%A9%B4%EC%8B%A0%EC%B2%AD%EC%84%9C%28202510%29.hwp">[Form 11] 관세감면신청서 (Korean)</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D12%5D%20%ED%95%99%EC%88%A0%EC%97%B0%EA%B5%AC%EC%9A%A9%ED%92%88%20%EA%B5%AD%EB%82%B4%EC%A0%9C%EC%9E%91%20%EA%B3%A4%EB%9E%80%EB%AC%BC%ED%92%88%20%EC%B6%94%EC%B2%9C%20%EC%8B%A0%EC%B2%AD%EC%84%9C%28202510%29.hwp">[Form 12] 학술연구용품 국내제작 곤란물품 추천 신청서 (Korean)</a></td><td>HWP</td></tr>
+<tr><td><a href="/forms/%5B%EC%84%9C%EC%8B%9D13%5D%20%EA%B8%B0%EA%B3%84%EC%9A%A9%EB%8F%84%EC%84%A4%EB%AA%85%EC%84%9C%28202510%29.hwp">[Form 13] 기계용도설명서 (Korean)</a></td><td>HWP</td></tr>
+</tbody></table>
+<h2>Accounting</h2>
+<table><thead><tr><th>Form</th><th>Format</th></tr></thead><tbody>
+<tr><td><a href="/forms/%28%EC%B2%A8%EB%B6%80%29%EA%B8%B0%EB%B3%B8%20%ED%9A%8C%EA%B3%84%20%EC%B2%98%EB%A6%AC%EB%B2%95.pptx">Basic accounting procedures (guide)</a></td><td>PPTX</td></tr>
+<tr><td><a href="/forms/%28%EC%B2%A8%EB%B6%80%29%EC%9E%90%EC%B2%B4%EA%B5%AC%EB%A7%A4%ED%99%95%EC%9D%B8%EC%84%9C%20%EC%96%91%EC%8B%9D%20%EB%B0%8F%20%EC%83%98%ED%94%8C.hwp">Self-purchase confirmation form and sample</a></td><td>HWP</td></tr>
+</tbody></table>
+<h2>Department administration</h2>
+<table><thead><tr><th>Form</th><th>Format</th></tr></thead><tbody>
+<tr><td><a href="/forms/%28%EC%B2%A8%EB%B6%80%29%EB%B6%88%EC%9A%A9%ED%92%88%20%EC%8A%A4%ED%8B%B0%EC%BB%A4.hwp">Disposal (surplus item) sticker</a></td><td>HWP</td></tr>
+</tbody></table>
+<h2>Key requests</h2>
+<table><thead><tr><th>Form</th><th>Format</th></tr></thead><tbody>
+<tr><td><a href="/forms/%EC%97%B4%EC%87%A0_%EB%B3%B5%EC%82%AC%28%EC%A7%80%EA%B8%89%29_%EC%8B%A0%EC%B2%AD%EC%84%9C.hwp">Key copy/issue request form</a></td><td>HWP</td></tr>
+</tbody></table>`,
+  },
   'research/labs': { ko: '', en: '' },      // 교수진 DB에서 표를 생성한다
   'research/centers': { ko: '', en: '' },   // content/areas.ts 로 그린다
   'about/history': { ko: '', en: '' },   // content/data/history.json 타임라인
