@@ -147,6 +147,6 @@ body { @apply bg-sg-paper text-sg-ink font-sans antialiased; word-break: keep-al
 .pubs > li::before { content: counter(pub, decimal-leading-zero); @apply absolute left-0 top-[11px] text-[12.5px] font-bold text-sg-cardinal; font-variant-numeric: tabular-nums; }
 .pubs em, .pubs i { @apply italic text-sg-gray11; }
 
-/* 양식(about/forms): 표마다 「형식」 칸 폭을 같게 — 관리자 편집기로 고쳐도 유지되도록 페이지 클래스로 건다 */
+/* 학과 서식(about/forms): 표마다 「형식」 칸 폭을 같게 — 관리자 편집기로 고쳐도 유지되도록 페이지 클래스로 건다 */
 .page-about-forms table { table-layout: fixed; width: 100%; }
 .page-about-forms th:last-child, .page-about-forms td:last-child { width: 6.5rem; white-space: nowrap; }
