@@ -34,9 +34,10 @@ export default async function Reservation({ params, searchParams }: { params: { 
       </div>
       <div className="text-[13px] text-sg-steel mb-6 space-y-1 break-keep">
         <p>{ko ? '* 예약은 아래 신청 양식으로 요청하시거나 학과사무실(02-705-8474)로 문의해 주세요. 신청 즉시 캘린더에 「승인 대기」로 표시되어 겹치는 시간에는 신청할 수 없으며, 학과사무실 승인 후 확정으로 바뀝니다.' : '* Request a reservation with the form below or contact the department office (+82-2-705-8631). New requests appear on the calendar immediately as “pending”, overlapping requests are blocked, and slots are confirmed once approved.'}</p>
-        <p>{ko ? '* 랩미팅처럼 같은 시간에 여러 날짜를 한 번에 예약(정기 예약)하거나 여러 건을 묶어 예약하려면 학과사무실(02-705-8474, chemeng@sogang.ac.kr)로 연락해 주세요.' : '* For recurring bookings (e.g. weekly lab meetings) or multiple bookings at once, please contact the department office (+82-2-705-8631, chemeng@sogang.ac.kr).'}</p>
+        <p>{ko ? '* 예약을 취소하려면 달력에서 해당 예약을 누르고, 신청할 때 적은 연락처(이메일 또는 전화)를 입력하세요. 취소하면 학과사무실에 자동으로 알려집니다.' : '* To cancel a booking, click it on the calendar and enter the contact (email or phone) you gave when booking. The department office is notified automatically.'}</p>
+        <p>{ko ? '* 랩미팅처럼 같은 시간에 여러 날짜를 한 번에 예약(정기 예약)하거나 여러 건을 묶어 예약하려면 학과사무실(02-705-8474, chemeng@sogang.ac.kr)로 연락해 주세요.' : '* For recurring bookings (e.g. weekly lab meetings) or multiple bookings at once, please contact the department office (+82-2-705-8474, chemeng@sogang.ac.kr).'}</p>
       </div>
-      <ReservationCalendar y={y} m={m} rows={rows as any} ko={ko} todayStr={todayStr}
+      <ReservationCalendar cancelable y={y} m={m} rows={rows as any} ko={ko} todayStr={todayStr}
         title={`${monthLabel} · ${ko ? fac.ko : fac.en}`}
         prevHref={href(prev.y, prev.m)} nextHref={href(next.y, next.m)} />
       <h2 className="h-section mt-14 mb-6">{T(l, 'reserve')}</h2>

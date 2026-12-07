@@ -1,13 +1,15 @@
 import Link from '@/components/Link';
 import { monthRange } from '@/lib/reservation';
+import ReservationItem from '@/components/ReservationItem';
 
 export type CalRow = { id: number; date: string; start_time: string; end_time: string; user_name: string; status: string; purpose?: string | null };
 
 /** 시설별 월간 달력 — 공개 예약 현황과 관리자 화면이 같이 쓴다.
  *  itemHref를 주면 각 예약을 클릭할 수 있게(관리자 수정) 렌더링한다. */
-export default function ReservationCalendar({ y, m, rows, ko, title, prevHref, nextHref, itemHref, todayStr }: {
+export default function ReservationCalendar({ y, m, rows, ko, title, prevHref, nextHref, itemHref, todayStr, cancelable }: {
   y: number; m: number; rows: CalRow[]; ko: boolean; title: string; prevHref: string; nextHref: string;
   itemHref?: (r: CalRow) => string; todayStr: string;
+  cancelable?: boolean;   // 공개 달력: 예약을 누르면 연락처 확인 후 취소할 수 있다
 }) {
   const { days } = monthRange(y, m);
   const first = new Date(Date.UTC(y, m - 1, 1)).getUTCDay();
@@ -34,7 +36,7 @@ export default function ReservationCalendar({ y, m, rows, ko, title, prevHref, n
               <ul className="mt-1 space-y-1">{(byDay[d] || []).map((r) => {
                 const cls = `block text-[11px] leading-tight px-1 py-0.5 border-l-2 break-keep ${r.status === 'approved' ? 'border-sg-red bg-white' : 'border-dashed border-sg-cardinal bg-sg-mist text-sg-gray11'} ${itemHref ? 'hover:bg-sg-mist hover:text-sg-cardinal cursor-pointer' : ''}`;
                 const body = <><span className="font-mono">{r.start_time.slice(0, 5)}–{r.end_time.slice(0, 5)}</span> {r.user_name}{r.status !== 'approved' && ` (${pendingLabel})`}</>;
-                return <li key={r.id} title={r.purpose || ''}>{itemHref ? <Link href={itemHref(r)} className={cls}>{body}</Link> : <span className={cls}>{body}</span>}</li>;
+                return <li key={r.id} title={r.purpose || ''}>{itemHref ? <Link href={itemHref(r)} className={cls}>{body}</Link> : cancelable ? <ReservationItem id={r.id} cls={cls} label={body} purpose={r.purpose} past={r.date < todayStr} ko={ko} /> : <span className={cls}>{body}</span>}</li>;
               })}</ul>
             </div>
           );
