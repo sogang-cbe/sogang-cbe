@@ -5,7 +5,7 @@ import { currentFaculty } from '@/lib/faculty-self';
 import { serviceClient, trashPost, saveVersion } from '@/lib/vault';
 import { translateKoToEn } from '@/lib/translate';
 import { buildingOf } from '@/lib/buildings';
-import { refreshSite } from '@/lib/refresh';
+import { refreshPosts, refreshFaculty } from '@/lib/refresh';
 import { toHtml } from '@/lib/html';
 
 /** 교수 본인 편집(2026-11) — 로그인한 교수님이 자기 교수진 페이지와 자기 연구성과 글만 고친다.
@@ -54,7 +54,7 @@ export async function saveMyProfile(fd: FormData) {
   }
   const { error } = await serviceClient().from('faculty').update(row).eq('id', f.id);
   if (error) throw new Error(error.message);
-  refreshSite();
+  refreshFaculty(f.id);
   redirect(`/${loc(fd)}/my?saved=profile`);
 }
 
@@ -100,7 +100,7 @@ export async function saveMyPost(fd: FormData) {
   }
   const { error } = id ? await svc.from('posts').update(row).eq('id', id) : await svc.from('posts').insert(row);
   if (error) throw new Error(error.message);
-  refreshSite();
+  refreshPosts('research', id || null);
   redirect(`/${loc(fd)}/my?saved=post`);
 }
 
@@ -112,6 +112,6 @@ export async function deleteMyPost(fd: FormData) {
   if (!row || row.board !== 'research' || (row.owner_email || '').toLowerCase() !== email) throw new Error('본인이 쓴 글만 지울 수 있습니다.');
   await trashPost(svc, row, email);
   await svc.from('posts').delete().eq('id', id);
-  refreshSite();
+  refreshPosts('research', id);
   redirect(`/${loc(fd)}/my?saved=deleted`);
 }

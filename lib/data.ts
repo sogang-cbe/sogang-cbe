@@ -45,7 +45,7 @@ async function getPostsRaw(board: string, page = 1, per = 15, q = '') {
 }
 /** 게시판 목록은 ?page=·?q= 때문에 요청마다 새로 그려지므로 조회 결과를 10분 캐시한다(저장 시 refreshSite로 즉시 비움).
  *  2026-09-25: 페이지·조회 캐시가 없어 방문마다 DB를 읽던 것이 Supabase 전송량(무료 5GB의 67%)의 주원인이었다. */
-export const getPosts = unstable_cache(getPostsRaw, ['getPosts'], { revalidate: 600, tags: ['site'] });
+export const getPosts = unstable_cache(getPostsRaw, ['getPosts'], { revalidate: 600, tags: ['site', 'posts'] });
 /** 연구성과 게시판 위 「최근 연구성과」 띠 — 최근 3개월, 대표 그림이 있는 글(2026-11-07). 목록과 같은 10분 캐시·저장 시 즉시 비움 */
 async function getResearchStripRaw(n = 14) {
   const sb = createPublicClient();
@@ -56,7 +56,7 @@ async function getResearchStripRaw(n = 14) {
     .map((p) => ({ id: p.id as number, title_ko: p.title_ko as string, title_en: p.title_en as string | null, created_at: p.created_at as string, img: (p.thumbnail_url || p.images?.[0]?.url || '') as string }))
     .filter((p) => p.img).slice(0, n);
 }
-export const getResearchStrip = unstable_cache(getResearchStripRaw, ['getResearchStrip'], { revalidate: 600, tags: ['site'] });
+export const getResearchStrip = unstable_cache(getResearchStripRaw, ['getResearchStrip'], { revalidate: 600, tags: ['site', 'posts'] });
 /** 게시글 상세 — 보는 언어의 본문만 읽는다(두 언어 본문을 다 읽던 것의 약 절반, 2026-09-25 Supabase 전송량 절감).
  *  영문 페이지는 영문 본문이 비었을 때만 국문 본문을 한 번 더 읽는다(번역 없음 안내·국문 대체 표시용). */
 const POST_COLS = 'id,board,title_ko,title_en,excerpt_ko,excerpt_en,thumbnail_url,images,attachments,created_at,view_count,author,video_url,term,members,advisor,category,category_en,sort_order,published';
@@ -82,7 +82,7 @@ export async function getAdjacent(board: string, id: number, created: string) {
   ]);
   return { prev: prev?.[0] || null, next: next?.[0] || null };
 }
-export const getFaculty = unstable_cache(getFacultyRaw, ['getFaculty'], { revalidate: 3600, tags: ['site'] });
+export const getFaculty = unstable_cache(getFacultyRaw, ['getFaculty'], { revalidate: 3600, tags: ['site', 'faculty'] });
 async function getFacultyRaw(emeritus = false) {
   const sb = createPublicClient();
   let query = sb.from('faculty').select('*').eq('is_emeritus', emeritus).eq('published', true);

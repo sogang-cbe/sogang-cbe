@@ -1,7 +1,7 @@
 'use server';
 import { createClient } from '@/lib/supabase-server';
 import { serviceClient } from '@/lib/vault';
-import { refreshSite } from '@/lib/refresh';
+import { refreshPosts } from '@/lib/refresh';
 import { scanLegacy, importLegacy, type LegacyItem } from '@/lib/legacy-sync';
 
 async function admin() {
@@ -24,4 +24,4 @@ export async function importAction(page: string, idx: number): Promise<{ id?: nu
   catch (e: any) { return { error: e?.message || String(e) }; }
 }
 
-export async function finishAction() { await admin(); refreshSite(); }
+export async function finishAction() { await admin(); refreshPosts(); }

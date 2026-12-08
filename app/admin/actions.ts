@@ -8,7 +8,7 @@ import { toHtml } from '@/lib/html';
 import { buildingOf } from '@/lib/buildings';
 import { facilities } from '@/lib/nav';
 import { isHalfHour, isDateStr, repeatDates, REPEAT_MAX, type Repeat } from '@/lib/reservation';
-import { refreshSite } from '@/lib/refresh';
+import { refreshSite, refreshPosts, refreshFaculty, refreshPage, refreshReservations } from '@/lib/refresh';
 import { mediaPaths, removeOwnMedia } from '@/lib/media';
 import { serviceClient, trashPost, getTrashed, removeTrashed, saveVersion, getVersion } from '@/lib/vault';
 import { runBackup } from '@/lib/backup';
@@ -119,7 +119,7 @@ export async function savePost(fd: FormData) {
 
   const q = id ? sb.from('posts').update(row).eq('id', Number(id)) : sb.from('posts').insert(row);
   const { error } = await q; if (error) throw new Error(error.message);
-  refreshSite();
+  refreshPosts(row.board, id || null);
   redirect(`${base()}/posts?board=${row.board}`);
 }
 
@@ -128,7 +128,7 @@ export async function deletePost(fd: FormData) {
   const sb = await admin(); const id = Number(str(fd, 'id')); const board = str(fd, 'board');
   const { data: row } = await sb.from('posts').select('*').eq('id', id).single();
   if (row) await trashPost(serviceClient(), row, await who(sb));
-  await sb.from('posts').delete().eq('id', id); refreshSite(); redirect(`${base()}/posts?board=${board}`);
+  await sb.from('posts').delete().eq('id', id); refreshPosts(board, id); redirect(`${base()}/posts?board=${board}`);
 }
 
 /** 휴지통에서 복구 — 같은 번호로 되살린다 */
@@ -139,7 +139,7 @@ export async function restorePost(fd: FormData) {
   const { data: exists } = await svc.from('posts').select('id').eq('id', id).maybeSingle();
   if (exists) throw new Error(`#${id} 글이 이미 있습니다`);
   const { error } = await svc.from('posts').insert(t.row); if (error) throw new Error(error.message);
-  await removeTrashed(svc, id); refreshSite(); redirect(`${base()}/posts/${id}`);
+  await removeTrashed(svc, id); refreshPosts(t.row.board, id); redirect(`${base()}/posts/${id}`);
 }
 
 /** 휴지통에서 영구 삭제(파일 포함, 다른 글이 쓰는 파일은 남김) */
@@ -160,7 +160,7 @@ export async function restoreVersion(fd: FormData) {
   const { id: _i, created_at: _c, view_count: _v, ...fields } = v.row;
   const { error } = await svc.from('posts').update({ ...fields, updated_at: new Date().toISOString() }).eq('id', id);
   if (error) throw new Error(error.message);
-  refreshSite(); redirect(`${base()}/posts/${id}?restored=1`);
+  refreshPosts(v.row.board, id); redirect(`${base()}/posts/${id}?restored=1`);
 }
 
 /** 관리자 화면 '지금 백업' */
@@ -223,14 +223,15 @@ export async function saveFaculty(fd: FormData) {
   clearFacultyNamesCache();
   if (row.name_ko && row.name_en && (!before || before.name_en !== row.name_en || before.lab_en !== row.lab_en)) {
     await syncFacultyNameInPosts(sb as any, { ko: row.name_ko, en: row.name_en, labKo: row.lab_ko, labEn: row.lab_en }).catch(() => 0);
+    refreshPosts();   // 글에 적힌 교수 이름이 바뀌었으니 목록·홈도
   }
-  refreshSite(); redirect(`${base()}/faculty`);
+  refreshFaculty(id || null); redirect(`${base()}/faculty`);
 }
 export async function deleteFaculty(fd: FormData) {
   const sb = await admin(); const id = Number(str(fd, 'id'));
   const { data: row } = await sb.from('faculty').select('photo_url').eq('id', id).single();
   if (row?.photo_url) await removeMedia(sb, { thumbnail_url: row.photo_url });
-  await sb.from('faculty').delete().eq('id', id); refreshSite(); redirect(`${base()}/faculty`);
+  await sb.from('faculty').delete().eq('id', id); refreshFaculty(id); redirect(`${base()}/faculty`);
 }
 
 export async function savePage(fd: FormData) {
@@ -245,11 +246,11 @@ export async function savePage(fd: FormData) {
     if (need) { const out = await translateKoToEn({ content: row.content_ko }); if (out?.content) row.content_en = out.content; }
   }
   const { error } = await sb.from('pages').upsert(row); if (error) throw new Error(error.message);
-  refreshSite(); redirect(`${base()}/pages`);
+  refreshPage(row.slug); redirect(`${base()}/pages`);
 }
 
 export async function resetPage(fd: FormData) {
-  const sb = await admin(); await sb.from('pages').delete().eq('slug', str(fd, 'slug')); refreshSite(); redirect(`${base()}/pages`);
+  const sb = await admin(); await sb.from('pages').delete().eq('slug', str(fd, 'slug')); refreshPage(str(fd, 'slug')); redirect(`${base()}/pages`);
 }
 
 /* ───────── 시설 예약 (관리자) ─────────
@@ -275,7 +276,7 @@ export async function setReservation(fd: FormData) {
   const sb = await admin(); const id = Number(str(fd, 'id')); const status = str(fd, 'status');
   if (status === 'delete') await sb.from('reservations').delete().eq('id', id);
   else if (['approved', 'rejected', 'pending'].includes(status)) await sb.from('reservations').update({ status }).eq('id', id);
-  refreshSite(); redirect(safeBack(str(fd, 'back')));
+  refreshReservations(); redirect(safeBack(str(fd, 'back')));
 }
 
 /** 승인 대기 전체 승인(2026-12-01). 이미 확정된 예약과 겹치는 신청은 건너뛰고 결과를 알려준다. */
@@ -294,7 +295,7 @@ export async function approveAllReservations(fd: FormData) {
     if (clash) skipped.push(r); else { ok.push(r.id); taken.push(r); }
   }
   if (ok.length) { const { error } = await sb.from('reservations').update({ status: 'approved' }).in('id', ok); if (error) throw new Error(error.message); }
-  refreshSite();
+  refreshReservations();
   let note = ok.length ? `${ok.length}건을 승인했습니다.` : '승인할 신청이 없습니다.';
   if (skipped.length) note += ` 확정 예약과 겹쳐 남겨 둔 신청: ${skipped.map(fmtClash).join(', ')}`;
   const back = safeBack(str(fd, 'back'));
@@ -318,7 +319,7 @@ export async function addReservation(fd: FormData) {
   let note = rows.length ? `${rows.length}건 등록했습니다.` : '';
   if (clashDates.size) note += `${note ? ' ' : ''}겹치는 예약이 있어 건너뜀: ${(clashes || []).map(fmtClash).join(', ')}`;
   if (repeat !== 'none' && dates.length >= REPEAT_MAX) note += ` (반복은 최대 ${REPEAT_MAX}건까지)`;
-  refreshSite();
+  refreshReservations();
   redirect(resvUrl(r.facility, r.date, { note }));
 }
 
@@ -339,7 +340,7 @@ export async function updateReservation(fd: FormData) {
   }
   const { error } = await sb.from('reservations').update({ ...r, ...(status ? { status } : {}) }).eq('id', id);
   if (error) throw new Error(error.message);
-  refreshSite();
+  refreshReservations();
   redirect(resvUrl(r.facility, r.date, { note: '수정했습니다.' }));
 }
 
